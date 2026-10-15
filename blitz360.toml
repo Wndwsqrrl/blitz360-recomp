@@ -1,0 +1,10 @@
+# Initial development settings; compatibility is not yet verified for this title.
+render_target_path_d3d12 = "rov"
+async_shader_compilation = false
+readback_resolve = "full"
+gpu_allow_invalid_fetch_constants = true
+blitz360_cache = true
+
+# Bring-up polling configuration, not a final player controls preset.
+mnk_mode = true
+mnk_min_press_ms = 250

@@ -1,0 +1,62 @@
+# NFL Blitz title 58411235, media 7F8CF583, supplied default.xex SHA-256:
+# B4178FD47670DB5213FBFF0768E2D4DA862FF4C0CCB2692AF34B18C90C62AE5F
+# First analysis pass: 33 direct branch targets omitted by discovery.
+# Original body extents reviewed from out/inspect-default-001, not another title.
+# Every start is executable, follows a terminal, and has no PDATA overlap.
+# Preserve getter/setter instructions, atomic retry loops and all conditional paths.
+# 83687EC0 retains its complete tagged conditional body through final blr 83687F60.
+
+[functions]
+
+"0x824163F8" = { size = 0x30 }
+"0x82BCA3A0" = { size = 0x18 }
+"0x82BCA5F0" = { size = 0x18 }
+"0x82BCAA90" = { size = 0x18 }
+"0x82BCACE0" = { size = 0x18 }
+"0x82BCB3D0" = { size = 0x18 }
+"0x82BCBB00" = { size = 0x18 }
+"0x82BF5B50" = { size = 0x18 }
+"0x82BF5D78" = { size = 0x18 }
+"0x82BFE228" = { size = 0x8 }
+"0x82BFECD0" = { size = 0x8 }
+"0x82D67DA0" = { size = 0x4 }
+"0x82D697B8" = { size = 0x4 }
+"0x830CBCC8" = { size = 0xC }
+"0x830CBF60" = { size = 0x24 }
+"0x830CC1A8" = { size = 0xC }
+"0x830CC418" = { size = 0xC }
+"0x830CC688" = { size = 0xC }
+"0x830CC8F8" = { size = 0xC }
+"0x830CCB68" = { size = 0xC }
+"0x830CCDD8" = { size = 0xC }
+"0x830CD048" = { size = 0xC }
+"0x830CD2B8" = { size = 0xC }
+"0x830CD528" = { size = 0xC }
+"0x830CD550" = { size = 0x24 }
+"0x830CD798" = { size = 0xC }
+"0x830CD7C0" = { size = 0x24 }
+"0x830CDA08" = { size = 0xC }
+"0x830CDC78" = { size = 0xC }
+"0x830CDEE8" = { size = 0xC }
+"0x830D8D40" = { size = 0x8 }
+"0x83180680" = { size = 0x4 }
+"0x83687EC0" = { size = 0xA4 }
+
+# Second analysis exposed four more identical table-index getters. A complete
+# exact-family scan found fourteen total. Include the other six here together,
+# including two not yet reported as failures, to avoid another serial repair.
+# All six have read-only references, incoming direct branches, terminal starts
+# and complete non-PDATA 24-byte bodies identical to the original eight.
+"0x82BCA150" = { size = 0x18 } # Reference 82155FB0; branch 82BF4F8C.
+"0x82BCA840" = { size = 0x18 } # Reference 821560D0; branch 82BF4FC4.
+"0x82BCAF30" = { size = 0x18 } # Reference 821561F0; branch 82BF4FBC.
+"0x82BCB180" = { size = 0x18 } # Reference 82156250; branch 82BF5024.
+"0x82BCB620" = { size = 0x18 } # Reference 82156310; branch 82BF5084.
+"0x82BCB870" = { size = 0x18 } # Reference 82156370; branch 82BF4F54.
+
+# Original table 8221E0B0 points to 8347AA20, between actual registered methods
+# 834837C8/8347AA90. Gap splitting retained only interior 8347AA68 and lost its
+# backward conditional exit at 8347AA60. Restore the full original search/count
+# body, including loop, -1 fallback, conditional path and final blr 8347AA88.
+# No PDATA overlap; next independently registered method begins 8347AA90.
+"0x8347AA20" = { size = 0x6C }

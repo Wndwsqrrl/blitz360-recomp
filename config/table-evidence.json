@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "source_xex_sha256": "B4178FD47670DB5213FBFF0768E2D4DA862FF4C0CCB2692AF34B18C90C62AE5F",
+  "source_xex_size": 26398720,
+  "loaded_image_sha256": "BE5BA9E1A00B7A7DFE479A6EB2ADB87A4ABA44EAABBD026FE34EC7F538122627",
+  "pointer_only": false,
+  "tables": [
+    {
+      "id": "blitz-profile-interface",
+      "start": "0x8223D9D0",
+      "end": "0x8223DB18",
+      "slot_count": 82,
+      "constructors": [
+        {
+          "function": "0x835F4F28",
+          "window_start": "0x835F4F3C",
+          "store": "0x835F4F50",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8223DB18"
+      },
+      "reviewed_leaves": [
+        "0x835F4F18"
+      ]
+    }
+  ],
+  "pointer_leaves": [
+    {
+      "address": "0x82368008",
+      "slot": "0x8200EB78"
+    },
+    {
+      "address": "0x8239AA38",
+      "slot": "0x820158A0"
+    },
+    {
+      "address": "0x8239AA50",
+      "slot": "0x820158B0"
+    },
+    {
+      "address": "0x823D7C08",
+      "slot": "0x8201B088"
+    },
+    {
+      "address": "0x8249D1E0",
+      "slot": "0x82035648"
+    },
+    {
+      "address": "0x8258BBE8",
+      "slot": "0x8204C074"
+    },
+    {
+      "address": "0x825EA418",
+      "slot": "0x8205CD94"
+    },
+    {
+      "address": "0x826E80B0",
+      "slot": "0x82077E90"
+    },
+    {
+      "address": "0x827E54E8",
+      "slot": "0x82094174"
+    },
+    {
+      "address": "0x82827330",
+      "slot": "0x82097B64"
+    },
+    {
+      "address": "0x82827BB8",
+      "slot": "0x82097C78"
+    },
+    {
+      "address": "0x828535E8",
+      "slot": "0x82099E70"
+    },
+    {
+      "address": "0x828F22C8",
+      "slot": "0x820A8CF0"
+    },
+    {
+      "address": "0x829306A0",
+      "slot": "0x820E0AE8"
+    },
+    {
+      "address": "0x82995138",
+      "slot": "0x820EE438"
+    },
+    {
+      "address": "0x82B57410",
+      "slot": "0x8213E894"
+    },
+    {
+      "address": "0x82BB2018",
+      "slot": "0x82015E44"
+    },
+    {
+      "address": "0x82C0DAA8",
+      "slot": "0x82160480"
+    },
+    {
+      "address": "0x82C0DC70",
+      "slot": "0x821604F8"
+    },
+    {
+      "address": "0x82C2D3A0",
+      "slot": "0x82164844"
+    },
+    {
+      "address": "0x82C2E5E8",
+      "slot": "0x82164D60"
+    },
+    {
+      "address": "0x82D60970",
+      "slot": "0x82180A54"
+    },
+    {
+      "address": "0x82DF5868",
+      "slot": "0x821A961C"
+    },
+    {
+      "address": "0x82EA97E0",
+      "slot": "0x821D5DF4"
+    },
+    {
+      "address": "0x82EF6290",
+      "slot": "0x820A9878"
+    },
+    {
+      "address": "0x82F01448",
+      "slot": "0x820A896C"
+    },
+    {
+      "address": "0x82FFDC28",
+      "slot": "0x821EFB98"
+    },
+    {
+      "address": "0x8303CE80",
+      "slot": "0x821F1B18"
+    },
+    {
+      "address": "0x830C5048",
+      "slot": "0x821F950C"
+    },
+    {
+      "address": "0x831A6778",
+      "slot": "0x82090264"
+    },
+    {
+      "address": "0x834742E0",
+      "slot": "0x8200F880"
+    },
+    {
+      "address": "0x83600CB0",
+      "slot": "0x8223F058"
+    },
+    {
+      "address": "0x837DE4E8",
+      "slot": "0x8225B0AC"
+    }
+  ],
+  "dynamic_pointer_leaves": [
+    {
+      "address": "0x8281DAB8",
+      "slot": "0x820975EC"
+    },
+    {
+      "address": "0x82BB0820",
+      "slot": "0x82150430"
+    },
+    {
+      "address": "0x82C70738",
+      "slot": "0x8216F29C"
+    },
+    {
+      "address": "0x82F9B290",
+      "slot": "0x821DFDA4"
+    },
+    {
+      "address": "0x82F9B2F8",
+      "slot": "0x821DFDB8"
+    }
+  ],
+  "constructed_leaves": [
+    {
+      "address": "0x82BABAF0",
+      "installation": {
+        "kind": "member-40-slot-36-r7",
+        "function": "0x82BABB08",
+        "window_start": "0x82BABB70",
+        "store": "0x82BABBA0",
+        "readonly_argument": "0x8214CD88"
+      }
+    }
+  ]
+}

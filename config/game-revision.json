@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "title_id": "0x58411235",
+  "media_id": "0x7F8CF583",
+  "source_package_sha256": "DB1604CC5CBCFCBAFE7DBA365491221D08360CD9F054660857B6AD4106BD2109",
+  "files": [
+    {
+      "path": "ArcadeInfo.xml",
+      "size": 3322,
+      "sha256": "B0EDEB88040E7DF4FFA5A1923EFFA6111E8D5F95257D581572A487C14DED3134"
+    },
+    {
+      "path": "default.xex",
+      "size": 26398720,
+      "sha256": "B4178FD47670DB5213FBFF0768E2D4DA862FF4C0CCB2692AF34B18C90C62AE5F"
+    },
+    {
+      "path": "qkl_boot.ast",
+      "size": 88815480,
+      "sha256": "1D9C8F7625BB9A66A0010E1B245E3B1F6DE9112B909D5DC869524C03C09E20FA"
+    },
+    {
+      "path": "qkl_fe2ig.ast",
+      "size": 566679800,
+      "sha256": "3A286568E3DDD91E4F743802D58212D849383005BDA20A23C38ADADFA82A1918"
+    },
+    {
+      "path": "qkl_interface.ast",
+      "size": 133342452,
+      "sha256": "22D14FC75C7F1676476AA971C965A9D6C1BD6D53436FBB819F0FD2E5B551A9C3"
+    },
+    {
+      "path": "qkl_misc.ast",
+      "size": 98171761,
+      "sha256": "CC7110273B7DFADE3D795A7848622160F41C9EC08B103D890B29B4E66A602765"
+    },
+    {
+      "path": "qkl_ram.ast",
+      "size": 1817337,
+      "sha256": "FB0F93B443DFB1E816218130E717662636104AC295610A795EC7E97F3DE4D9E4"
+    },
+    {
+      "path": "qkl_stream.ast",
+      "size": 1017100924,
+      "sha256": "B8DB931EF65CABAFD8F4921EABDDA34FE91F82B2618D6B258A9C3906B65F619F"
+    }
+  ]
+}

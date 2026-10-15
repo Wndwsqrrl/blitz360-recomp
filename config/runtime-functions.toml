@@ -1,0 +1,46 @@
+# NFL Blitz exact source XEX SHA-256:
+# B4178FD47670DB5213FBFF0768E2D4DA862FF4C0CCB2692AF34B18C90C62AE5F
+
+[functions]
+
+# Launch 1: 833DAF08, LR 82D0A66C, CTR 833DAF08, r3 BFA6DBE0, r4 BF9EEEC0.
+# Read-only reference 82212CC4 between actual registered 833DC648/833DC718.
+# Exact 32-byte original body: r3=r4; null guard/conditional blr; r4 vtable
+# load; r4=1; virtual +60; mtctr r10; bctr. Preceding bctr, no PDATA overlap
+# or actual registered interiors. Do not absorb the separate return at 833DAF28.
+# A title-wide exact-family scan found only this unregistered match.
+"0x833DAF08" = { size = 0x20 }
+
+# Launch 2: 82BABAF0, LR 8364E0C8. Original callback installed in the newly
+# allocated member +40 object's slot +36 by registered PDATA 82BABB08.
+# Exact thirteen-word proof 82BABB70..82BABBA0, including fresh r7 base load
+# 82BABB9C, is in table-evidence.json. Local fast launch 3 passed this stop.
+# Preserve member +4 load, r5=0, vtable load, virtual +12, CTR and bctr.
+"0x82BABAF0" = { size = 0x18 }
+
+# Launch 3: 82BACFD0, LR 83558A58. Read-only references at 82015F34,
+# 8215CBDC and 8215F5A4 all have actual registered neighbors 82BACF80/82BAD010.
+# Restore the exact dynamic virtual +28 tail and two original related helpers
+# from the same pointer lists: 82BACFA8 (slot 8215CBD4) and 82BACFE0
+# (slot 8215CBE4). Each has a preceding bctr, final bctr, no PDATA overlap
+# and no actual registered interior; next independent entry is 82BAD010.
+# Retain unsigned r6 flag test, r7 choice, r8=16, r6 zero or old-r5+8 load,
+# then old-r5+4 load where present, and virtual +24 dynamic dispatch.
+"0x82BACFA8" = { size = 0x28 }
+"0x82BACFD0" = { size = 0x10 }
+"0x82BACFE0" = { size = 0x2C }
+
+# Launch 4: 835F4F18, LR 835F3300. Profile interface [8223D9D0,8223DB18),
+# 82 slots, is installed at object+0 by actual PDATA constructor 835F4F28
+# (window 835F4F3C..835F4F50); its end is non-code word 25732025.
+# The other 81 slots are actual registered entries. Exact r3+376, blr body
+# is non-PDATA, follows bctr and ends at actual 835F4F20.
+# Checked fast launch 5 passed this callback; now folded into normal generation.
+"0x835F4F18" = { size = 0x8 }
+
+# Launch 5: 83553290, LR 83559BA4, CTR 83553290, r3 BF9DAE60, r4 BF9EA4C0.
+# Exact original r12/r11 virtual+4 body (81830000,816C0004,7D6903A6,4E800420),
+# preceding bctr and actual following 835532A0; no PDATA or registered interiors.
+# Original code constructs the same address at 83559CA0..83559CB4 before passing
+# it in r4 to registered installer 83559B38. No static vtable target is inferred.
+"0x83553290" = { size = 0x10 }

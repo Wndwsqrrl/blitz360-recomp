@@ -1,0 +1,48 @@
+# NFL Blitz exact source XEX SHA-256:
+# B4178FD47670DB5213FBFF0768E2D4DA862FF4C0CCB2692AF34B18C90C62AE5F
+# Grouped original-code review: two actual registered pointer neighbors,
+# original terminal, complete non-PDATA extent with no registered interiors,
+# and exact actual following boundary. Proofs remain in table-evidence.json.
+# Original return-only/constant bodies are preserved, not replacement stubs.
+# Dynamic tails retain runtime vtable lookup, CTR and indirect dispatch.
+
+[functions]
+
+"0x82368008" = { size = 0x4 } # return-only; reference 0x8200EB78.
+"0x8239AA38" = { size = 0x8 } # zero-return; reference 0x820158A0.
+"0x8239AA50" = { size = 0x8 } # zero-return; reference 0x820158B0.
+"0x823D7C08" = { size = 0x8 } # zero-return; reference 0x8201B088.
+"0x8249D1E0" = { size = 0x4 } # return-only; reference 0x82035648.
+"0x8258BBE8" = { size = 0x8 } # object-field-getter; reference 0x8204C074.
+"0x825EA418" = { size = 0x4 } # return-only; reference 0x8205CD94.
+"0x826E80B0" = { size = 0x4 } # return-only; reference 0x82077E90.
+"0x827E54E8" = { size = 0x8 } # object-float-getter; reference 0x82094174.
+"0x8281DAB8" = { size = 0x10 } # object-virtual-tail; reference 0x820975EC.
+"0x82827330" = { size = 0x4 } # return-only; reference 0x82097B64.
+"0x82827BB8" = { size = 0x8 } # zero-return; reference 0x82097C78.
+"0x828535E8" = { size = 0x4 } # return-only; reference 0x82099E70.
+"0x828F22C8" = { size = 0xC } # constant-word-return; reference 0x820A8CF0.
+"0x829306A0" = { size = 0x4 } # return-only; reference 0x820E0AE8.
+"0x82995138" = { size = 0x8 } # object-byte-getter; reference 0x820EE438.
+"0x82B57410" = { size = 0x8 } # object-float-getter; reference 0x8213E894.
+"0x82BB0820" = { size = 0x10 } # object-virtual-tail; reference 0x82150430.
+"0x82BB2018" = { size = 0xC } # constant-word-return; reference 0x82015E44.
+"0x82C0DAA8" = { size = 0x8 } # object-field-getter; reference 0x82160480.
+"0x82C0DC70" = { size = 0x4 } # return-only; reference 0x821604F8.
+"0x82C2D3A0" = { size = 0x8 } # object-byte-getter; reference 0x82164844.
+"0x82C2E5E8" = { size = 0x4 } # return-only; reference 0x82164D60.
+"0x82C70738" = { size = 0x10 } # object-virtual-tail; reference 0x8216F29C.
+"0x82D60970" = { size = 0x4 } # return-only; reference 0x82180A54.
+"0x82DF5868" = { size = 0x4 } # return-only; reference 0x821A961C.
+"0x82EA97E0" = { size = 0x4 } # return-only; reference 0x821D5DF4.
+"0x82EF6290" = { size = 0x4 } # return-only; reference 0x820A9878.
+"0x82F01448" = { size = 0x4 } # return-only; reference 0x820A896C.
+"0x82F9B290" = { size = 0x10 } # object-virtual-tail; reference 0x821DFDA4.
+"0x82F9B2F8" = { size = 0x10 } # object-virtual-tail; reference 0x821DFDB8.
+"0x82FFDC28" = { size = 0xC } # constant-word-return; reference 0x821EFB98.
+"0x8303CE80" = { size = 0x4 } # return-only; reference 0x821F1B18.
+"0x830C5048" = { size = 0x8 } # zero-return; reference 0x821F950C.
+"0x831A6778" = { size = 0x4 } # return-only; reference 0x82090264.
+"0x834742E0" = { size = 0x8 } # object-field-getter; reference 0x8200F880.
+"0x83600CB0" = { size = 0xC } # constant-word-return; reference 0x8223F058.
+"0x837DE4E8" = { size = 0x8 } # zero-return; reference 0x8225B0AC.
