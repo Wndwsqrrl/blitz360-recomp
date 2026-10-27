@@ -21,15 +21,42 @@ remain local and are not published.
 - Read-only grouped callback review preserves strict original-code proofs and
   avoids adding unverified heuristic candidates.
 - Windows builds link and initialize D3D12, SDL input, isolated title cache and
-  the guest graphics interrupt. Early startup callback repairs are ongoing.
-- No targetable game screen, menu, gameplay, audible audio or saves have been
-  verified. No playable session is established.
-- Latest normal build: 352 source parts, 110,042 registrations, no supplemental
-  callbacks. Launch 6 passes earlier repairs, then stops on missing `82BDA350`.
-- All 316 tool checks pass. Supported local callback test builds took about
-  14 seconds; accepted fixes are folded back into normal generation.
+  the guest graphics interrupt. Launch 11 also initializes the audio endpoint;
+  audible audio is not verified.
+- Visibly verified: animated title, main menu, Play Now team selection, stadium
+  presentation, kickoff, live offense/defense, tackles/sacks, possession changes,
+  safety and CPU touchdown scoring, automatic replay, pause/resume and both
+  in-game control-guide tabs. User-controlled passing remains unverified.
+- Normal test 36 completes all four quarters: Bills 49 / Buccaneers 0. Final
+  statistics render and Continue returns to the main menu; Exit Game closes
+  normally. An owned-copy local full-version setting passes
+  the trial cutoff seen in test 35 with the runtime's default license mask zero.
+  Original licensing metadata and purchase/account state were not changed;
+  the local setting is not published as a project default. This largely idle
+  controlled-player run is not CPU-versus-CPU or responsive-passing proof.
+  Repeatability is 1/3; audible audio, measured performance and saves remain
+  unverified.
+- Latest completed normal build: 352 source parts, 111,109 registrations and no
+  supplemental callbacks. All 368 manual bodies pass extent checks and exactly
+  match independent SDK emission in seven batches. Both supplemental selections
+  are empty and both iteration options are disabled.
+  Fresh normal test 36 completes Bills/Buccaneers gameplay and postgame.
+  Further fresh complete-match runs remain pending.
+- Resolve readback is now disabled: hands-on test 39 reports full-speed play,
+  good controls and achievement unlocks, without a measured FPS result.
+  An isolated texture-mipmap correction in test 41 makes observed jersey names
+  and numbers readable at the gameplay camera distance. All teams, single-digit
+  jerseys and complete matches on that rebuilt runtime pair remain unverified;
+  intermittent menu/UI text corruption is still under investigation.
+- All 329 runner checks, twelve native-emitter checks and 156 texture-layout
+  checks pass. A separate original-body control-flow check guards
+  manually reviewed extents against truncation and invalid external targets.
+  Supported small-callback test builds took about 14 seconds; the focused SDK
+  path's first native build took 17.45 seconds. Accepted fixes must be folded
+  back into normal generation before normal-build validation.
 
-See [BUILDING.md](BUILDING.md), [test coverage](docs/TESTING.md) and the
+See [BUILDING.md](BUILDING.md), [test coverage](docs/TESTING.md),
+[mode/menu coverage](docs/MODE-COVERAGE.md) and the
 [bring-up record](docs/bringup.md) for evidence and limitations.
 
 ## Priorities

@@ -34,7 +34,7 @@ In a Visual Studio x64 developer shell with Clang, CMake and Ninja on PATH:
 
 ```powershell
 & '<sdk-install>/bin/rexglue.exe' codegen blitz360_manifest.toml
-cmake --preset win-amd64-release '-DCMAKE_PREFIX_PATH=<sdk-install>' -DBLITZ360_FAST_CALLBACKS=OFF
+cmake --preset win-amd64-release '-DCMAKE_PREFIX_PATH=<sdk-install>' -DBLITZ360_FAST_CALLBACKS=OFF -DBLITZ360_FOCUSED_CALLBACKS=OFF
 cmake --build --preset win-amd64-release --parallel 3
 ```
 
@@ -51,15 +51,36 @@ The distinct app identity isolates default preferences, cache and saves.
 `blitz360.toml` is copied next to the executable; graphics and 250 ms keyboard
 polling settings are provisional compatibility defaults.
 
+Configure/post-link staging can replace that build-local settings file. Recheck
+personal overrides after each build, while the game is closed. Normal test 36
+uses `license_mask = 1` only in the ignored build-local file for the owner's
+full-version copy; the tracked configuration retains the runtime default.
+This does not transfer an entitlement, modify the package or verify ownership.
+
+The isolated mipmap comparison is described in
+[the SDK patch notes](patches/rexglue/README.md#isolated-texture-layout-comparison).
+A normal game link stages DLLs from the selected SDK and can replace a manually
+staged comparison pair. While Blitz is closed, re-stage both validated patched
+DLLs together after such a build, or use a separately installed patched SDK.
+Do not overwrite the shared SDK. Preserve the rollback pair and verify current
+DLL hashes against the testing record before attributing a visual result to the
+patch. Synthetic layout checks are documented with the
+[runtime probe](config/tools/texture-layout-probe/README.md).
+
 Initial controls: Enter = Start, Space = A, Backspace = B, W/S/A/D = left stick,
 L = X, P = Y, E/Q = right/left trigger. Physical controllers require separate
 validation. A title screen is not menu or gameplay verification.
+In the observed BLITZ layout, A/Space hikes and B/Backspace passes; A is not the
+pass button. Pause > Help and Options > Controls shows both offensive and
+defensive mappings. Passing responsiveness still needs hands-on verification.
 
 ```powershell
 node --test config/test-extract-stfs.cjs
 node --test config/test-verify-game.cjs config/test-audit-callbacks.cjs
 node --test config/test-validate-table-evidence.cjs
 node --test config/test-fast-callbacks.cjs
+node --test config/test-check-manual-functions.cjs
+node --test config/test-focused-callbacks.cjs
 node config/test-check-generated.cjs
 node config/verify-game.cjs --full
 ```
@@ -71,5 +92,14 @@ Each build checks all expected file lengths and the exact XEX SHA-256 against
 `config/game-revision.json`. The optional `--full` check rereads every asset hash.
 Different revisions require fresh inspection and callback evidence.
 See [callback review](config/CALLBACK-AUDIT.md) for read-only batch proposals.
+After offline inspection and normal generation, also run
+`node config/check-manual-functions.cjs` to check the fingerprinted, manually
+reviewed original extents. This separate check requires the local decoded image;
+it does not establish entry-point provenance or replace runtime testing.
 The opt-in [checked local iteration path](config/fast-callbacks.md) is available
 for supported small repairs; normal generation is required before validation.
+The [focused SDK emitter](config/focused-callbacks.md) additionally supports
+explicit complete original bodies with independent entry evidence. Both paths
+are off by default and mutually exclusive.
+Its optional native CLI checks require the locally built emitter; they use
+synthetic temporary fixtures only, not game code.

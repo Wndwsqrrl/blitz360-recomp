@@ -35,8 +35,14 @@ Normal code generation remains required after accepting a batch.
 
 The initial inventory used explicit pointer-only mode without invented table
 boundaries. The current inventory independently proves the 82-slot profile
-interface from its registered constructor and non-code end boundary. Pointer-only
-mode is disabled for that constructed-table claim. Missing or implicit empty-table
+interface and the 61-slot runtime-service interface from their registered
+constructors and non-code end boundaries. The latter groups 30 original missing
+helpers instead of waiting for each to fail separately. Pointer-only
+mode is disabled for constructed-table claims. The subsequent broad review adds
+136 independently checked tables for 522 distinct original helpers; constructor
+windows, boundaries and leaf lists remain explicit in the inventory. Repeated
+callback sets and unsupported candidates are excluded. These entries use normal
+generation and still require runtime testing. Missing or implicit empty-table
 mode and mixed claims fail validation. All original pointer, instruction, storage,
 overlap and target checks remain in force.
 
@@ -50,3 +56,37 @@ node --test config/test-audit-callbacks.cjs config/test-validate-table-evidence.
 Function declarations are not actual registrations. Inspect emitted bodies and
 run separate gameplay tests after every accepted repair. Neither a clean evidence
 report nor a successful build establishes that a menu, mode or match works.
+
+## Explicit unresolved ledger
+
+When a constructed table is only partially reviewed, `unreviewed_leaves` must
+list exactly every still-missing entry not in `reviewed_leaves`. They are reported
+separately and never treated as accepted implementations, generated registrations
+or trusted destinations. All original constructor, storage, table-slot, extent,
+instruction and registered-target requirements remain unchanged for accepted
+helpers. A missing, duplicate, invented or stale ledger fails. Actual registration
+of a previously unresolved entry requires an explicit ledger update.
+
+Supplemental selection cannot emit an unresolved entry: only independently
+validated reviewed callbacks qualify. Keep both missing-reviewed and unreviewed
+counts visible; neither gives global runtime or gameplay coverage.
+
+## Manually reviewed original bodies
+
+`manual-functions.toml` records complete original extents with their independent
+entry references and boundaries. These are not additional generic leaf families.
+After normal generation and offline inspection, run:
+
+```powershell
+node config/check-manual-functions.cjs
+node --test config/test-check-manual-functions.cjs
+```
+
+The checker verifies source/image fingerprints, actual registrations, executable
+non-PDATA extents, no interior registrations or overlaps, preceding terminals,
+and every reachable original instruction. It follows internal branches and loops,
+requires actual registered external destinations, and rejects truncated
+fallthrough, reachable zero words and unreachable trailing words. Conditional
+returns do not end the whole function. Unsupported branch forms fail closed.
+This checks extent/control-flow consistency, not the independent source evidence
+that establishes each function entry. No code is emitted or replaced.

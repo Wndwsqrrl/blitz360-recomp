@@ -8,6 +8,55 @@
 
 [functions]
 
+# Launch 11 companions: sixteen original -4 receiver tails in the 29-slot
+# table [82180840,821808B4), constructed by registered 82D5D228 at
+# 82D5D238..82D5D24C, object+4. Exact bodies, actual registered direct
+# destinations, preceding tails and no PDATA/registered interiors checked.
+"0x82D5D138" = { size = 0x8 } # original tail 0x82D5D008
+"0x82D5D140" = { size = 0x8 } # original tail 0x82D5D050
+"0x82D5D148" = { size = 0x8 } # original tail 0x82D5D000
+"0x82D5D150" = { size = 0x8 } # original tail 0x82D5CFE0
+"0x82D5D158" = { size = 0x8 } # original tail 0x82D5D020
+"0x82D5D160" = { size = 0x8 } # original tail 0x82D5CFF8
+"0x82D5D168" = { size = 0x8 } # original tail 0x82D5CFF0
+"0x82D5D170" = { size = 0x8 } # original tail 0x82D5D290
+"0x82D5D180" = { size = 0x8 } # original tail 0x82D5D038
+"0x82D5D188" = { size = 0x8 } # original tail 0x82D5D030
+"0x82D5D190" = { size = 0x8 } # original tail 0x82D5D058
+"0x82D5D198" = { size = 0x8 } # original tail 0x82D5CFE8
+"0x82D5D1A0" = { size = 0x8 } # original tail 0x82D5D018
+"0x82D5D1A8" = { size = 0x8 } # original tail 0x82D5D010
+"0x82D5D1B0" = { size = 0x8 } # original tail 0x82D5D048
+"0x82D5D210" = { size = 0x8 } # original tail 0x82D5B970
+
+# Launch 10 companion review: eighteen exact addi r3,r3,-4 / direct-tail
+# helpers in original [82180BA0,82180C14). Registered constructor 82D64390
+# stores its literal base at object+4 in 82D643A0..82D643B4; original zero end.
+# Every direct destination is an actual registered entry, every preceding
+# instruction an unlinked tail, and no PDATA or actual registered interior.
+"0x82D64220" = { size = 0x8 } # original tail 0x82D641F0
+"0x82D64228" = { size = 0x8 } # original tail 0x82D64188
+"0x82D64230" = { size = 0x8 } # original tail 0x82D64170
+"0x82D64238" = { size = 0x8 } # original tail 0x82D641B8
+"0x82D64240" = { size = 0x8 } # original tail 0x82D641B0
+"0x82D64248" = { size = 0x8 } # original tail 0x82D64180
+"0x82D64250" = { size = 0x8 } # original tail 0x82D643E0
+"0x82D64260" = { size = 0x8 } # original tail 0x82D641D8
+"0x82D64268" = { size = 0x8 } # original tail 0x82D641F8
+"0x82D64270" = { size = 0x8 } # original tail 0x82D641D0
+"0x82D64278" = { size = 0x8 } # original tail 0x82D641C8
+"0x82D64280" = { size = 0x8 } # original tail 0x82D64178
+"0x82D64288" = { size = 0x8 } # original tail 0x82D641A0
+"0x82D64290" = { size = 0x8 } # original tail 0x82D641A8
+"0x82D64298" = { size = 0x8 } # original tail 0x82D64168
+"0x82D642A0" = { size = 0x8 } # original tail 0x82D64198
+"0x82D642A8" = { size = 0x8 } # original tail 0x82D64190
+"0x82D642B0" = { size = 0x8 } # original tail 0x82D641E8
+
+# Second grouped review: original virtual+208 tail, referenced at 8200EB5C
+# between actual 82367FE8/8244F4A0; next actual 82368008. See inventory.
+"0x82367FF8" = { size = 0x10 }
+
 "0x82368008" = { size = 0x4 } # return-only; reference 0x8200EB78.
 "0x8239AA38" = { size = 0x8 } # zero-return; reference 0x820158A0.
 "0x8239AA50" = { size = 0x8 } # zero-return; reference 0x820158B0.

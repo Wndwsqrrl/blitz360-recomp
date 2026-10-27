@@ -16,6 +16,14 @@ function fixture(register = 3, delta = -128) {
 }
 const run = f => selectCallbacks(f.image, f.base, f.registered, f.report, f.selection);
 
+test('unreviewed table entries are never selected or emitted as callbacks', () => {
+  const f = fixture(); f.report.tables[0].unreviewed = [{ address: '0xA2000300' }];
+  f.report.unreviewed_count = 1;
+  assert.equal(run(f).length, 1);
+  f.selection.callbacks.push('0xA2000300');
+  assert.throws(() => run(f), /approved missing small callback/);
+});
+
 test('exact object-address return emits only original 64-bit r3 addition and return', () => {
   const f = fixture(); f.callback.pattern = 'object-address-return'; f.callback.receiver_adjustment = 376;
   f.image.writeUInt32BE(0x38630178, 0x100); f.image.writeUInt32BE(0x4E800020, 0x104);

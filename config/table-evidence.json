@@ -6,6 +6,5384 @@
   "pointer_only": false,
   "tables": [
     {
+      "id": "blitz-derived-match-820ebfec",
+      "start": "0x820EBFEC",
+      "end": "0x820EC028",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x8297F8B0",
+          "window_start": "0x8297F8D4",
+          "store": "0x8297F8F0",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EC028",
+        "constructors": [
+          {
+            "function": "0x82994AB0",
+            "window_start": "0x82994AD0",
+            "store": "0x82994B00",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C178",
+        "0x8298C1E8"
+      ]
+    },
+    {
+      "id": "blitz-derived-match-820ebfc0",
+      "start": "0x820EBFC0",
+      "end": "0x820EBFEC",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x8297F8B0",
+          "window_start": "0x8297F8D4",
+          "store": "0x8297F8F4",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EBFEC",
+        "constructors": [
+          {
+            "function": "0x82994AB0",
+            "window_start": "0x82994AD4",
+            "store": "0x82994B04",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298CDF0",
+        "0x829D74C0"
+      ]
+    },
+    {
+      "id": "blitz-derived-match-820ebf58",
+      "start": "0x820EBF58",
+      "end": "0x820EBFC0",
+      "slot_count": 26,
+      "constructors": [
+        {
+          "function": "0x8297F8B0",
+          "window_start": "0x8297F8D4",
+          "store": "0x8297F8FC",
+          "object_register": 31,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EBFC0",
+        "constructors": [
+          {
+            "function": "0x82994AB0",
+            "window_start": "0x82994AD8",
+            "store": "0x82994B0C",
+            "object_register": 31,
+            "object_offset": 112
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C2D0",
+        "0x8298C590",
+        "0x829D7180",
+        "0x829D7358",
+        "0x829D7510"
+      ]
+    },
+    {
+      "id": "blitz-match-object-820f5c98",
+      "start": "0x820F5C98",
+      "end": "0x820F5CB8",
+      "slot_count": 8,
+      "constructors": [
+        {
+          "function": "0x82A24588",
+          "window_start": "0x82A245B8",
+          "store": "0x82A245EC",
+          "object_register": 31,
+          "object_offset": 616
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F5CB8",
+        "constructors": [
+          {
+            "function": "0x82A24588",
+            "window_start": "0x82A245B4",
+            "store": "0x82A245E8",
+            "object_register": 31,
+            "object_offset": 612
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A247B0"
+      ]
+    },
+    {
+      "id": "blitz-match-object-820f5cb8",
+      "start": "0x820F5CB8",
+      "end": "0x820F5CDC",
+      "slot_count": 9,
+      "constructors": [
+        {
+          "function": "0x82A24588",
+          "window_start": "0x82A245B4",
+          "store": "0x82A245E8",
+          "object_register": 31,
+          "object_offset": 612
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F5CDC",
+        "constructors": [
+          {
+            "function": "0x82A27E68",
+            "window_start": "0x82A27EC8",
+            "store": "0x82A27F08",
+            "object_register": 31,
+            "object_offset": 608
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A247A0",
+        "0x82A247C8"
+      ]
+    },
+    {
+      "id": "blitz-match-object-820f5cdc",
+      "start": "0x820F5CDC",
+      "end": "0x820F5CF8",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82A27E68",
+          "window_start": "0x82A27EC8",
+          "store": "0x82A27F08",
+          "object_register": 31,
+          "object_offset": 608
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F5CF8",
+        "constructors": [
+          {
+            "function": "0x82A27E68",
+            "window_start": "0x82A27EC4",
+            "store": "0x82A27F00",
+            "object_register": 31,
+            "object_offset": 116
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A247B8"
+      ]
+    },
+    {
+      "id": "blitz-match-object-820f5cf8",
+      "start": "0x820F5CF8",
+      "end": "0x820F5D1C",
+      "slot_count": 9,
+      "constructors": [
+        {
+          "function": "0x82A27E68",
+          "window_start": "0x82A27EC4",
+          "store": "0x82A27F00",
+          "object_register": 31,
+          "object_offset": 116
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F5D1C",
+        "constructors": [
+          {
+            "function": "0x82A27E68",
+            "window_start": "0x82A27EC0",
+            "store": "0x82A27EF8",
+            "object_register": 31,
+            "object_offset": 112
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A247A8",
+        "0x82A247D0"
+      ]
+    },
+    {
+      "id": "blitz-match-object-820f5d1c",
+      "start": "0x820F5D1C",
+      "end": "0x820F5D48",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82A27E68",
+          "window_start": "0x82A27EC0",
+          "store": "0x82A27EF8",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F5D48",
+        "constructors": [
+          {
+            "function": "0x82A27E68",
+            "window_start": "0x82A27EBC",
+            "store": "0x82A27ED8",
+            "object_register": 31,
+            "object_offset": 8
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A24798",
+        "0x82A247C0"
+      ]
+    },
+    {
+      "id": "blitz-menu-interface-8202a5a8",
+      "start": "0x8202A5A8",
+      "end": "0x8202A640",
+      "slot_count": 38,
+      "constructors": [
+        {
+          "function": "0x82418FE8",
+          "window_start": "0x82419000",
+          "store": "0x82419020",
+          "object_register": 31,
+          "object_offset": 32
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8202A640",
+        "constructors": [
+          {
+            "function": "0x82418FE8",
+            "window_start": "0x82418FF8",
+            "store": "0x82419018",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82417458",
+        "0x82417460",
+        "0x82417468",
+        "0x82417480",
+        "0x82417488",
+        "0x82417490",
+        "0x82417498",
+        "0x824174A0",
+        "0x824174B0",
+        "0x824174B8",
+        "0x824174C0",
+        "0x824174C8",
+        "0x824174D0",
+        "0x824174D8",
+        "0x824174E0"
+      ]
+    },
+    {
+      "id": "blitz-partial-82180c68",
+      "start": "0x82180C68",
+      "end": "0x82180CDC",
+      "slot_count": 29,
+      "constructors": [
+        {
+          "function": "0x82D64630",
+          "window_start": "0x82D64658",
+          "store": "0x82D64678",
+          "object_register": 31,
+          "object_offset": 4
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x82180CDC"
+      },
+      "reviewed_leaves": [
+        "0x82D64740",
+        "0x82D64748",
+        "0x82D64750",
+        "0x82D64760",
+        "0x82D64768",
+        "0x82D64770",
+        "0x82D64778",
+        "0x82D64780",
+        "0x82D64788",
+        "0x82D64790",
+        "0x82D64798",
+        "0x82D647A0",
+        "0x82D647A8",
+        "0x82D647B0",
+        "0x82D647B8",
+        "0x82D647C0",
+        "0x82D647C8",
+        "0x82D647D0"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8215df08",
+      "start": "0x8215DF08",
+      "end": "0x8215DF50",
+      "slot_count": 18,
+      "constructors": [
+        {
+          "function": "0x82BFE408",
+          "window_start": "0x82BFE414",
+          "store": "0x82BFE42C",
+          "object_register": 3,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8215DF50",
+        "constructors": [
+          {
+            "function": "0x82BFDFB0",
+            "window_start": "0x82BFE000",
+            "store": "0x82BFE01C",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BFE1E8",
+        "0x82BFE1F8",
+        "0x82BFE200",
+        "0x82BFE208",
+        "0x82BFE210",
+        "0x82BFE218",
+        "0x82BFE220",
+        "0x82C16760",
+        "0x82C16770",
+        "0x82C27BE8"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8215e040",
+      "start": "0x8215E040",
+      "end": "0x8215E088",
+      "slot_count": 18,
+      "constructors": [
+        {
+          "function": "0x82BFE9C0",
+          "window_start": "0x82BFEA10",
+          "store": "0x82BFEA28",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8215E088",
+        "constructors": [
+          {
+            "function": "0x82BFE9C0",
+            "window_start": "0x82BFEA10",
+            "store": "0x82BFEA20",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BFEC90",
+        "0x82BFEC98",
+        "0x82BFECA8",
+        "0x82BFECB0",
+        "0x82BFECB8",
+        "0x82BFECC0",
+        "0x82BFECC8",
+        "0x82C16768",
+        "0x82C27BF0",
+        "0x82C27BF8"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8215f4b0",
+      "start": "0x8215F4B0",
+      "end": "0x8215F4F8",
+      "slot_count": 18,
+      "constructors": [
+        {
+          "function": "0x82C08788",
+          "window_start": "0x82C0879C",
+          "store": "0x82C087B8",
+          "object_register": 3,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8215F4F8",
+        "constructors": [
+          {
+            "function": "0x82C08178",
+            "window_start": "0x82C081DC",
+            "store": "0x82C081EC",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82C08430",
+        "0x82C08440",
+        "0x82C08448",
+        "0x82C08450",
+        "0x82C08458",
+        "0x82C08468",
+        "0x82C08720",
+        "0x82C08730",
+        "0x82C16748"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-820ec3c8",
+      "start": "0x820EC3C8",
+      "end": "0x820EC404",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x82982308",
+          "window_start": "0x82982320",
+          "store": "0x82982348",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EC404"
+      },
+      "reviewed_leaves": [
+        "0x8298C920",
+        "0x829D7308",
+        "0x829D7650"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-820ecc78",
+      "start": "0x820ECC78",
+      "end": "0x820ECCC4",
+      "slot_count": 19,
+      "constructors": [
+        {
+          "function": "0x82A26200",
+          "window_start": "0x82A26290",
+          "store": "0x82A262C0",
+          "object_register": 31,
+          "object_offset": 944
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ECCC4",
+        "constructors": [
+          {
+            "function": "0x82A26200",
+            "window_start": "0x82A26290",
+            "store": "0x82A262B8",
+            "object_register": 31,
+            "object_offset": 928
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C580",
+        "0x8298C938"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-82163bd8",
+      "start": "0x82163BD8",
+      "end": "0x82163C90",
+      "slot_count": 46,
+      "constructors": [
+        {
+          "function": "0x82C29FB8",
+          "window_start": "0x82C29FD4",
+          "store": "0x82C29FE0",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x82163C90"
+      },
+      "reviewed_leaves": [
+        "0x82BB04F8",
+        "0x82C2A078"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8223d7ac",
+      "start": "0x8223D7AC",
+      "end": "0x8223D7B4",
+      "slot_count": 2,
+      "constructors": [
+        {
+          "function": "0x835F3B98",
+          "window_start": "0x835F3CD0",
+          "store": "0x835F3CF4",
+          "object_register": 31,
+          "object_offset": 268
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8223D7B4"
+      },
+      "reviewed_leaves": [
+        "0x835F3AD8"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-820157b0",
+      "start": "0x820157B0",
+      "end": "0x820157C8",
+      "slot_count": 6,
+      "constructors": [
+        {
+          "function": "0x823AAF00",
+          "window_start": "0x823AAF64",
+          "store": "0x823AAF98",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820157C8",
+        "constructors": [
+          {
+            "function": "0x823AAF00",
+            "window_start": "0x823AAF74",
+            "store": "0x823AAFB4",
+            "object_register": 31,
+            "object_offset": 24
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8239A4B0"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8209436c",
+      "start": "0x8209436C",
+      "end": "0x8209438C",
+      "slot_count": 8,
+      "constructors": [
+        {
+          "function": "0x827E54F0",
+          "window_start": "0x827E5518",
+          "store": "0x827E5530",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8209438C",
+        "constructors": [
+          {
+            "function": "0x827E5598",
+            "window_start": "0x827E55AC",
+            "store": "0x827E55BC",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x827E5590"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-82094c50",
+      "start": "0x82094C50",
+      "end": "0x82094C70",
+      "slot_count": 8,
+      "constructors": [
+        {
+          "function": "0x827EA880",
+          "window_start": "0x827EA8AC",
+          "store": "0x827EA8D4",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82094C70",
+        "constructors": [
+          {
+            "function": "0x827EB490",
+            "window_start": "0x827EB4A4",
+            "store": "0x827EB4B8",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x827EA948"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-820f4e3c",
+      "start": "0x820F4E3C",
+      "end": "0x820F4E60",
+      "slot_count": 9,
+      "constructors": [
+        {
+          "function": "0x82A1BE70",
+          "window_start": "0x82A1BE80",
+          "store": "0x82A1BEB0",
+          "object_register": 31,
+          "object_offset": 116
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F4E60",
+        "constructors": [
+          {
+            "function": "0x82A1BE70",
+            "window_start": "0x82A1BE80",
+            "store": "0x82A1BEA8",
+            "object_register": 3,
+            "object_offset": 112
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A1C088"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8217ec1c",
+      "start": "0x8217EC1C",
+      "end": "0x8217EC40",
+      "slot_count": 9,
+      "constructors": [
+        {
+          "function": "0x82F5D5D0",
+          "window_start": "0x82F5D5F8",
+          "store": "0x82F5D634",
+          "object_register": 31,
+          "object_offset": 40
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8217EC40",
+        "constructors": [
+          {
+            "function": "0x82F5DDA8",
+            "window_start": "0x82F5DDD0",
+            "store": "0x82F5DE0C",
+            "object_register": 31,
+            "object_offset": 40
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82D39CA8"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-820eccc4",
+      "start": "0x820ECCC4",
+      "end": "0x820ECCF0",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82A26200",
+          "window_start": "0x82A26290",
+          "store": "0x82A262B8",
+          "object_register": 31,
+          "object_offset": 928
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ECCF0",
+        "constructors": [
+          {
+            "function": "0x82A26200",
+            "window_start": "0x82A26290",
+            "store": "0x82A262B4",
+            "object_register": 31,
+            "object_offset": 836
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C238"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8215dae8",
+      "start": "0x8215DAE8",
+      "end": "0x8215DB30",
+      "slot_count": 18,
+      "constructors": [
+        {
+          "function": "0x82BFAD40",
+          "window_start": "0x82BFAD4C",
+          "store": "0x82BFAD64",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8215DB30",
+        "constructors": [
+          {
+            "function": "0x82BFB160",
+            "window_start": "0x82BFB184",
+            "store": "0x82BFB1A0",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BFAF88"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-82164e08",
+      "start": "0x82164E08",
+      "end": "0x82164E50",
+      "slot_count": 18,
+      "constructors": [
+        {
+          "function": "0x82C2E278",
+          "window_start": "0x82C2E28C",
+          "store": "0x82C2E2BC",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x82164E50"
+      },
+      "reviewed_leaves": [
+        "0x82C2E528"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-82037f58",
+      "start": "0x82037F58",
+      "end": "0x82037FB8",
+      "slot_count": 24,
+      "constructors": [
+        {
+          "function": "0x824DB598",
+          "window_start": "0x824DB5B8",
+          "store": "0x824DB5C8",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82037FB8",
+        "constructors": [
+          {
+            "function": "0x824C64F0",
+            "window_start": "0x824C65CC",
+            "store": "0x824C65E8",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8245F828"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8203c6f0",
+      "start": "0x8203C6F0",
+      "end": "0x8203C75C",
+      "slot_count": 27,
+      "constructors": [
+        {
+          "function": "0x824E3FD0",
+          "window_start": "0x824E3FE0",
+          "store": "0x824E3FEC",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8203C75C"
+      },
+      "reviewed_leaves": [
+        "0x824DD320"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8201ae70",
+      "start": "0x8201AE70",
+      "end": "0x8201AEF4",
+      "slot_count": 33,
+      "constructors": [
+        {
+          "function": "0x823DAF38",
+          "window_start": "0x823DB11C",
+          "store": "0x823DB124",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8201AEF4"
+      },
+      "reviewed_leaves": [
+        "0x823D79F8"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-82205948",
+      "start": "0x82205948",
+      "end": "0x822059E8",
+      "slot_count": 40,
+      "constructors": [
+        {
+          "function": "0x83191390",
+          "window_start": "0x8319139C",
+          "store": "0x831913AC",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x822059E8"
+      },
+      "reviewed_leaves": [
+        "0x824C6198"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-8202d678",
+      "start": "0x8202D678",
+      "end": "0x8202D798",
+      "slot_count": 72,
+      "constructors": [
+        {
+          "function": "0x824425E8",
+          "window_start": "0x82442624",
+          "store": "0x8244263C",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8202D798"
+      },
+      "reviewed_leaves": [
+        "0x82437C88"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-820893d0",
+      "start": "0x820893D0",
+      "end": "0x8208950C",
+      "slot_count": 79,
+      "constructors": [
+        {
+          "function": "0x8275E3C8",
+          "window_start": "0x8275E414",
+          "store": "0x8275E428",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8208950C"
+      },
+      "reviewed_leaves": [
+        "0x82746760"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-821f8668",
+      "start": "0x821F8668",
+      "end": "0x821F87D8",
+      "slot_count": 92,
+      "constructors": [
+        {
+          "function": "0x830AD010",
+          "window_start": "0x830AD048",
+          "store": "0x830AD05C",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x821F87D8"
+      },
+      "reviewed_leaves": [
+        "0x830AC340"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-82093fa8",
+      "start": "0x82093FA8",
+      "end": "0x8209415C",
+      "slot_count": 109,
+      "constructors": [
+        {
+          "function": "0x827E5418",
+          "window_start": "0x827E5440",
+          "store": "0x827E545C",
+          "object_register": 31,
+          "object_offset": 16
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8209415C",
+        "constructors": [
+          {
+            "function": "0x827E5418",
+            "window_start": "0x827E5440",
+            "store": "0x827E5458",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x827F3E68"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-partial-821a7e68",
+      "start": "0x821A7E68",
+      "end": "0x821A80F0",
+      "slot_count": 162,
+      "constructors": [
+        {
+          "function": "0x82DCFE78",
+          "window_start": "0x82DCFE90",
+          "store": "0x82DCFE9C",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x821A80F0"
+      },
+      "reviewed_leaves": [
+        "0x82E133F8"
+      ],
+      "unreviewed_leaves": []
+    },
+    {
+      "id": "blitz-pool-state-interface",
+      "start": "0x82180840",
+      "end": "0x821808B4",
+      "slot_count": 29,
+      "constructors": [
+        {
+          "function": "0x82D5D228",
+          "window_start": "0x82D5D238",
+          "store": "0x82D5D24C",
+          "object_register": 3,
+          "object_offset": 4
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x821808B4"
+      },
+      "reviewed_leaves": [
+        "0x82D5D138",
+        "0x82D5D140",
+        "0x82D5D148",
+        "0x82D5D150",
+        "0x82D5D158",
+        "0x82D5D160",
+        "0x82D5D168",
+        "0x82D5D170",
+        "0x82D5D180",
+        "0x82D5D188",
+        "0x82D5D190",
+        "0x82D5D198",
+        "0x82D5D1A0",
+        "0x82D5D1A8",
+        "0x82D5D1B0",
+        "0x82D5D210"
+      ]
+    },
+    {
+      "id": "blitz-state-service-interface",
+      "start": "0x82180BA0",
+      "end": "0x82180C14",
+      "slot_count": 29,
+      "constructors": [
+        {
+          "function": "0x82D64390",
+          "window_start": "0x82D643A0",
+          "store": "0x82D643B4",
+          "object_register": 3,
+          "object_offset": 4
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x82180C14"
+      },
+      "reviewed_leaves": [
+        "0x82D64220",
+        "0x82D64228",
+        "0x82D64230",
+        "0x82D64238",
+        "0x82D64240",
+        "0x82D64248",
+        "0x82D64250",
+        "0x82D64260",
+        "0x82D64268",
+        "0x82D64270",
+        "0x82D64278",
+        "0x82D64280",
+        "0x82D64288",
+        "0x82D64290",
+        "0x82D64298",
+        "0x82D642A0",
+        "0x82D642A8",
+        "0x82D642B0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed3e8",
+      "start": "0x820ED3E8",
+      "end": "0x820ED448",
+      "slot_count": 24,
+      "constructors": [
+        {
+          "function": "0x829874C0",
+          "window_start": "0x829874F8",
+          "store": "0x8298752C",
+          "object_register": 31,
+          "object_offset": 208
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ED448",
+        "constructors": [
+          {
+            "function": "0x829874C0",
+            "window_start": "0x829874E8",
+            "store": "0x82987524",
+            "object_register": 31,
+            "object_offset": 128
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C010",
+        "0x8298C0A0",
+        "0x8298C288",
+        "0x8298C6A8",
+        "0x8298C6E0",
+        "0x8298C6E8",
+        "0x8298C800",
+        "0x8298CA28",
+        "0x8298CA30",
+        "0x8298CBA8",
+        "0x8298CD60",
+        "0x829D7438",
+        "0x829D7610"
+      ]
+    },
+    {
+      "id": "blitz-interface-82038098",
+      "start": "0x82038098",
+      "end": "0x82038110",
+      "slot_count": 30,
+      "constructors": [
+        {
+          "function": "0x824C6340",
+          "window_start": "0x824C6354",
+          "store": "0x824C636C",
+          "object_register": 3,
+          "object_offset": 208
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82038110",
+        "constructors": [
+          {
+            "function": "0x824C6340",
+            "window_start": "0x824C6354",
+            "store": "0x824C6364",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x824C6158",
+        "0x824C6160",
+        "0x824C6168",
+        "0x824C6170",
+        "0x824C6178",
+        "0x824C6180",
+        "0x824C61A8",
+        "0x824C61B0",
+        "0x824C6230",
+        "0x824C6238",
+        "0x824C6240",
+        "0x824C6248",
+        "0x824C62A0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed010",
+      "start": "0x820ED010",
+      "end": "0x820ED054",
+      "slot_count": 17,
+      "constructors": [
+        {
+          "function": "0x8299DEF0",
+          "window_start": "0x8299DF10",
+          "store": "0x8299DF50",
+          "object_register": 31,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820ED054"
+      },
+      "reviewed_leaves": [
+        "0x8298C058",
+        "0x8298C0A8",
+        "0x8298C448",
+        "0x8298C520",
+        "0x8298C6F0",
+        "0x8298C810",
+        "0x8298C930",
+        "0x8298CA38",
+        "0x8298CA40",
+        "0x8298CDD8",
+        "0x829D73D8",
+        "0x829D75B8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ec550",
+      "start": "0x820EC550",
+      "end": "0x820EC59C",
+      "slot_count": 19,
+      "constructors": [
+        {
+          "function": "0x8298C390",
+          "window_start": "0x8298C3A4",
+          "store": "0x8298C3BC",
+          "object_register": 3,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EC59C"
+      },
+      "reviewed_leaves": [
+        "0x8298C050",
+        "0x8298C098",
+        "0x8298C1D8",
+        "0x8298C278",
+        "0x8298C358",
+        "0x8298C380",
+        "0x8298C388",
+        "0x8298C698",
+        "0x8298C718",
+        "0x829D71B8",
+        "0x829D7418"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ec4b0",
+      "start": "0x820EC4B0",
+      "end": "0x820EC4FC",
+      "slot_count": 19,
+      "constructors": [
+        {
+          "function": "0x8298CCA8",
+          "window_start": "0x8298CCBC",
+          "store": "0x8298CCD4",
+          "object_register": 3,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EC4FC"
+      },
+      "reviewed_leaves": [
+        "0x8298C1A0",
+        "0x8298C230",
+        "0x8298C280",
+        "0x8298C6A0",
+        "0x8298C6D8",
+        "0x8298CA20",
+        "0x8298CBA0",
+        "0x8298CC98",
+        "0x8298CCA0",
+        "0x829D7108",
+        "0x829D7600"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ec6b8",
+      "start": "0x820EC6B8",
+      "end": "0x820EC714",
+      "slot_count": 23,
+      "constructors": [
+        {
+          "function": "0x8298BF58",
+          "window_start": "0x8298BF6C",
+          "store": "0x8298BF84",
+          "object_register": 3,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EC714"
+      },
+      "reviewed_leaves": [
+        "0x8298BF50",
+        "0x8298C1D0",
+        "0x8298C270",
+        "0x8298C320",
+        "0x8298C7F0",
+        "0x8298C838",
+        "0x8298CA78",
+        "0x8298CB80",
+        "0x8298CDC0",
+        "0x829D71B0",
+        "0x829D7698"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee168",
+      "start": "0x820EE168",
+      "end": "0x820EE210",
+      "slot_count": 42,
+      "constructors": [
+        {
+          "function": "0x829932D0",
+          "window_start": "0x829932E4",
+          "store": "0x82993310",
+          "object_register": 3,
+          "object_offset": 208
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE210",
+        "constructors": [
+          {
+            "function": "0x829932D0",
+            "window_start": "0x829932E4",
+            "store": "0x8299330C",
+            "object_register": 3,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82993258",
+        "0x82993268",
+        "0x82993270",
+        "0x82993278",
+        "0x82993280",
+        "0x82993288",
+        "0x82993290",
+        "0x829932A8",
+        "0x829932C8",
+        "0x829D7130",
+        "0x829D7300"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed448",
+      "start": "0x820ED448",
+      "end": "0x820ED494",
+      "slot_count": 19,
+      "constructors": [
+        {
+          "function": "0x829874C0",
+          "window_start": "0x829874E8",
+          "store": "0x82987524",
+          "object_register": 31,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ED494",
+        "constructors": [
+          {
+            "function": "0x829874C0",
+            "window_start": "0x829874D8",
+            "store": "0x82987514",
+            "object_register": 31,
+            "object_offset": 112
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C018",
+        "0x8298C160",
+        "0x8298C330",
+        "0x8298C338",
+        "0x8298C518",
+        "0x8298C578",
+        "0x8298C808",
+        "0x8298CDD0",
+        "0x829D7208",
+        "0x829D73A8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ec5f0",
+      "start": "0x820EC5F0",
+      "end": "0x820EC63C",
+      "slot_count": 19,
+      "constructors": [
+        {
+          "function": "0x8298C850",
+          "window_start": "0x8298C864",
+          "store": "0x8298C87C",
+          "object_register": 3,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EC63C"
+      },
+      "reviewed_leaves": [
+        "0x8298C328",
+        "0x8298C350",
+        "0x8298C538",
+        "0x8298C7F8",
+        "0x8298C840",
+        "0x8298C848",
+        "0x8298CDC8",
+        "0x829D7390",
+        "0x829D7480",
+        "0x829D7638"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee468",
+      "start": "0x820EE468",
+      "end": "0x820EE4B0",
+      "slot_count": 18,
+      "constructors": [
+        {
+          "function": "0x82997228",
+          "window_start": "0x82997248",
+          "store": "0x82997288",
+          "object_register": 31,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE4B0",
+        "constructors": [
+          {
+            "function": "0x82997228",
+            "window_start": "0x82997244",
+            "store": "0x82997284",
+            "object_register": 31,
+            "object_offset": 112
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82997418",
+        "0x82997448",
+        "0x82997460",
+        "0x82997470",
+        "0x82997478",
+        "0x82997480",
+        "0x829D7110",
+        "0x829D7428",
+        "0x829D7608"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ebd78",
+      "start": "0x820EBD78",
+      "end": "0x820EBDC4",
+      "slot_count": 19,
+      "constructors": [
+        {
+          "function": "0x82983F88",
+          "window_start": "0x82983FA8",
+          "store": "0x82983FE8",
+          "object_register": 31,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EBDC4"
+      },
+      "reviewed_leaves": [
+        "0x8298C2C0",
+        "0x8298C360",
+        "0x8298C528",
+        "0x8298C6B0",
+        "0x8298C6F8",
+        "0x8298C700",
+        "0x8298CD70",
+        "0x829D7210",
+        "0x829D7568"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ec988",
+      "start": "0x820EC988",
+      "end": "0x820EC9D4",
+      "slot_count": 19,
+      "constructors": [
+        {
+          "function": "0x8298CAA0",
+          "window_start": "0x8298CAB4",
+          "store": "0x8298CACC",
+          "object_register": 3,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EC9D4"
+      },
+      "reviewed_leaves": [
+        "0x8298C048",
+        "0x8298C158",
+        "0x8298C530",
+        "0x8298C568",
+        "0x8298C6C8",
+        "0x8298CA90",
+        "0x8298CA98",
+        "0x829D7140",
+        "0x829D7468"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eb9a0",
+      "start": "0x820EB9A0",
+      "end": "0x820EBA14",
+      "slot_count": 29,
+      "constructors": [
+        {
+          "function": "0x8298C458",
+          "window_start": "0x8298C46C",
+          "store": "0x8298C484",
+          "object_register": 3,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EBA14"
+      },
+      "reviewed_leaves": [
+        "0x8298C1F0",
+        "0x8298C2A0",
+        "0x8298C450",
+        "0x8298C6B8",
+        "0x8298C948",
+        "0x8298CD78",
+        "0x829D70A8",
+        "0x829D72B0",
+        "0x829D7448"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ef8f0",
+      "start": "0x820EF8F0",
+      "end": "0x820EF9F4",
+      "slot_count": 65,
+      "constructors": [
+        {
+          "function": "0x829A4B88",
+          "window_start": "0x829A4BA8",
+          "store": "0x829A4BE8",
+          "object_register": 31,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EF9F4",
+        "constructors": [
+          {
+            "function": "0x829A4B88",
+            "window_start": "0x829A4BA0",
+            "store": "0x829A4BE0",
+            "object_register": 31,
+            "object_offset": 112
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829A4E08",
+        "0x829A4E10",
+        "0x829A4E20",
+        "0x829A4E30",
+        "0x829A4E38",
+        "0x829A4E40",
+        "0x829A4E50",
+        "0x829D74B0",
+        "0x829D7658"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eb5d0",
+      "start": "0x820EB5D0",
+      "end": "0x820EB778",
+      "slot_count": 106,
+      "constructors": [
+        {
+          "function": "0x8297E520",
+          "window_start": "0x8297E534",
+          "store": "0x8297E560",
+          "object_register": 3,
+          "object_offset": 208
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EB778",
+        "constructors": [
+          {
+            "function": "0x8297E520",
+            "window_start": "0x8297E534",
+            "store": "0x8297E55C",
+            "object_register": 3,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C080",
+        "0x8298C248",
+        "0x8298C250",
+        "0x8298C2E0",
+        "0x8298C310",
+        "0x8298C820",
+        "0x8298C958",
+        "0x8298C960",
+        "0x8298CDA0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed5a8",
+      "start": "0x820ED5A8",
+      "end": "0x820ED5F4",
+      "slot_count": 19,
+      "constructors": [
+        {
+          "function": "0x8298C738",
+          "window_start": "0x8298C74C",
+          "store": "0x8298C764",
+          "object_register": 3,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820ED5F4"
+      },
+      "reviewed_leaves": [
+        "0x8298C1B8",
+        "0x8298C208",
+        "0x8298C558",
+        "0x8298C5A0",
+        "0x8298C710",
+        "0x8298C730",
+        "0x829D7260",
+        "0x829D75D8"
+      ]
+    },
+    {
+      "id": "blitz-interface-82156214",
+      "start": "0x82156214",
+      "end": "0x82156244",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCAE30",
+          "window_start": "0x82BCAE68",
+          "store": "0x82BCAE90",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82156244",
+        "constructors": [
+          {
+            "function": "0x82BCB080",
+            "window_start": "0x82BCB0B8",
+            "store": "0x82BCB0E8",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCAEF8",
+        "0x82BCAF00",
+        "0x82BCAF08",
+        "0x82BCAF10",
+        "0x82BCAF18",
+        "0x82BCAF20",
+        "0x82BCAF28"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ec888",
+      "start": "0x820EC888",
+      "end": "0x820EC934",
+      "slot_count": 43,
+      "constructors": [
+        {
+          "function": "0x8298C5C0",
+          "window_start": "0x8298C5D4",
+          "store": "0x8298C5EC",
+          "object_register": 3,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EC934"
+      },
+      "reviewed_leaves": [
+        "0x8298C300",
+        "0x8298C348",
+        "0x8298C570",
+        "0x8298C5B0",
+        "0x8298C5B8",
+        "0x829D7278",
+        "0x829D7370"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed180",
+      "start": "0x820ED180",
+      "end": "0x820ED1A8",
+      "slot_count": 10,
+      "constructors": [
+        {
+          "function": "0x82985D88",
+          "window_start": "0x82985D9C",
+          "store": "0x82985DC4",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ED1A8",
+        "constructors": [
+          {
+            "function": "0x82985D88",
+            "window_start": "0x82985D9C",
+            "store": "0x82985DBC",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C1C0",
+        "0x8298C318",
+        "0x8298C378",
+        "0x8298CD80",
+        "0x829D72C8",
+        "0x829D76B8"
+      ]
+    },
+    {
+      "id": "blitz-interface-82155fd4",
+      "start": "0x82155FD4",
+      "end": "0x82156004",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCA050",
+          "window_start": "0x82BCA088",
+          "store": "0x82BCA0B0",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82156004",
+        "constructors": [
+          {
+            "function": "0x82BCA2A0",
+            "window_start": "0x82BCA2D8",
+            "store": "0x82BCA308",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCA118",
+        "0x82BCA120",
+        "0x82BCA128",
+        "0x82BCA138",
+        "0x82BCA140",
+        "0x82BCA148"
+      ]
+    },
+    {
+      "id": "blitz-interface-82156034",
+      "start": "0x82156034",
+      "end": "0x82156064",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCA2A0",
+          "window_start": "0x82BCA2D8",
+          "store": "0x82BCA300",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82156064",
+        "constructors": [
+          {
+            "function": "0x82BCA4F0",
+            "window_start": "0x82BCA528",
+            "store": "0x82BCA558",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCA368",
+        "0x82BCA370",
+        "0x82BCA378",
+        "0x82BCA380",
+        "0x82BCA390",
+        "0x82BCA398"
+      ]
+    },
+    {
+      "id": "blitz-interface-82156094",
+      "start": "0x82156094",
+      "end": "0x821560C4",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCA4F0",
+          "window_start": "0x82BCA528",
+          "store": "0x82BCA550",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x821560C4",
+        "constructors": [
+          {
+            "function": "0x82BCA740",
+            "window_start": "0x82BCA778",
+            "store": "0x82BCA7A8",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCA5C0",
+        "0x82BCA5C8",
+        "0x82BCA5D0",
+        "0x82BCA5D8",
+        "0x82BCA5E0",
+        "0x82BCA5E8"
+      ]
+    },
+    {
+      "id": "blitz-interface-821560f4",
+      "start": "0x821560F4",
+      "end": "0x82156124",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCA740",
+          "window_start": "0x82BCA778",
+          "store": "0x82BCA7A0",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82156124",
+        "constructors": [
+          {
+            "function": "0x82BCA990",
+            "window_start": "0x82BCA9C8",
+            "store": "0x82BCA9F8",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCA808",
+        "0x82BCA810",
+        "0x82BCA818",
+        "0x82BCA820",
+        "0x82BCA828",
+        "0x82BCA830"
+      ]
+    },
+    {
+      "id": "blitz-interface-82156154",
+      "start": "0x82156154",
+      "end": "0x82156184",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCA990",
+          "window_start": "0x82BCA9C8",
+          "store": "0x82BCA9F0",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82156184",
+        "constructors": [
+          {
+            "function": "0x82BCABE0",
+            "window_start": "0x82BCAC18",
+            "store": "0x82BCAC48",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCAA58",
+        "0x82BCAA60",
+        "0x82BCAA68",
+        "0x82BCAA78",
+        "0x82BCAA80",
+        "0x82BCAA88"
+      ]
+    },
+    {
+      "id": "blitz-interface-821561b4",
+      "start": "0x821561B4",
+      "end": "0x821561E4",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCABE0",
+          "window_start": "0x82BCAC18",
+          "store": "0x82BCAC40",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x821561E4",
+        "constructors": [
+          {
+            "function": "0x82BCAE30",
+            "window_start": "0x82BCAE68",
+            "store": "0x82BCAE98",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCACB0",
+        "0x82BCACB8",
+        "0x82BCACC0",
+        "0x82BCACC8",
+        "0x82BCACD0",
+        "0x82BCACD8"
+      ]
+    },
+    {
+      "id": "blitz-interface-82156274",
+      "start": "0x82156274",
+      "end": "0x821562A4",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCB080",
+          "window_start": "0x82BCB0B8",
+          "store": "0x82BCB0E0",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x821562A4",
+        "constructors": [
+          {
+            "function": "0x82BCB2D0",
+            "window_start": "0x82BCB308",
+            "store": "0x82BCB338",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCB150",
+        "0x82BCB158",
+        "0x82BCB160",
+        "0x82BCB168",
+        "0x82BCB170",
+        "0x82BCB178"
+      ]
+    },
+    {
+      "id": "blitz-interface-821562d4",
+      "start": "0x821562D4",
+      "end": "0x82156304",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCB2D0",
+          "window_start": "0x82BCB308",
+          "store": "0x82BCB330",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82156304",
+        "constructors": [
+          {
+            "function": "0x82BCB520",
+            "window_start": "0x82BCB558",
+            "store": "0x82BCB588",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCB3A0",
+        "0x82BCB3A8",
+        "0x82BCB3B0",
+        "0x82BCB3B8",
+        "0x82BCB3C0",
+        "0x82BCB3C8"
+      ]
+    },
+    {
+      "id": "blitz-interface-82156334",
+      "start": "0x82156334",
+      "end": "0x82156364",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCB520",
+          "window_start": "0x82BCB558",
+          "store": "0x82BCB580",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82156364",
+        "constructors": [
+          {
+            "function": "0x82BCB770",
+            "window_start": "0x82BCB7A8",
+            "store": "0x82BCB7D8",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCB5E8",
+        "0x82BCB5F0",
+        "0x82BCB600",
+        "0x82BCB608",
+        "0x82BCB610",
+        "0x82BCB618"
+      ]
+    },
+    {
+      "id": "blitz-interface-82156394",
+      "start": "0x82156394",
+      "end": "0x821563C4",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BCB770",
+          "window_start": "0x82BCB7A8",
+          "store": "0x82BCB7D0",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x821563C4",
+        "constructors": [
+          {
+            "function": "0x82BCBA00",
+            "window_start": "0x82BCBA38",
+            "store": "0x82BCBA68",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BCB838",
+        "0x82BCB840",
+        "0x82BCB848",
+        "0x82BCB858",
+        "0x82BCB860",
+        "0x82BCB868"
+      ]
+    },
+    {
+      "id": "blitz-interface-8215cd18",
+      "start": "0x8215CD18",
+      "end": "0x8215CD48",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x82BF5A50",
+          "window_start": "0x82BF5A84",
+          "store": "0x82BF5AB4",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8215CD48",
+        "constructors": [
+          {
+            "function": "0x82BF5A50",
+            "window_start": "0x82BF5A84",
+            "store": "0x82BF5AAC",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BF5B18",
+        "0x82BF5B20",
+        "0x82BF5B28",
+        "0x82BF5B30",
+        "0x82BF5B40",
+        "0x82BF5B48"
+      ]
+    },
+    {
+      "id": "blitz-interface-8215cd78",
+      "start": "0x8215CD78",
+      "end": "0x8215CDAC",
+      "slot_count": 13,
+      "constructors": [
+        {
+          "function": "0x82BF5C80",
+          "window_start": "0x82BF5CB8",
+          "store": "0x82BF5CE4",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8215CDAC",
+        "constructors": [
+          {
+            "function": "0x82BF5C80",
+            "window_start": "0x82BF5CB8",
+            "store": "0x82BF5CDC",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BF5D50",
+        "0x82BF5D58",
+        "0x82BF5D60",
+        "0x82BF5D68",
+        "0x82BF5D70",
+        "0x82BF5F00"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee36c",
+      "start": "0x820EE36C",
+      "end": "0x820EE3A8",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x82993EE8",
+          "window_start": "0x82993F00",
+          "store": "0x82993F3C",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE3A8",
+        "constructors": [
+          {
+            "function": "0x82993EE8",
+            "window_start": "0x82993F00",
+            "store": "0x82993F38",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82993F80",
+        "0x82993F88",
+        "0x829AE498",
+        "0x829D7128",
+        "0x829D7450",
+        "0x829D7618"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee4dc",
+      "start": "0x820EE4DC",
+      "end": "0x820EE518",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x82997228",
+          "window_start": "0x82997240",
+          "store": "0x8299727C",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE518",
+        "constructors": [
+          {
+            "function": "0x82997228",
+            "window_start": "0x82997240",
+            "store": "0x82997278",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82997420",
+        "0x82997450",
+        "0x82997458",
+        "0x829D7118",
+        "0x829D72F8",
+        "0x829D7490"
+      ]
+    },
+    {
+      "id": "blitz-interface-821563f4",
+      "start": "0x821563F4",
+      "end": "0x82156430",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x82BCBA00",
+          "window_start": "0x82BCBA38",
+          "store": "0x82BCBA60",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x82156430"
+      },
+      "reviewed_leaves": [
+        "0x82BCBAC8",
+        "0x82BCBAD8",
+        "0x82BCBAE0",
+        "0x82BCBAE8",
+        "0x82BCBAF0",
+        "0x82BCBAF8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ecf70",
+      "start": "0x820ECF70",
+      "end": "0x820ECFC8",
+      "slot_count": 22,
+      "constructors": [
+        {
+          "function": "0x82984E28",
+          "window_start": "0x82984E3C",
+          "store": "0x82984E58",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ECFC8",
+        "constructors": [
+          {
+            "function": "0x82984E28",
+            "window_start": "0x82984E3C",
+            "store": "0x82984E54",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C218",
+        "0x8298C5A8",
+        "0x8298C6C0",
+        "0x829D70D8",
+        "0x829D72D0",
+        "0x829D7460"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ec778",
+      "start": "0x820EC778",
+      "end": "0x820EC7D4",
+      "slot_count": 23,
+      "constructors": [
+        {
+          "function": "0x8298CBE0",
+          "window_start": "0x8298CBF4",
+          "store": "0x8298CC0C",
+          "object_register": 3,
+          "object_offset": 128
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EC7D4"
+      },
+      "reviewed_leaves": [
+        "0x8298C198",
+        "0x8298C268",
+        "0x8298C690",
+        "0x8298CA18",
+        "0x8298CBD8",
+        "0x829D7408"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eb838",
+      "start": "0x820EB838",
+      "end": "0x820EB8B8",
+      "slot_count": 32,
+      "constructors": [
+        {
+          "function": "0x829981F8",
+          "window_start": "0x82998218",
+          "store": "0x82998238",
+          "object_register": 31,
+          "object_offset": 40
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EB8B8",
+        "constructors": [
+          {
+            "function": "0x829981F8",
+            "window_start": "0x82998218",
+            "store": "0x8299823C",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C078",
+        "0x8298C180",
+        "0x8298C950",
+        "0x8298CB68",
+        "0x829D7160",
+        "0x829D7648"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed284",
+      "start": "0x820ED284",
+      "end": "0x820ED2B0",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x8298C980",
+          "window_start": "0x8298C994",
+          "store": "0x8298C9AC",
+          "object_register": 3,
+          "object_offset": 56
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820ED2B0"
+      },
+      "reviewed_leaves": [
+        "0x8298C040",
+        "0x8298C978",
+        "0x8298CDB8",
+        "0x829D73C8",
+        "0x829D7680"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed4c0",
+      "start": "0x820ED4C0",
+      "end": "0x820ED4FC",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x829874C0",
+          "window_start": "0x829874D8",
+          "store": "0x82987504",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820ED4FC"
+      },
+      "reviewed_leaves": [
+        "0x8298C020",
+        "0x8298C720",
+        "0x8298CB88",
+        "0x829D7028",
+        "0x829D73B0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee8b4",
+      "start": "0x820EE8B4",
+      "end": "0x820EE8F0",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x829996F8",
+          "window_start": "0x82999710",
+          "store": "0x8299974C",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE8F0",
+        "constructors": [
+          {
+            "function": "0x829996F8",
+            "window_start": "0x82999710",
+            "store": "0x82999748",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829997A8",
+        "0x829997B0",
+        "0x829D7100",
+        "0x829D7530",
+        "0x829D75F8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eeaf4",
+      "start": "0x820EEAF4",
+      "end": "0x820EEB30",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x8299A1D0",
+          "window_start": "0x8299A1E8",
+          "store": "0x8299A224",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EEB30",
+        "constructors": [
+          {
+            "function": "0x8299A1D0",
+            "window_start": "0x8299A1E8",
+            "store": "0x8299A220",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8299A280",
+        "0x829AE3F8",
+        "0x829D70F0",
+        "0x829D72E0",
+        "0x829D7478"
+      ]
+    },
+    {
+      "id": "blitz-interface-820efa20",
+      "start": "0x820EFA20",
+      "end": "0x820EFA5C",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x829A4B88",
+          "window_start": "0x829A4BA0",
+          "store": "0x829A4BDC",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EFA5C"
+      },
+      "reviewed_leaves": [
+        "0x829A4E18",
+        "0x829A4E58",
+        "0x829D7170",
+        "0x829D7340",
+        "0x829D7660"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eccf0",
+      "start": "0x820ECCF0",
+      "end": "0x820ECD2C",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x82A26200",
+          "window_start": "0x82A26290",
+          "store": "0x82A262B4",
+          "object_register": 31,
+          "object_offset": 836
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820ECD2C"
+      },
+      "reviewed_leaves": [
+        "0x8298C028",
+        "0x8298C290",
+        "0x8298C2C8",
+        "0x829D7250",
+        "0x829D7570"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eb340",
+      "start": "0x820EB340",
+      "end": "0x820EB380",
+      "slot_count": 16,
+      "constructors": [
+        {
+          "function": "0x8297E1D8",
+          "window_start": "0x8297E1EC",
+          "store": "0x8297E208",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EB380",
+        "constructors": [
+          {
+            "function": "0x8297E1D8",
+            "window_start": "0x8297E1EC",
+            "store": "0x8297E204",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C2A8",
+        "0x8298C550",
+        "0x829D7058",
+        "0x829D7198",
+        "0x829D7360"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ebca0",
+      "start": "0x820EBCA0",
+      "end": "0x820EBCE0",
+      "slot_count": 16,
+      "constructors": [
+        {
+          "function": "0x8297F180",
+          "window_start": "0x8297F194",
+          "store": "0x8297F1BC",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EBCE0",
+        "constructors": [
+          {
+            "function": "0x8297F180",
+            "window_start": "0x8297F194",
+            "store": "0x8297F1B4",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C068",
+        "0x8298C680",
+        "0x8298CA58",
+        "0x8298CDE8",
+        "0x829D76A8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ecb10",
+      "start": "0x820ECB10",
+      "end": "0x820ECB50",
+      "slot_count": 16,
+      "constructors": [
+        {
+          "function": "0x82983B00",
+          "window_start": "0x82983B14",
+          "store": "0x82983B30",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ECB50",
+        "constructors": [
+          {
+            "function": "0x82983B00",
+            "window_start": "0x82983B14",
+            "store": "0x82983B2C",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C060",
+        "0x8298CD90",
+        "0x829D7158",
+        "0x829D7498",
+        "0x829D7640"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eb778",
+      "start": "0x820EB778",
+      "end": "0x820EB7BC",
+      "slot_count": 17,
+      "constructors": [
+        {
+          "function": "0x8297E520",
+          "window_start": "0x8297E534",
+          "store": "0x8297E55C",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EB7BC"
+      },
+      "reviewed_leaves": [
+        "0x8298C1B0",
+        "0x8298C258",
+        "0x8298CA68",
+        "0x829D7190",
+        "0x829D7678"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee210",
+      "start": "0x820EE210",
+      "end": "0x820EE254",
+      "slot_count": 17,
+      "constructors": [
+        {
+          "function": "0x829932D0",
+          "window_start": "0x829932E4",
+          "store": "0x8299330C",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EE254"
+      },
+      "reviewed_leaves": [
+        "0x82993260",
+        "0x82993298",
+        "0x829932B8",
+        "0x829D7050",
+        "0x829D7258"
+      ]
+    },
+    {
+      "id": "blitz-interface-82212f28",
+      "start": "0x82212F28",
+      "end": "0x82212F9C",
+      "slot_count": 29,
+      "constructors": [
+        {
+          "function": "0x833E1558",
+          "window_start": "0x833E1598",
+          "store": "0x833E15A8",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x82212F9C"
+      },
+      "reviewed_leaves": [
+        "0x833E1688",
+        "0x833E1690",
+        "0x833E1698",
+        "0x833E16A0",
+        "0x833E16A8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eca18",
+      "start": "0x820ECA18",
+      "end": "0x820ECA44",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x829836B8",
+          "window_start": "0x829836CC",
+          "store": "0x829836F8",
+          "object_register": 3,
+          "object_offset": 24
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820ECA44"
+      },
+      "reviewed_leaves": [
+        "0x8298C188",
+        "0x829D71A0",
+        "0x829D7368",
+        "0x829D7688"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed154",
+      "start": "0x820ED154",
+      "end": "0x820ED180",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82985D88",
+          "window_start": "0x82985D9C",
+          "store": "0x82985DC8",
+          "object_register": 3,
+          "object_offset": 24
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ED180",
+        "constructors": [
+          {
+            "function": "0x82985D88",
+            "window_start": "0x82985D9C",
+            "store": "0x82985DC4",
+            "object_register": 3,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C2E8",
+        "0x829D70C8",
+        "0x829D71D8",
+        "0x829D7388"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ece98",
+      "start": "0x820ECE98",
+      "end": "0x820ECEC8",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x829846C0",
+          "window_start": "0x829846D4",
+          "store": "0x829846FC",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ECEC8",
+        "constructors": [
+          {
+            "function": "0x829846C0",
+            "window_start": "0x829846D4",
+            "store": "0x829846F4",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C678",
+        "0x8298CDE0",
+        "0x829D73E8",
+        "0x829D76A0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ecdc4",
+      "start": "0x820ECDC4",
+      "end": "0x820ECDF4",
+      "slot_count": 12,
+      "constructors": [
+        {
+          "function": "0x8299CD58",
+          "window_start": "0x8299CDC4",
+          "store": "0x8299CDE0",
+          "object_register": 1,
+          "object_offset": 116
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820ECDF4"
+      },
+      "reviewed_leaves": [
+        "0x8298C220",
+        "0x8298C560",
+        "0x829D7200",
+        "0x829D76E0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eb00c",
+      "start": "0x820EB00C",
+      "end": "0x820EB048",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x8297B6B0",
+          "window_start": "0x8297B6C4",
+          "store": "0x8297B6E0",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EB048",
+        "constructors": [
+          {
+            "function": "0x8297B6B0",
+            "window_start": "0x8297B6C4",
+            "store": "0x8297B6DC",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C200",
+        "0x8298C968",
+        "0x8298CDA8",
+        "0x829D7708"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee7f4",
+      "start": "0x820EE7F4",
+      "end": "0x820EE830",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x829993A8",
+          "window_start": "0x829993C0",
+          "store": "0x829993FC",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE830",
+        "constructors": [
+          {
+            "function": "0x829993A8",
+            "window_start": "0x829993C0",
+            "store": "0x829993F8",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82999470",
+        "0x829D71E8",
+        "0x829D72F0",
+        "0x829D7488"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eea34",
+      "start": "0x820EEA34",
+      "end": "0x820EEA70",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x82999D08",
+          "window_start": "0x82999D20",
+          "store": "0x82999D5C",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EEA70",
+        "constructors": [
+          {
+            "function": "0x82999D08",
+            "window_start": "0x82999D20",
+            "store": "0x82999D58",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82999DD8",
+        "0x829D7288",
+        "0x829D7378",
+        "0x829D7528"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eec98",
+      "start": "0x820EEC98",
+      "end": "0x820EECD4",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x8299B778",
+          "window_start": "0x8299B790",
+          "store": "0x8299B7CC",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EECD4"
+      },
+      "reviewed_leaves": [
+        "0x8299B830",
+        "0x829D7148",
+        "0x829D7320",
+        "0x829D74B8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eca48",
+      "start": "0x820ECA48",
+      "end": "0x820ECA88",
+      "slot_count": 16,
+      "constructors": [
+        {
+          "function": "0x829836B8",
+          "window_start": "0x829836CC",
+          "store": "0x829836F4",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ECA88",
+        "constructors": [
+          {
+            "function": "0x829836B8",
+            "window_start": "0x829836CC",
+            "store": "0x829836EC",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C260",
+        "0x829D7068",
+        "0x829D7270",
+        "0x829D7598"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f40a4",
+      "start": "0x820F40A4",
+      "end": "0x820F40C0",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82A0D148",
+          "window_start": "0x82A0D168",
+          "store": "0x82A0D198",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F40C0",
+        "constructors": [
+          {
+            "function": "0x82A0D148",
+            "window_start": "0x82A0D168",
+            "store": "0x82A0D194",
+            "object_register": 31,
+            "object_offset": 8
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A0D4F8",
+        "0x82A0D508",
+        "0x82A0D510"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f6ed8",
+      "start": "0x820F6ED8",
+      "end": "0x820F6EF4",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82A2C1A8",
+          "window_start": "0x82A2C1C8",
+          "store": "0x82A2C1F8",
+          "object_register": 30,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820F6EF4"
+      },
+      "reviewed_leaves": [
+        "0x82A2C398",
+        "0x82A2C3A8",
+        "0x82A2C3B0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f6f7c",
+      "start": "0x820F6F7C",
+      "end": "0x820F6F98",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82A2C6F0",
+          "window_start": "0x82A2C704",
+          "store": "0x82A2C720",
+          "object_register": 3,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F6F98",
+        "constructors": [
+          {
+            "function": "0x82A2C440",
+            "window_start": "0x82A2C464",
+            "store": "0x82A2C498",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A2C6B8",
+        "0x82A2C6C8",
+        "0x82A2C6D0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f0394",
+      "start": "0x820F0394",
+      "end": "0x820F03B8",
+      "slot_count": 9,
+      "constructors": [
+        {
+          "function": "0x829BB750",
+          "window_start": "0x829BB75C",
+          "store": "0x829BB780",
+          "object_register": 3,
+          "object_offset": 176
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F03B8",
+        "constructors": [
+          {
+            "function": "0x829BB750",
+            "window_start": "0x829BB75C",
+            "store": "0x829BB778",
+            "object_register": 3,
+            "object_offset": 8
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D70B8",
+        "0x829D71D0",
+        "0x829D7380"
+      ]
+    },
+    {
+      "id": "blitz-interface-8200f868",
+      "start": "0x8200F868",
+      "end": "0x8200F894",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82378E40",
+          "window_start": "0x82378E54",
+          "store": "0x82378E68",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8200F894"
+      },
+      "reviewed_leaves": [
+        "0x83474288",
+        "0x834742A0",
+        "0x834742C8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ebc70",
+      "start": "0x820EBC70",
+      "end": "0x820EBC9C",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x8297F180",
+          "window_start": "0x8297F194",
+          "store": "0x8297F1C0",
+          "object_register": 3,
+          "object_offset": 24
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EBC9C"
+      },
+      "reviewed_leaves": [
+        "0x829D70A0",
+        "0x829D7500",
+        "0x829D75C8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eb0a0",
+      "start": "0x820EB0A0",
+      "end": "0x820EB0CC",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x8297F8B0",
+          "window_start": "0x8297F950",
+          "store": "0x8297F984",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EB0CC"
+      },
+      "reviewed_leaves": [
+        "0x8298C828",
+        "0x829D72B8",
+        "0x829D7620"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ecb94",
+      "start": "0x820ECB94",
+      "end": "0x820ECBC0",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82983F88",
+          "window_start": "0x82983FA4",
+          "store": "0x82983FE4",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ECBC0",
+        "constructors": [
+          {
+            "function": "0x82983F88",
+            "window_start": "0x82983FA0",
+            "store": "0x82983FDC",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C0B0",
+        "0x829D7550",
+        "0x829D7700"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed22c",
+      "start": "0x820ED22C",
+      "end": "0x820ED258",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x8298C0C0",
+          "window_start": "0x8298C0D4",
+          "store": "0x8298C0EC",
+          "object_register": 3,
+          "object_offset": 56
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ED258",
+        "constructors": [
+          {
+            "function": "0x829CD3C8",
+            "window_start": "0x829CD3E0",
+            "store": "0x829CD3F8",
+            "object_register": 31,
+            "object_offset": 56
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298C210",
+        "0x8298C2B8",
+        "0x829D7230"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee4b0",
+      "start": "0x820EE4B0",
+      "end": "0x820EE4DC",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82997228",
+          "window_start": "0x82997244",
+          "store": "0x82997284",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE4DC",
+        "constructors": [
+          {
+            "function": "0x82997228",
+            "window_start": "0x82997240",
+            "store": "0x8299727C",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82997430",
+        "0x829D7080",
+        "0x829D72A0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eea08",
+      "start": "0x820EEA08",
+      "end": "0x820EEA34",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82999D08",
+          "window_start": "0x82999D24",
+          "store": "0x82999D64",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EEA34",
+        "constructors": [
+          {
+            "function": "0x82999D08",
+            "window_start": "0x82999D20",
+            "store": "0x82999D5C",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D7238",
+        "0x829D7348",
+        "0x829D74E0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ef9f4",
+      "start": "0x820EF9F4",
+      "end": "0x820EFA20",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x829A4B88",
+          "window_start": "0x829A4BA0",
+          "store": "0x829A4BE0",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EFA20",
+        "constructors": [
+          {
+            "function": "0x829A4B88",
+            "window_start": "0x829A4BA0",
+            "store": "0x829A4BDC",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829A4DF0",
+        "0x829D7138",
+        "0x829D7628"
+      ]
+    },
+    {
+      "id": "blitz-interface-8217acf8",
+      "start": "0x8217ACF8",
+      "end": "0x8217AD24",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82CDFD90",
+          "window_start": "0x82CDFDAC",
+          "store": "0x82CDFDEC",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8217AD24",
+        "constructors": [
+          {
+            "function": "0x82CDFD90",
+            "window_start": "0x82CDFDA8",
+            "store": "0x82CDFDE4",
+            "object_register": 31,
+            "object_offset": 8
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82CE0128",
+        "0x82CE0148",
+        "0x82CE0160"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee974",
+      "start": "0x820EE974",
+      "end": "0x820EE9B0",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x82999A48",
+          "window_start": "0x82999A60",
+          "store": "0x82999A9C",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE9B0",
+        "constructors": [
+          {
+            "function": "0x82999A48",
+            "window_start": "0x82999A60",
+            "store": "0x82999A98",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82999B08",
+        "0x82999B10",
+        "0x829D7328"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eebb4",
+      "start": "0x820EEBB4",
+      "end": "0x820EEBF0",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x8299AE20",
+          "window_start": "0x8299AE38",
+          "store": "0x8299AE74",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EEBF0",
+        "constructors": [
+          {
+            "function": "0x8299AE20",
+            "window_start": "0x8299AE38",
+            "store": "0x8299AE70",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8299AEC8",
+        "0x8299AED0",
+        "0x829D71E0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eedd4",
+      "start": "0x820EEDD4",
+      "end": "0x820EEE10",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x8299DEF0",
+          "window_start": "0x8299DF08",
+          "store": "0x8299DF44",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EEE10",
+        "constructors": [
+          {
+            "function": "0x8299DEF0",
+            "window_start": "0x8299DF08",
+            "store": "0x8299DF40",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8299DFA8",
+        "0x829D7090",
+        "0x829D72A8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820efc44",
+      "start": "0x820EFC44",
+      "end": "0x820EFC80",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x829A5960",
+          "window_start": "0x829A5978",
+          "store": "0x829A59B4",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EFC80",
+        "constructors": [
+          {
+            "function": "0x829A5960",
+            "window_start": "0x829A5978",
+            "store": "0x829A59B0",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829A5A20",
+        "0x829A5A28",
+        "0x829D75E0"
+      ]
+    },
+    {
+      "id": "blitz-interface-82184f14",
+      "start": "0x82184F14",
+      "end": "0x82184F50",
+      "slot_count": 15,
+      "constructors": [
+        {
+          "function": "0x82D7ADA8",
+          "window_start": "0x82D7ADC0",
+          "store": "0x82D7ADD4",
+          "object_register": 31,
+          "object_offset": 4
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82184F50",
+        "constructors": [
+          {
+            "function": "0x82D7AE10",
+            "window_start": "0x82D7AE34",
+            "store": "0x82D7AE48",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82D7ACB8",
+        "0x82D7ACC8",
+        "0x82D7ACE8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f6d58",
+      "start": "0x820F6D58",
+      "end": "0x820F6DA8",
+      "slot_count": 20,
+      "constructors": [
+        {
+          "function": "0x82A290D8",
+          "window_start": "0x82A29118",
+          "store": "0x82A29154",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F6DA8",
+        "constructors": [
+          {
+            "function": "0x82A290D8",
+            "window_start": "0x82A29110",
+            "store": "0x82A2914C",
+            "object_register": 31,
+            "object_offset": 8
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A2B188",
+        "0x82A2B198",
+        "0x82A2B1A0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ebaf8",
+      "start": "0x820EBAF8",
+      "end": "0x820EBB6C",
+      "slot_count": 29,
+      "constructors": [
+        {
+          "function": "0x8297EE90",
+          "window_start": "0x8297EEA4",
+          "store": "0x8297EEC0",
+          "object_register": 3,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EBB6C"
+      },
+      "reviewed_leaves": [
+        "0x8298C918",
+        "0x829D7220",
+        "0x829D73C0"
+      ]
+    },
+    {
+      "id": "blitz-interface-82179ea4",
+      "start": "0x82179EA4",
+      "end": "0x82179F1C",
+      "slot_count": 30,
+      "constructors": [
+        {
+          "function": "0x82CC0028",
+          "window_start": "0x82CC0070",
+          "store": "0x82CC0080",
+          "object_register": 31,
+          "object_offset": 44
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x82179F1C"
+      },
+      "reviewed_leaves": [
+        "0x82CD4810",
+        "0x82CD4820",
+        "0x82CDDF90"
+      ]
+    },
+    {
+      "id": "blitz-interface-82180e20",
+      "start": "0x82180E20",
+      "end": "0x82180E34",
+      "slot_count": 5,
+      "constructors": [
+        {
+          "function": "0x82D67530",
+          "window_start": "0x82D67540",
+          "store": "0x82D67564",
+          "object_register": 3,
+          "object_offset": 36
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82180E34",
+        "constructors": [
+          {
+            "function": "0x82D67530",
+            "window_start": "0x82D67540",
+            "store": "0x82D6755C",
+            "object_register": 3,
+            "object_offset": 32
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82D67030",
+        "0x82D67528"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee400",
+      "start": "0x820EE400",
+      "end": "0x820EE41C",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82994BA8",
+          "window_start": "0x82994BB8",
+          "store": "0x82994BD4",
+          "object_register": 3,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EE41C"
+      },
+      "reviewed_leaves": [
+        "0x829D7168",
+        "0x829D7338"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f03b8",
+      "start": "0x820F03B8",
+      "end": "0x820F03D4",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x829BB750",
+          "window_start": "0x829BB75C",
+          "store": "0x829BB778",
+          "object_register": 3,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820F03D4"
+      },
+      "reviewed_leaves": [
+        "0x829D7048",
+        "0x829D7580"
+      ]
+    },
+    {
+      "id": "blitz-interface-8217b690",
+      "start": "0x8217B690",
+      "end": "0x8217B6AC",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82CE6298",
+          "window_start": "0x82CE62C8",
+          "store": "0x82CE62F4",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8217B6AC"
+      },
+      "reviewed_leaves": [
+        "0x829D71F8",
+        "0x829D76D8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ece6c",
+      "start": "0x820ECE6C",
+      "end": "0x820ECE98",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x829846C0",
+          "window_start": "0x829846D4",
+          "store": "0x82984700",
+          "object_register": 3,
+          "object_offset": 24
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ECE98",
+        "constructors": [
+          {
+            "function": "0x829846C0",
+            "window_start": "0x829846D4",
+            "store": "0x829846FC",
+            "object_register": 3,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298CBB0",
+        "0x829D75C0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee7c8",
+      "start": "0x820EE7C8",
+      "end": "0x820EE7F4",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x829993A8",
+          "window_start": "0x829993C4",
+          "store": "0x82999404",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE7F4",
+        "constructors": [
+          {
+            "function": "0x829993A8",
+            "window_start": "0x829993C0",
+            "store": "0x829993FC",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D7298",
+        "0x829D7420"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee948",
+      "start": "0x820EE948",
+      "end": "0x820EE974",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82999A48",
+          "window_start": "0x82999A64",
+          "store": "0x82999AA4",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE974",
+        "constructors": [
+          {
+            "function": "0x82999A48",
+            "window_start": "0x82999A60",
+            "store": "0x82999A9C",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D72E8",
+        "0x829D76C8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eeac8",
+      "start": "0x820EEAC8",
+      "end": "0x820EEAF4",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x8299A1D0",
+          "window_start": "0x8299A1EC",
+          "store": "0x8299A22C",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EEAF4",
+        "constructors": [
+          {
+            "function": "0x8299A1D0",
+            "window_start": "0x8299A1E8",
+            "store": "0x8299A224",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8299A268",
+        "0x829D7070"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f1a78",
+      "start": "0x820F1A78",
+      "end": "0x820F1AA4",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x829E6500",
+          "window_start": "0x829E6520",
+          "store": "0x829E6550",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F1AA4",
+        "constructors": [
+          {
+            "function": "0x829E6500",
+            "window_start": "0x829E6520",
+            "store": "0x829E6548",
+            "object_register": 31,
+            "object_offset": 8
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829E6708",
+        "0x829E6710"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f4e60",
+      "start": "0x820F4E60",
+      "end": "0x820F4E8C",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82A1BE70",
+          "window_start": "0x82A1BE80",
+          "store": "0x82A1BEA8",
+          "object_register": 3,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F4E8C",
+        "constructors": [
+          {
+            "function": "0x82A1BE70",
+            "window_start": "0x82A1BE80",
+            "store": "0x82A1BEA4",
+            "object_register": 3,
+            "object_offset": 8
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A1C068",
+        "0x82A1C090"
+      ]
+    },
+    {
+      "id": "blitz-interface-82179fac",
+      "start": "0x82179FAC",
+      "end": "0x82179FE4",
+      "slot_count": 14,
+      "constructors": [
+        {
+          "function": "0x82CC24B8",
+          "window_start": "0x82CC24F8",
+          "store": "0x82CC252C",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x82179FE4"
+      },
+      "reviewed_leaves": [
+        "0x82CD4818",
+        "0x82CDBED0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ef860",
+      "start": "0x820EF860",
+      "end": "0x820EF8A4",
+      "slot_count": 17,
+      "constructors": [
+        {
+          "function": "0x829A48C8",
+          "window_start": "0x829A48E0",
+          "store": "0x829A48FC",
+          "object_register": 31,
+          "object_offset": 56
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820EF8A4"
+      },
+      "reviewed_leaves": [
+        "0x829D7178",
+        "0x829D7350"
+      ]
+    },
+    {
+      "id": "blitz-interface-8217cc88",
+      "start": "0x8217CC88",
+      "end": "0x8217CD00",
+      "slot_count": 30,
+      "constructors": [
+        {
+          "function": "0x82D04508",
+          "window_start": "0x82D04518",
+          "store": "0x82D04524",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8217CD00",
+        "constructors": [
+          {
+            "function": "0x82D08840",
+            "window_start": "0x82D0884C",
+            "store": "0x82D08860",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82CF8080",
+        "0x82CF80A0"
+      ]
+    },
+    {
+      "id": "blitz-interface-82243ae8",
+      "start": "0x82243AE8",
+      "end": "0x82243BC0",
+      "slot_count": 54,
+      "constructors": [
+        {
+          "function": "0x836518F0",
+          "window_start": "0x83651904",
+          "store": "0x83651914",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x82243BC0"
+      },
+      "reviewed_leaves": [
+        "0x8364EE10",
+        "0x8364EE18"
+      ]
+    },
+    {
+      "id": "blitz-interface-8223d67c",
+      "start": "0x8223D67C",
+      "end": "0x8223D684",
+      "slot_count": 2,
+      "constructors": [
+        {
+          "function": "0x835F39C0",
+          "window_start": "0x835F39DC",
+          "store": "0x835F3A00",
+          "object_register": 31,
+          "object_offset": 20
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8223D684"
+      },
+      "reviewed_leaves": [
+        "0x835F3A60"
+      ]
+    },
+    {
+      "id": "blitz-interface-8208e550",
+      "start": "0x8208E550",
+      "end": "0x8208E560",
+      "slot_count": 4,
+      "constructors": [
+        {
+          "function": "0x82784540",
+          "window_start": "0x82784584",
+          "store": "0x8278458C",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8208E560",
+        "constructors": [
+          {
+            "function": "0x82784608",
+            "window_start": "0x8278464C",
+            "store": "0x82784654",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82782790"
+      ]
+    },
+    {
+      "id": "blitz-interface-82155634",
+      "start": "0x82155634",
+      "end": "0x82155644",
+      "slot_count": 4,
+      "constructors": [
+        {
+          "function": "0x82BC5138",
+          "window_start": "0x82BC5150",
+          "store": "0x82BC5170",
+          "object_register": 31,
+          "object_offset": 4
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82155644",
+        "constructors": [
+          {
+            "function": "0x82BC5138",
+            "window_start": "0x82BC5150",
+            "store": "0x82BC516C",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BC8760"
+      ]
+    },
+    {
+      "id": "blitz-interface-8215e128",
+      "start": "0x8215E128",
+      "end": "0x8215E138",
+      "slot_count": 4,
+      "constructors": [
+        {
+          "function": "0x82BFF530",
+          "window_start": "0x82BFF560",
+          "store": "0x82BFF580",
+          "object_register": 31,
+          "object_offset": 4
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8215E138",
+        "constructors": [
+          {
+            "function": "0x82BFF530",
+            "window_start": "0x82BFF560",
+            "store": "0x82BFF578",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82BFF5C0"
+      ]
+    },
+    {
+      "id": "blitz-interface-82162960",
+      "start": "0x82162960",
+      "end": "0x82162970",
+      "slot_count": 4,
+      "constructors": [
+        {
+          "function": "0x82C232F0",
+          "window_start": "0x82C23328",
+          "store": "0x82C23340",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82162970",
+        "constructors": [
+          {
+            "function": "0x82C232F0",
+            "window_start": "0x82C23328",
+            "store": "0x82C23338",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82C23390"
+      ]
+    },
+    {
+      "id": "blitz-interface-8218077c",
+      "start": "0x8218077C",
+      "end": "0x8218078C",
+      "slot_count": 4,
+      "constructors": [
+        {
+          "function": "0x82D59F40",
+          "window_start": "0x82D59F58",
+          "store": "0x82D59F94",
+          "object_register": 3,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8218078C",
+        "constructors": [
+          {
+            "function": "0x82D59F40",
+            "window_start": "0x82D59F4C",
+            "store": "0x82D59F88",
+            "object_register": 3,
+            "object_offset": 4
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82D5A180"
+      ]
+    },
+    {
+      "id": "blitz-interface-82180d74",
+      "start": "0x82180D74",
+      "end": "0x82180D84",
+      "slot_count": 4,
+      "constructors": [
+        {
+          "function": "0x82D66118",
+          "window_start": "0x82D66154",
+          "store": "0x82D66184",
+          "object_register": 3,
+          "object_offset": 16
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82180D84",
+        "constructors": [
+          {
+            "function": "0x82D66118",
+            "window_start": "0x82D66154",
+            "store": "0x82D66180",
+            "object_register": 3,
+            "object_offset": 12
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82D66250"
+      ]
+    },
+    {
+      "id": "blitz-interface-821fbe28",
+      "start": "0x821FBE28",
+      "end": "0x821FBE38",
+      "slot_count": 4,
+      "constructors": [
+        {
+          "function": "0x830D8C30",
+          "window_start": "0x830D8C44",
+          "store": "0x830D8C5C",
+          "object_register": 3,
+          "object_offset": 4
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x821FBE38",
+        "constructors": [
+          {
+            "function": "0x830D8C30",
+            "window_start": "0x830D8C44",
+            "store": "0x830D8C54",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x830F3378"
+      ]
+    },
+    {
+      "id": "blitz-interface-82221970",
+      "start": "0x82221970",
+      "end": "0x82221980",
+      "slot_count": 4,
+      "constructors": [
+        {
+          "function": "0x834FC710",
+          "window_start": "0x834FC740",
+          "store": "0x834FC780",
+          "object_register": 31,
+          "object_offset": 28
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82221980",
+        "constructors": [
+          {
+            "function": "0x834FC710",
+            "window_start": "0x834FC740",
+            "store": "0x834FC77C",
+            "object_register": 31,
+            "object_offset": 24
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x834D2698"
+      ]
+    },
+    {
+      "id": "blitz-interface-82180e34",
+      "start": "0x82180E34",
+      "end": "0x82180E48",
+      "slot_count": 5,
+      "constructors": [
+        {
+          "function": "0x82D67530",
+          "window_start": "0x82D67540",
+          "store": "0x82D6755C",
+          "object_register": 3,
+          "object_offset": 32
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82180E48",
+        "constructors": [
+          {
+            "function": "0x82D66F28",
+            "window_start": "0x82D66F48",
+            "store": "0x82D66F78",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82D67038"
+      ]
+    },
+    {
+      "id": "blitz-interface-82180fc4",
+      "start": "0x82180FC4",
+      "end": "0x82180FD8",
+      "slot_count": 5,
+      "constructors": [
+        {
+          "function": "0x82D6A380",
+          "window_start": "0x82D6A3A0",
+          "store": "0x82D6A3C0",
+          "object_register": 31,
+          "object_offset": 32
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82180FD8",
+        "constructors": [
+          {
+            "function": "0x82D6A380",
+            "window_start": "0x82D6A3A0",
+            "store": "0x82D6A3B8",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82D6A430"
+      ]
+    },
+    {
+      "id": "blitz-interface-821d7388",
+      "start": "0x821D7388",
+      "end": "0x821D73A0",
+      "slot_count": 6,
+      "constructors": [
+        {
+          "function": "0x82ED5518",
+          "window_start": "0x82ED5530",
+          "store": "0x82ED554C",
+          "object_register": 3,
+          "object_offset": 4
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x821D73A0",
+        "constructors": [
+          {
+            "function": "0x82ED5518",
+            "window_start": "0x82ED5530",
+            "store": "0x82ED5548",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82ED56C0"
+      ]
+    },
+    {
+      "id": "blitz-interface-82241578",
+      "start": "0x82241578",
+      "end": "0x82241590",
+      "slot_count": 6,
+      "constructors": [
+        {
+          "function": "0x83622828",
+          "window_start": "0x8362286C",
+          "store": "0x83622884",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82241590",
+        "constructors": [
+          {
+            "function": "0x83622BD0",
+            "window_start": "0x83622C14",
+            "store": "0x83622C20",
+            "object_register": 31,
+            "object_offset": 8
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x83622718"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f16fc",
+      "start": "0x820F16FC",
+      "end": "0x820F1718",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x829DE450",
+          "window_start": "0x829DE46C",
+          "store": "0x829DE488",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F1718",
+        "constructors": [
+          {
+            "function": "0x829DE450",
+            "window_start": "0x829DE46C",
+            "store": "0x829DE480",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829DEBD0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f1aa4",
+      "start": "0x820F1AA4",
+      "end": "0x820F1AC0",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x829E6500",
+          "window_start": "0x829E6520",
+          "store": "0x829E6548",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F1AC0",
+        "constructors": [
+          {
+            "function": "0x829E6500",
+            "window_start": "0x829E6520",
+            "store": "0x829E6544",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829E6718"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f3bcc",
+      "start": "0x820F3BCC",
+      "end": "0x820F3BE8",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82A07630",
+          "window_start": "0x82A0763C",
+          "store": "0x82A07660",
+          "object_register": 3,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F3BE8",
+        "constructors": [
+          {
+            "function": "0x82A07630",
+            "window_start": "0x82A0763C",
+            "store": "0x82A07658",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A07780"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f4d8c",
+      "start": "0x820F4D8C",
+      "end": "0x820F4DA8",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82A19E78",
+          "window_start": "0x82A19E94",
+          "store": "0x82A19EB4",
+          "object_register": 30,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F4DA8",
+        "constructors": [
+          {
+            "function": "0x82A19E78",
+            "window_start": "0x82A19E94",
+            "store": "0x82A19EB0",
+            "object_register": 30,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A1AC18"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f4e8c",
+      "start": "0x820F4E8C",
+      "end": "0x820F4EA8",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82A1BE70",
+          "window_start": "0x82A1BE80",
+          "store": "0x82A1BEA4",
+          "object_register": 3,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F4EA8",
+        "constructors": [
+          {
+            "function": "0x82A1BE70",
+            "window_start": "0x82A1BE80",
+            "store": "0x82A1BE9C",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A1C058"
+      ]
+    },
+    {
+      "id": "blitz-interface-8217ad24",
+      "start": "0x8217AD24",
+      "end": "0x8217AD40",
+      "slot_count": 7,
+      "constructors": [
+        {
+          "function": "0x82CDFD90",
+          "window_start": "0x82CDFDA8",
+          "store": "0x82CDFDE4",
+          "object_register": 31,
+          "object_offset": 8
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8217AD40",
+        "constructors": [
+          {
+            "function": "0x82CDFD90",
+            "window_start": "0x82CDFDA8",
+            "store": "0x82CDFDDC",
+            "object_register": 31,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82CE0138"
+      ]
+    },
+    {
+      "id": "blitz-interface-8201b258",
+      "start": "0x8201B258",
+      "end": "0x8201B278",
+      "slot_count": 8,
+      "constructors": [
+        {
+          "function": "0x823DAF38",
+          "window_start": "0x823DB370",
+          "store": "0x823DB378",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8201B278",
+        "constructors": [
+          {
+            "function": "0x823D7F70",
+            "window_start": "0x823D7F80",
+            "store": "0x823D7F94",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x823D9E18"
+      ]
+    },
+    {
+      "id": "blitz-interface-8215b3c0",
+      "start": "0x8215B3C0",
+      "end": "0x8215B3E0",
+      "slot_count": 8,
+      "constructors": [
+        {
+          "function": "0x82BE5BB8",
+          "window_start": "0x82BE5BC4",
+          "store": "0x82BE5BE0",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8215B3E0"
+      },
+      "reviewed_leaves": [
+        "0x82BBCEC0"
+      ]
+    },
+    {
+      "id": "blitz-interface-82232ffc",
+      "start": "0x82232FFC",
+      "end": "0x8223301C",
+      "slot_count": 8,
+      "constructors": [
+        {
+          "function": "0x835ABDF0",
+          "window_start": "0x835AC078",
+          "store": "0x835AC094",
+          "object_register": 1,
+          "object_offset": 224
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8223301C"
+      },
+      "reviewed_leaves": [
+        "0x8359C820"
+      ]
+    },
+    {
+      "id": "blitz-interface-8217acd4",
+      "start": "0x8217ACD4",
+      "end": "0x8217ACF8",
+      "slot_count": 9,
+      "constructors": [
+        {
+          "function": "0x82CDFD90",
+          "window_start": "0x82CDFDB4",
+          "store": "0x82CDFDF4",
+          "object_register": 31,
+          "object_offset": 116
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8217ACF8",
+        "constructors": [
+          {
+            "function": "0x82CDFD90",
+            "window_start": "0x82CDFDAC",
+            "store": "0x82CDFDEC",
+            "object_register": 31,
+            "object_offset": 112
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82CE0130"
+      ]
+    },
+    {
+      "id": "blitz-interface-821f87f8",
+      "start": "0x821F87F8",
+      "end": "0x821F881C",
+      "slot_count": 9,
+      "constructors": [
+        {
+          "function": "0x830AD5E8",
+          "window_start": "0x830AD620",
+          "store": "0x830AD630",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x821F881C"
+      },
+      "reviewed_leaves": [
+        "0x830AC440"
+      ]
+    },
+    {
+      "id": "blitz-interface-8204c890",
+      "start": "0x8204C890",
+      "end": "0x8204C8B8",
+      "slot_count": 10,
+      "constructors": [
+        {
+          "function": "0x82591280",
+          "window_start": "0x8259128C",
+          "store": "0x825912B0",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8204C8B8"
+      },
+      "reviewed_leaves": [
+        "0x82580610"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ed494",
+      "start": "0x820ED494",
+      "end": "0x820ED4C0",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x829874C0",
+          "window_start": "0x829874D8",
+          "store": "0x82987514",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820ED4C0",
+        "constructors": [
+          {
+            "function": "0x829874C0",
+            "window_start": "0x829874D8",
+            "store": "0x82987504",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8298CB58"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee340",
+      "start": "0x820EE340",
+      "end": "0x820EE36C",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82993EE8",
+          "window_start": "0x82993F04",
+          "store": "0x82993F44",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE36C",
+        "constructors": [
+          {
+            "function": "0x82993EE8",
+            "window_start": "0x82993F00",
+            "store": "0x82993F3C",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D75D0"
+      ]
+    },
+    {
+      "id": "blitz-interface-820ee888",
+      "start": "0x820EE888",
+      "end": "0x820EE8B4",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x829996F8",
+          "window_start": "0x82999714",
+          "store": "0x82999754",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EE8B4",
+        "constructors": [
+          {
+            "function": "0x829996F8",
+            "window_start": "0x82999710",
+            "store": "0x8299974C",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D74E8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eeb88",
+      "start": "0x820EEB88",
+      "end": "0x820EEBB4",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x8299AE20",
+          "window_start": "0x8299AE3C",
+          "store": "0x8299AE7C",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EEBB4",
+        "constructors": [
+          {
+            "function": "0x8299AE20",
+            "window_start": "0x8299AE38",
+            "store": "0x8299AE74",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D71A8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eec6c",
+      "start": "0x820EEC6C",
+      "end": "0x820EEC98",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x8299B778",
+          "window_start": "0x8299B794",
+          "store": "0x8299B7D4",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EEC98",
+        "constructors": [
+          {
+            "function": "0x8299B778",
+            "window_start": "0x8299B790",
+            "store": "0x8299B7CC",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D72D8"
+      ]
+    },
+    {
+      "id": "blitz-interface-820eeda8",
+      "start": "0x820EEDA8",
+      "end": "0x820EEDD4",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x8299DEF0",
+          "window_start": "0x8299DF0C",
+          "store": "0x8299DF4C",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EEDD4",
+        "constructors": [
+          {
+            "function": "0x8299DEF0",
+            "window_start": "0x8299DF08",
+            "store": "0x8299DF44",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D7248"
+      ]
+    },
+    {
+      "id": "blitz-interface-820efc18",
+      "start": "0x820EFC18",
+      "end": "0x820EFC44",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x829A5960",
+          "window_start": "0x829A597C",
+          "store": "0x829A59BC",
+          "object_register": 31,
+          "object_offset": 112
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820EFC44",
+        "constructors": [
+          {
+            "function": "0x829A5960",
+            "window_start": "0x829A5978",
+            "store": "0x829A59B4",
+            "object_register": 31,
+            "object_offset": 20
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D7588"
+      ]
+    },
+    {
+      "id": "blitz-interface-820f789c",
+      "start": "0x820F789C",
+      "end": "0x820F78C8",
+      "slot_count": 11,
+      "constructors": [
+        {
+          "function": "0x82A33378",
+          "window_start": "0x82A33388",
+          "store": "0x82A3339C",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x820F78C8",
+        "constructors": [
+          {
+            "function": "0x82A333C8",
+            "window_start": "0x82A333D8",
+            "store": "0x82A333EC",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82A33338"
+      ]
+    },
+    {
+      "id": "blitz-interface-821d9b58",
+      "start": "0x821D9B58",
+      "end": "0x821D9B8C",
+      "slot_count": 13,
+      "constructors": [
+        {
+          "function": "0x82F10E18",
+          "window_start": "0x82F10E4C",
+          "store": "0x82F10E60",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x821D9B8C",
+        "constructors": [
+          {
+            "function": "0x82F11AE0",
+            "window_start": "0x82F11AF0",
+            "store": "0x82F11B04",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82F10AB8"
+      ]
+    },
+    {
+      "id": "blitz-interface-82180d98",
+      "start": "0x82180D98",
+      "end": "0x82180DE8",
+      "slot_count": 20,
+      "constructors": [
+        {
+          "function": "0x82D66118",
+          "window_start": "0x82D66124",
+          "store": "0x82D66158",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82180DE8",
+        "constructors": [
+          {
+            "function": "0x82D66118",
+            "window_start": "0x82D66124",
+            "store": "0x82D66150",
+            "object_register": 3,
+            "object_offset": 4
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82D65028"
+      ]
+    },
+    {
+      "id": "blitz-interface-8202a4b8",
+      "start": "0x8202A4B8",
+      "end": "0x8202A510",
+      "slot_count": 22,
+      "constructors": [
+        {
+          "function": "0x8241A460",
+          "window_start": "0x8241A4C8",
+          "store": "0x8241A4D0",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8202A510",
+        "constructors": [
+          {
+            "function": "0x82418FE8",
+            "window_start": "0x82418FF8",
+            "store": "0x82419014",
+            "object_register": 3,
+            "object_offset": 32
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x82416218"
+      ]
+    },
+    {
+      "id": "blitz-interface-8208ef88",
+      "start": "0x8208EF88",
+      "end": "0x8208EFE4",
+      "slot_count": 23,
+      "constructors": [
+        {
+          "function": "0x827881F8",
+          "window_start": "0x8278820C",
+          "store": "0x8278821C",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8208EFE4"
+      },
+      "reviewed_leaves": [
+        "0x827881E8"
+      ]
+    },
+    {
+      "id": "blitz-interface-82010c9c",
+      "start": "0x82010C9C",
+      "end": "0x82010D04",
+      "slot_count": 26,
+      "constructors": [
+        {
+          "function": "0x8237D8A0",
+          "window_start": "0x8237D8B8",
+          "store": "0x8237D8C8",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82010D04",
+        "constructors": [
+          {
+            "function": "0x82384610",
+            "window_start": "0x82384650",
+            "store": "0x82384658",
+            "object_register": 3,
+            "object_offset": 0
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8237D7C0"
+      ]
+    },
+    {
+      "id": "blitz-interface-8205cd48",
+      "start": "0x8205CD48",
+      "end": "0x8205CDB0",
+      "slot_count": 26,
+      "constructors": [
+        {
+          "function": "0x83839DA0",
+          "window_start": "0x83839DD0",
+          "store": "0x83839DE4",
+          "object_register": 31,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x8205CDB0"
+      },
+      "reviewed_leaves": [
+        "0x825EA410"
+      ]
+    },
+    {
+      "id": "blitz-interface-82089ac0",
+      "start": "0x82089AC0",
+      "end": "0x82089B34",
+      "slot_count": 29,
+      "constructors": [
+        {
+          "function": "0x827620D0",
+          "window_start": "0x827621E8",
+          "store": "0x827621F4",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x82089B34",
+        "constructors": [
+          {
+            "function": "0x8383F360",
+            "window_start": "0x8383F37C",
+            "store": "0x8383F38C",
+            "object_register": 31,
+            "object_offset": 2832
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x8243AB00"
+      ]
+    },
+    {
+      "id": "blitz-interface-821f5ee8",
+      "start": "0x821F5EE8",
+      "end": "0x821F5F7C",
+      "slot_count": 37,
+      "constructors": [
+        {
+          "function": "0x83095F90",
+          "window_start": "0x83095F9C",
+          "store": "0x83095FAC",
+          "object_register": 3,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x821F5F7C"
+      },
+      "reviewed_leaves": [
+        "0x8308DAD0"
+      ]
+    },
+    {
+      "id": "blitz-interface-8217b5e8",
+      "start": "0x8217B5E8",
+      "end": "0x8217B690",
+      "slot_count": 42,
+      "constructors": [
+        {
+          "function": "0x82CE6298",
+          "window_start": "0x82CE62C8",
+          "store": "0x82CE62F8",
+          "object_register": 31,
+          "object_offset": 176
+        }
+      ],
+      "end_boundary": {
+        "kind": "adjacent-constructed-table",
+        "address": "0x8217B690",
+        "constructors": [
+          {
+            "function": "0x82CE6298",
+            "window_start": "0x82CE62C8",
+            "store": "0x82CE62F4",
+            "object_register": 31,
+            "object_offset": 8
+          }
+        ]
+      },
+      "reviewed_leaves": [
+        "0x829D7330"
+      ]
+    },
+    {
+      "id": "blitz-interface-82042734",
+      "start": "0x82042734",
+      "end": "0x820427F4",
+      "slot_count": 48,
+      "constructors": [
+        {
+          "function": "0x825257F0",
+          "window_start": "0x825266C4",
+          "store": "0x825266F4",
+          "object_register": 11,
+          "object_offset": 0
+        }
+      ],
+      "end_boundary": {
+        "kind": "non-code",
+        "address": "0x820427F4"
+      },
+      "reviewed_leaves": [
+        "0x824B5708"
+      ]
+    },
+    {
+      "id": "blitz-runtime-service-interface",
+      "start": "0x82164798",
+      "end": "0x8216488C",
+      "slot_count": 61,
+      "constructors": [{
+        "function": "0x82C2D038",
+        "window_start": "0x82C2D044",
+        "store": "0x82C2D05C",
+        "object_register": 3,
+        "object_offset": 0
+      }],
+      "end_boundary": { "kind": "non-code", "address": "0x8216488C" },
+      "reviewed_leaves": [
+        "0x82BDA238",
+        "0x82BDA258",
+        "0x82BDA278",
+        "0x82BDA290",
+        "0x82BDA2A8",
+        "0x82BDA2C0",
+        "0x82BDA2D8",
+        "0x82BDA2F0",
+        "0x82BDA308",
+        "0x82BDA320",
+        "0x82BDA338",
+        "0x82BDA350",
+        "0x82BDA368",
+        "0x82BDA380",
+        "0x82BDA398",
+        "0x82BDA3B0",
+        "0x82BDA3C8",
+        "0x82C2D268",
+        "0x82C2D280",
+        "0x82C2D298",
+        "0x82C2D2B0",
+        "0x82C2D2C8",
+        "0x82C2D2E0",
+        "0x82C2D2F8",
+        "0x82C2D310",
+        "0x82C2D328",
+        "0x82C2D340",
+        "0x82C2D358",
+        "0x82C2D370",
+        "0x82C2D388"
+      ]
+    },
+    {
       "id": "blitz-profile-interface",
       "start": "0x8223D9D0",
       "end": "0x8223DB18",
@@ -163,6 +5541,10 @@
     }
   ],
   "dynamic_pointer_leaves": [
+    {
+      "address": "0x82367FF8",
+      "slot": "0x8200EB5C"
+    },
     {
       "address": "0x8281DAB8",
       "slot": "0x820975EC"

@@ -44,3 +44,166 @@
 # Original code constructs the same address at 83559CA0..83559CB4 before passing
 # it in r4 to registered installer 83559B38. No static vtable target is inferred.
 "0x83553290" = { size = 0x10 }
+
+# Launch 6: 82BDA350, LR 82BB27EC. Review the complete 61-slot original
+# runtime-service interface [82164798,8216488C), installed at object+0 by
+# registered PDATA constructor 82C2D038 (82C2D044..82C2D05C). Zero end boundary.
+# All 30 missing entries are independently checked in table-evidence.json:
+# exact six-word tagged virtual +48/+52 tails, one original member+40 getter,
+# and one eight-word global tagged +52 tail. Preserve original tag immediates,
+# global storage load, register effects and checked runtime indirect dispatch.
+# No PDATA overlap or registered interior; no fabricated implementation.
+"0x82BDA238" = { size = 0x20 }
+"0x82BDA258" = { size = 0x8 }
+"0x82BDA278" = { size = 0x18 }
+"0x82BDA290" = { size = 0x18 }
+"0x82BDA2A8" = { size = 0x18 }
+"0x82BDA2C0" = { size = 0x18 }
+"0x82BDA2D8" = { size = 0x18 }
+"0x82BDA2F0" = { size = 0x18 }
+"0x82BDA308" = { size = 0x18 }
+"0x82BDA320" = { size = 0x18 }
+"0x82BDA338" = { size = 0x18 }
+"0x82BDA350" = { size = 0x18 }
+"0x82BDA368" = { size = 0x18 }
+"0x82BDA380" = { size = 0x18 }
+"0x82BDA398" = { size = 0x18 }
+"0x82BDA3B0" = { size = 0x18 }
+"0x82BDA3C8" = { size = 0x18 }
+"0x82C2D268" = { size = 0x18 }
+"0x82C2D280" = { size = 0x18 }
+"0x82C2D298" = { size = 0x18 }
+"0x82C2D2B0" = { size = 0x18 }
+"0x82C2D2C8" = { size = 0x18 }
+"0x82C2D2E0" = { size = 0x18 }
+"0x82C2D2F8" = { size = 0x18 }
+"0x82C2D310" = { size = 0x18 }
+"0x82C2D328" = { size = 0x18 }
+"0x82C2D340" = { size = 0x18 }
+"0x82C2D358" = { size = 0x18 }
+"0x82C2D370" = { size = 0x18 }
+"0x82C2D388" = { size = 0x18 }
+
+# Launch 7: 82C6F7C8, LR 82C6F5F4, r4=776F7369. Exact original six words:
+# lis r11,776F; ori r10,r11,7369; cmpw cr6,r4,r10; bnelr cr6;
+# addi r3,r3,-12; unlinked relative tail to registered PDATA 82C6DD00.
+# Include both the conditional return and final tail, not just the first exit.
+# Read-only pointer 8216F0E8 is constructed in registered 82C6F650 at
+# 82C6F65C..82C6F680 and stored at object+12; next actual entry 82C6F7E0.
+# Preceding unlinked branch, no PDATA overlap or registered interiors.
+# Title-wide exact-family scan found this single unregistered match.
+"0x82C6F7C8" = { size = 0x18 }
+
+# Launch 8: 83553280, LR 83559ABC, r4=000002F7. Exact original r12/r11
+# virtual+0 tail: 81830000,816C0000,7D6903A6,4E800420. Preceding bctr,
+# next actual 83553290, no PDATA overlap or actual registered interiors.
+# Registered PDATA 83559D50 constructs this callback at 83559D90..83559DA0
+# as r4 before calling registered installer 83559A68 at 83559DA4.
+# Companion virtual+4 helper 83553290 was already restored and runtime-tested.
+"0x83553280" = { size = 0x10 }
+
+# Complete related r12/r11 family review: eleven additional exact four-word
+# bodies with preceding bctr, no PDATA/registered interiors, and explicit
+# address construction in registered original callers. Preserve dynamic CTR
+# dispatch; no enclosing table or fixed live destination is inferred.
+# 0x82FB0450: original address constructed in registered 0x82FB0CE8,
+# window 0x82FB0D44 through call 0x82FB0D5C; exact r12/r11 virtual +0/+4.
+"0x82FB0450" = { size = 0x10 }
+# 0x834A3648: original address constructed in registered 0x834A3F00,
+# window 0x834A3F28 through call 0x834A3F3C; exact r12/r11 virtual +0/+4.
+"0x834A3648" = { size = 0x10 }
+# 0x8354D270: original address constructed in registered 0x8354FD20,
+# window 0x8354FD80 through call 0x8354FD90; exact r12/r11 virtual +0/+4.
+"0x8354D270" = { size = 0x10 }
+# 0x83570C78: original address constructed in registered 0x83573F80,
+# window 0x8357407C through call 0x83574090; exact r12/r11 virtual +0/+4.
+"0x83570C78" = { size = 0x10 }
+# 0x83570CA8: original address constructed in registered 0x83573D50,
+# window 0x83573D90 through call 0x83573DA4; exact r12/r11 virtual +0/+4.
+"0x83570CA8" = { size = 0x10 }
+# 0x83576A90: original address constructed in registered 0x835877D0,
+# window 0x835879EC through call 0x835879FC; exact r12/r11 virtual +0/+4.
+"0x83576A90" = { size = 0x10 }
+# 0x83576B00: original address constructed in registered 0x835877D0,
+# window 0x835879E0 through call 0x835879FC; exact r12/r11 virtual +0/+4.
+"0x83576B00" = { size = 0x10 }
+# 0x83590870: original address constructed in registered 0x835969C8,
+# window 0x83596A18 through call 0x83596A28; exact r12/r11 virtual +0/+4.
+"0x83590870" = { size = 0x10 }
+# 0x835BEF88: original address constructed in registered 0x835C6338,
+# window 0x835C642C through call 0x835C643C; exact r12/r11 virtual +0/+4.
+"0x835BEF88" = { size = 0x10 }
+# 0x835ED4B8: original address constructed in registered 0x835F7068,
+# window 0x835F7078 through call 0x835F709C; exact r12/r11 virtual +0/+4.
+"0x835ED4B8" = { size = 0x10 }
+# 0x835ED558: original address constructed in registered 0x835F7340,
+# window 0x835F7388 through call 0x835F73B8; exact r12/r11 virtual +0/+4.
+"0x835ED558" = { size = 0x10 }
+
+# Launch 9: 82EB7F60, LR 836272E8. Exact twelve-word allocation and eight-word
+# free forwarder families. Preserve old r3/r4 arguments, member+4 loads, zero
+# arguments, r6=1, dynamic allocator/vtable loads and the original CTR tails.
+# All twenty entries have preceding bctr and no PDATA/registered interiors.
+# Registered pool constructors construct allocation/free addresses as r9/r10:
+# 82538318; 82EB8988,8C28,8EC8,9168,9408,96A8,9940,9BE0,9E80,A120.
+# Example complete window 82EB8C70..82EB8CA8 retains r9=82EB7F60 and
+# r10=82EB7F90 through the call to registered installer 8362E670.
+# Its original 8362E700..8362E714 stores nonzero r9/r10 into object+20/+24.
+# Companion 82EB7F10 allocation is already registered. No allocation bypass.
+"0x825307D8" = { size = 0x20 } # original free forwarder
+"0x82EB7F40" = { size = 0x20 } # original free forwarder
+"0x82EB7F60" = { size = 0x30 } # original allocate forwarder
+"0x82EB7F90" = { size = 0x20 } # original free forwarder
+"0x82EB7FB0" = { size = 0x30 } # original allocate forwarder
+"0x82EB7FE0" = { size = 0x20 } # original free forwarder
+"0x82EB8000" = { size = 0x30 } # original allocate forwarder
+"0x82EB8030" = { size = 0x20 } # original free forwarder
+"0x82EB8050" = { size = 0x30 } # original allocate forwarder
+"0x82EB8080" = { size = 0x20 } # original free forwarder
+"0x82EB80A0" = { size = 0x30 } # original allocate forwarder
+"0x82EB80D0" = { size = 0x20 } # original free forwarder
+"0x82EB80F0" = { size = 0x30 } # original allocate forwarder
+"0x82EB8120" = { size = 0x20 } # original free forwarder
+"0x82EB8140" = { size = 0x30 } # original allocate forwarder
+"0x82EB8170" = { size = 0x20 } # original free forwarder
+"0x82EB8190" = { size = 0x30 } # original allocate forwarder
+"0x82EB81C0" = { size = 0x20 } # original free forwarder
+"0x82EB81E0" = { size = 0x30 } # original allocate forwarder
+"0x82EB8210" = { size = 0x20 } # original free forwarder
+
+# Launch 10: 82D642B8, LR 82D63F90. Original read-only slot 82180C08
+# between actual 82D6C098/82D64208 in [82180BA0,82180C14), 29 slots.
+# Preserve complete 54-word / 216-byte body through final bctr 82D6438C:
+# state/member tests, accumulated r4, tag 1337F001 and four virtual+28 tails.
+# All conditional/direct branches remain within [82D642B8,82D64390).
+# Do not cut at the earlier bctr exits 82D6431C/82D64358/82D64378.
+# Preceding unlinked branch; actual next PDATA entry 82D64390; no PDATA or
+# registered interiors. Related original -4 receiver adjustors are batched.
+"0x82D642B8" = { size = 0xD8 }
+
+# Launch 11: 82D5D1B8, LR 82D5D670. Original references 821808A8,
+# 821809C8,82180B68 between actual 82D5BF48/82D5D0A8. Exact complete
+# 22-word / 88-byte state-count helper through bctr 82D5D20C; all three
+# conditional branches stay inside. Retain count/member loads and additions,
+# tag 1337F001, member+140 receiver, virtual+28 and dynamic CTR dispatch.
+# Preceding unlinked tail; no PDATA or actual registered interior. Next
+# independent 82D5D210 is an original -4 adjustor restored in the same batch.
+"0x82D5D1B8" = { size = 0x58 }
+
+# Launch 12: 830CCF80, LR 830CE7A8. Exact original -16 receiver tail to
+# actual 830CCE00; read-only slot 821F9DF4 between actual 830CCB78/830CCF78.
+# Related -16 argument tail 830CCF88 -> actual 830CCF18 is referenced at
+# 821F9E0C between actual 830CCF70/830CCDF8. Both original extents are eight
+# bytes with preceding unlinked tails, no PDATA or registered interiors;
+# actual following entry 830CCF90 bounds the pair. No function substituted.
+"0x830CCF80" = { size = 0x8 }
+"0x830CCF88" = { size = 0x8 }
+
+# Launch 13: 830CBE68, LR 830CE858. Original -16 receiver tail to actual
+# 830CBCF0 at read-only slot 821F9B70 between actual 830D0280/830CBE60.
+# Related original -16 argument tail 830CBE70 -> actual 830CBE08, with
+# reference 821F9B88 between actual 830CBE78/830CBCE8. Both complete eight-byte
+# bodies have preceding tails, no PDATA or registered interiors; actual
+# 830CBE78 bounds the pair. Preserve original adjustments and direct calls.
+"0x830CBE68" = { size = 0x8 }
+"0x830CBE70" = { size = 0x8 }

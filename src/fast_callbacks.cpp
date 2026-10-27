@@ -5,7 +5,11 @@
 #include <unordered_set>
 #include <vector>
 
+#if defined(BLITZ360_FOCUSED_CALLBACKS)
+#include "generated/focused/focused_callbacks.inc"
+#else
 #include "generated/fast/fast_callbacks.inc"
+#endif
 
 rex::PPCImageInfo Blitz360FastImageConfig(const rex::PPCImageInfo& original) {
   // Own the merged mappings for the entire app lifetime. Never replace a

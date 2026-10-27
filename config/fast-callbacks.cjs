@@ -247,7 +247,7 @@ function main(args) {
     `Fast evidence passed: ${report.tables.length} tables, ${report.pointer_callbacks.length} pointer proofs, ` +
     `${report.dynamic_callbacks.length} dynamic proofs, ${report.selected_callbacks.length} code-selected proofs, ` +
     `${report.constructed_callbacks.length} constructed proofs, ` +
-    `${callbacks.length} original callbacks. Full regeneration remains required for the normal build.`);
+    `${callbacks.length} original callbacks; ${report.unreviewed_count ?? 0} explicitly unreviewed entries remain unregistered. Full regeneration remains required for the normal build.`);
 }
 
 module.exports = { selectCallbacks, renderCallbacks, main };

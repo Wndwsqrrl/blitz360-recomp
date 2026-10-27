@@ -92,6 +92,10 @@ function validateInventory(image, metadata, registered, inventory, source) {
         // Exact rlwinm r10,r4,0,31,31 extracts the original flag bit. Track
         // its real destination so it cannot preserve a stale table constant.
         set(10, constants[4] === undefined ? undefined : constants[4] & 1);
+      } else if (instruction === 0x5568003C) {
+        // Exact rlwinm r8,r11,0,0,30 clears the low bit. Track its
+        // destination, including unknown inputs, without preserving stale data.
+        set(8, constants[11] === undefined ? undefined : constants[11] & 0xFFFFFFFE);
       } else if (instruction === 0x2B0A0000) {
         // Exact cmplwi cr6,r10,0 changes CR only; there is no branch here.
       } else if (op === 48) {
@@ -343,7 +347,7 @@ function validateInventory(image, metadata, registered, inventory, source) {
         words[2] === 0x7D4903A6 && words[3] === 0x4E800420) {
       size = 16; pattern = 'object-virtual-tail'; virtualOffset = words[1] & 0xFFFF;
     } else if (words[0] === 0x81630000 && masked(1, 0x3C800000) && masked(2, 0x60840000) &&
-        [0x814B002C, 0x814B0030].includes(words[3]) && words[4] === 0x7D4903A6 && words[5] === 0x4E800420) {
+        [0x814B002C, 0x814B0030, 0x814B0034].includes(words[3]) && words[4] === 0x7D4903A6 && words[5] === 0x4E800420) {
       size = 24; pattern = 'tag-virtual-forwarder'; virtualOffset = words[3] & 0xFFFF;
     } else if (words[0] === 0x81630000 && words[1] === 0x7C852378 &&
         masked(2, 0x3C800000) && words[3] === 0x38C00000 && masked(4, 0x60840000) &&
@@ -434,7 +438,7 @@ function validateInventory(image, metadata, registered, inventory, source) {
       }
       memberVirtualOffset = words[3] & 0xFFFF;
     } else if (masked(0, 0x3D600000) && masked(1, 0x3C800000) && masked(2, 0x60840000) &&
-        masked(3, 0x806B0000) && words[4] === 0x81430000 && words[5] === 0x812A0030 &&
+        masked(3, 0x806B0000) && words[4] === 0x81430000 && [0x812A0030, 0x812A0034].includes(words[5]) &&
         words[6] === 0x7D2903A6 && words[7] === 0x4E800420) {
       size = 32; pattern = 'global-tag-forwarder';
       globalAddress = (((words[0] & 0xFFFF) * 65536) + signed16(words[3] & 0xFFFF)) >>> 0;
@@ -445,7 +449,7 @@ function validateInventory(image, metadata, registered, inventory, source) {
         0x3863FF30, 0x3863FF44, 0x3863FFEC,
         0x3884FF30, 0x3884FFEC, 0x3863FFE0, 0x3884FFE0,
         0x3863FF90, 0x3884FF90, 0x3863FF80, 0x3863FF94,
-        0x3863FD9C, 0x3863FDA0, 0x3863FF8C, 0x3863FFDC,
+        0x3863FD98, 0x3863FD9C, 0x3863FDA0, 0x3863FF8C, 0x3863FFDC,
         0x3863FFB0, 0x3884FF80, 0x3863FFC8, 0x3884FFC8,
         0x3863FFD8, 0x3863FFE8, 0x3884FFE8].includes(words[0]) || masked(0, 0x80630000)) &&
         (words[1] >>> 26) === 18 && !(words[1] & 3)) {
@@ -567,7 +571,15 @@ function validateInventory(image, metadata, registered, inventory, source) {
     if (!Array.isArray(table.reviewed_leaves)) fail('Table has no reviewed leaf list.');
     const reviewed = new Set(table.reviewed_leaves.map(a => address(a, 'reviewed leaf')));
     if (reviewed.size !== table.reviewed_leaves.length || [...reviewed].some(a => !slots.has(a))) fail('Reviewed leaf list has duplicates or non-table targets.');
-    if ([...slots.keys()].some(a => !registered.has(a) && !reviewed.has(a))) fail('Table contains an unreviewed missing callback.');
+    const unresolved = [...slots.keys()].filter(a => !registered.has(a) && !reviewed.has(a)).sort((a, b) => a - b);
+    // A partial review must explicitly name every unresolved entry. These are
+    // never accepted callbacks, registrations, dispatch destinations or ranges.
+    const unreviewed = table.unreviewed_leaves === undefined ? [] : table.unreviewed_leaves;
+    if (!Array.isArray(unreviewed)) fail('Invalid unreviewed leaf list.');
+    const unreviewedStarts = unreviewed.map(a => address(a, 'unreviewed leaf')).sort((a, b) => a - b);
+    if (new Set(unreviewedStarts).size !== unreviewedStarts.length ||
+        unreviewedStarts.length !== unresolved.length ||
+        unreviewedStarts.some((a, n) => a !== unresolved[n])) fail('Table contains an unreviewed missing callback or a stale unresolved ledger.');
     const callbacks = [...reviewed].sort((a, b) => a - b).map(a => ({ ...leaf(a, start, end), slots: slots.get(a) }));
     for (let i = 1; i < callbacks.length; i++) {
       if (Number(callbacks[i - 1].address) + callbacks[i - 1].size > Number(callbacks[i].address)) fail('Reviewed leaf extents overlap.');
@@ -575,7 +587,9 @@ function validateInventory(image, metadata, registered, inventory, source) {
     return { id: table.id, start: hex(start), end: hex(end), slot_count: table.slot_count,
       registered_slot_count: [...slots].reduce((n, [a, references]) => n + (registered.has(a) ? references.length : 0), 0),
       construction, end_boundary_kind: boundary.kind, adjacent_boundary: adjacent, reviewed_callbacks: callbacks,
-      missing: callbacks.filter(c => !c.registered) };
+      missing: callbacks.filter(c => !c.registered),
+      fully_reviewed: unresolved.length === 0,
+      unreviewed: unresolved.map(a => ({ address: hex(a), slots: slots.get(a) })) };
   });
   const pointerProofs = inventory.pointer_leaves === undefined ? [] : inventory.pointer_leaves;
   if (!Array.isArray(pointerProofs)) fail('Invalid pointer leaf list.');
@@ -720,6 +734,7 @@ function validateInventory(image, metadata, registered, inventory, source) {
     loaded_image_sha256: sha256(image), actual_registration_count: registered.size,
     tables, pointer_callbacks: pointerCallbacks, dynamic_callbacks: dynamicCallbacks,
     constructed_callbacks: constructedCallbacks, selected_callbacks: selectedCallbacks,
+    unreviewed_count: tables.reduce((n, t) => n + t.unreviewed.length, 0),
     missing_count: tables.reduce((n, t) => n + t.missing.length, 0) +
       pointerCallbacks.filter(c => !c.registered).length + constructedCallbacks.filter(c => !c.registered).length +
       selectedCallbacks.filter(c => !c.registered).length + dynamicCallbacks.filter(c => !c.registered).length };
@@ -762,7 +777,7 @@ function main(args) {
   const report = validateInventory(fs.readFileSync(options.image), JSON.parse(fs.readFileSync(options.metadata, 'utf8')),
     loadRegistrations(options.register), JSON.parse(fs.readFileSync(options.inventory, 'utf8')), { sha256: sha256(source), size: source.length });
   if (options['report-dir']) writeReport(options['report-dir'], report);
-  console.log(`Validated ${report.tables.length} curated table(s), ${report.pointer_callbacks.length} individual pointer leaf proof(s), ${report.dynamic_callbacks.length} dynamic forwarder proof(s), ${report.constructed_callbacks.length} constructed leaf proof(s), ${report.selected_callbacks.length} code-selected callback proof(s); ${report.missing_count} missing callback(s). No manifest changes.`);
+  console.log(`Validated ${report.tables.length} curated table(s), ${report.pointer_callbacks.length} individual pointer leaf proof(s), ${report.dynamic_callbacks.length} dynamic forwarder proof(s), ${report.constructed_callbacks.length} constructed leaf proof(s), ${report.selected_callbacks.length} code-selected callback proof(s); ${report.missing_count} missing reviewed callback(s); ${report.unreviewed_count} explicitly unreviewed entry(s). No manifest changes.`);
 }
 if (require.main === module) {
   try { main(process.argv.slice(2)); }

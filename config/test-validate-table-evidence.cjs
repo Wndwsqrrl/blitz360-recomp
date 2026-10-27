@@ -48,6 +48,58 @@ function fixture() {
 }
 function run(f) { return validateInventory(f.image, f.metadata, f.registered, f.inventory, f.source); }
 
+function partialFixture() {
+  const f = fixture();
+  f.inventory.tables[0].reviewed_leaves.pop();
+  f.inventory.tables[0].unreviewed_leaves = [address(0x530)];
+  return f;
+}
+test('explicit partial table review keeps unresolved entries visible and unregistered', () => {
+  const f = partialFixture(), report = run(f), table = report.tables[0];
+  assert.equal(report.validated, true); assert.equal(table.fully_reviewed, false);
+  assert.equal(report.missing_count, 3); assert.equal(report.unreviewed_count, 1);
+  assert.deepEqual(table.unreviewed, [{ address: '0xA2000530', slots: ['0xA200080C'] }]);
+  assert.equal(table.reviewed_callbacks.some(c => c.address === '0xA2000530'), false);
+  assert.equal(f.registered.has(address(0x530)), false);
+  changeWord(f, 0x530, 0x12345678); // Unreviewed bytes are not accepted implementations.
+  assert.equal(run(f).unreviewed_count, 1);
+});
+test('partial review requires the exact unresolved ledger, with no omitted, duplicate or invented entries', () => {
+  for (const value of [undefined, null, {}, [], [address(0x530), address(0x530)],
+    [address(0x534)], [address(0x500)], [address(0x530), address(0x600)]]) {
+    const f = partialFixture(); f.inventory.tables[0].unreviewed_leaves = value;
+    assert.throws(() => run(f));
+  }
+});
+test('unresolved entries cannot be promoted to accepted callbacks without an exact body proof', () => {
+  const f = partialFixture(); changeWord(f, 0x530, 0x12345678);
+  f.inventory.tables[0].unreviewed_leaves = [];
+  f.inventory.tables[0].reviewed_leaves.push(address(0x530));
+  assert.throws(() => run(f), /supported leaf pattern/);
+});
+test('partial reviews retain constructor, storage, boundary and PDATA-interior checks for all slots', () => {
+  for (const mutate of [f => f.registered.delete(address(0x100)),
+    f => changeWord(f, 0x110, 0x91430004),
+    f => { f.metadata.sections[1].characteristics = 0xC0000040; },
+    f => { f.inventory.tables[0].end_boundary.kind = 'non-code'; },
+    f => changeWord(f, 0x80C, address(0x104)),
+    f => changeWord(f, 0x80C, address(0xD00))]) {
+    const f = partialFixture(); mutate(f); assert.throws(() => run(f));
+  }
+});
+test('partial reviews still reject altered accepted instructions and unregistered dispatchers', () => {
+  const f = partialFixture(); changeWord(f, 0x514, 0x4E800421);
+  assert.throws(() => run(f), /supported leaf pattern/);
+  const g = partialFixture(); g.registered.delete(address(0x200));
+  assert.throws(() => run(g));
+});
+test('resolved ledger entries require an explicit update using actual registrations', () => {
+  const f = partialFixture(); f.registered.add(address(0x530));
+  assert.throws(() => run(f), /stale unresolved ledger/);
+  f.inventory.tables[0].unreviewed_leaves = [];
+  assert.equal(run(f).unreviewed_count, 0); assert.equal(run(f).tables[0].fully_reviewed, true);
+});
+
 test('explicit pointer-only inventory uses original pointer proofs without inventing a table', () => {
   const f = pointerFixture(); f.inventory.tables = []; f.inventory.pointer_only = true;
   const result = run(f); assert.equal(result.tables.length, 0); assert.equal(result.pointer_callbacks.length, 1);
@@ -403,12 +455,39 @@ test('registered leaves remain checked and are not reported missing', () => {
   const f = fixture(); f.inventory.tables[0].reviewed_leaves.forEach(a => f.registered.add(a));
   assert.equal(run(f).missing_count, 0);
 });
+
+test('tag forwarders retain exact registers and admit the reviewed virtual +52 form', () => {
+  const f = fixture(); changeWord(f, 0x50C, 0x814B0034);
+  changeWord(f, 0x544, 0x812A0034);
+  const callbacks = run(f).tables[0].reviewed_callbacks;
+  assert.equal(callbacks[0].pattern, 'tag-virtual-forwarder');
+  assert.equal(callbacks[0].virtual_offset, 52);
+  assert.equal(callbacks[0].underlying_target, '0xA2000200');
+  assert.equal(callbacks[3].pattern, 'global-tag-forwarder');
+  assert.equal(callbacks[3].size, 32);
+  assert.equal(callbacks[3].global_interface_address, '0xA2000D00');
+});
+
+test('virtual +52 tag forwarders reject wrong registers, linked tails and unsupported slots', () => {
+  for (const [rva, value] of [[0x500, 0x81830000], [0x504, 0x3CA06361],
+    [0x508, 0x60A56C6C], [0x50C, 0x814B0038], [0x510, 0x7D6903A6],
+    [0x514, 0x4E800421], [0x530, 0x3D40A200], [0x534, 0x3CA06361],
+    [0x538, 0x60A56C6C], [0x53C, 0x806A0D00], [0x540, 0x81830000],
+    [0x544, 0x812A0038], [0x548, 0x7D4903A6], [0x54C, 0x4E800421]]) {
+    const f = fixture(); changeWord(f, 0x50C, 0x814B0034);
+    changeWord(f, 0x544, 0x812A0034); changeWord(f, rva, value);
+    assert.throws(() => run(f), /supported leaf pattern/);
+  }
+  const f = fixture(); changeWord(f, 0x50C, 0x814B0034);
+  changeWord(f, 0x834, address(0x520));
+  assert.throws(() => run(f), /dispatcher is not registered/);
+});
 test('exact object and argument adjustors preserve relative registered tail calls', () => {
   for (const adjust of [0x3863FFF0, 0x3884FFF0, 0x38630008, 0x3863FFFC,
     0x3863FF50, 0x3863FFF8, 0x3884FF50, 0x3884FFF8, 0x3863FF30, 0x3863FF44,
     0x3863FFEC, 0x3884FF30, 0x3884FFEC, 0x3863FFE0, 0x3884FFE0,
     0x3863FF90, 0x3884FF90, 0x3863FF80, 0x3863FF94,
-    0x3863FD9C, 0x3863FDA0, 0x3863FF8C, 0x3863FFDC, 0x3863FFB0, 0x3884FF80,
+    0x3863FD98, 0x3863FD9C, 0x3863FDA0, 0x3863FF8C, 0x3863FFDC, 0x3863FFB0, 0x3884FF80,
     0x3863FFC8, 0x3884FFC8, 0x3863FFD8, 0x3863FFE8, 0x3884FFE8]) {
     const f = fixture(); changeWord(f, 0x528, adjust);
     changeWord(f, 0x52C, (0x48000000 | ((0x200 - 0x52C) & 0x03FFFFFC)) >>> 0);
@@ -424,7 +503,7 @@ test('tail calls cannot target missing entries, interiors or linked/absolute bra
     0x3863FF50, 0x3863FFF8, 0x3884FF50, 0x3884FFF8, 0x3863FF30, 0x3863FF44,
     0x3863FFEC, 0x3884FF30, 0x3884FFEC, 0x3863FFE0, 0x3884FFE0,
     0x3863FF90, 0x3884FF90, 0x3863FF80, 0x3863FF94,
-    0x3863FD9C, 0x3863FDA0, 0x3863FF8C, 0x3863FFDC, 0x3863FFB0, 0x3884FF80,
+    0x3863FD98, 0x3863FD9C, 0x3863FDA0, 0x3863FF8C, 0x3863FFDC, 0x3863FFB0, 0x3884FF80,
     0x3863FFC8, 0x3884FFC8, 0x3863FFD8, 0x3863FFE8, 0x3884FFE8]) {
     for (const [target, low, reason] of [[0x520, 0, /registered executable entry/],
       [0x104, 0, /registered executable entry/], [0x200, 1, /supported leaf pattern/],
@@ -442,7 +521,7 @@ test('object adjustors do not admit arbitrary displacements or argument adjustme
     0x3863FFE4, 0x3884FFE4, 0x3863FFE9, 0x3884FFE9,
     0x3884FFDC, 0x3863FFD4, 0x3863FFD9, 0x3884FFD8, 0x3864FFE0, 0x3883FFE0,
     0x3863FF98, 0x3884FF94, 0x3884FF8C, 0x3863FF88, 0x3884FF88,
-    0x3863FD98, 0x3863FDA4, 0x3884FD9C, 0x3884FDA0,
+    0x3863FD94, 0x3863FDA4, 0x3884FD98, 0x3884FD9C, 0x3884FDA0,
     0x3863FF84, 0x3863FF7C, 0x3884FF84, 0x3884FF7C,
     0x3863FFAC, 0x3863FFB4, 0x3884FFB0,
     0x3863FFC4, 0x3863FFCC, 0x3884FFC4, 0x3884FFCC]) {
@@ -683,6 +762,23 @@ test('single-branch pointer leaf retains immediate registered neighbours and pre
   assert.throws(() => run(p), /preceding terminal/);
   const n = exactPointerFixture([word]); n.registered.delete(address(0x604));
   assert.throws(() => run(n), /registered following boundary/);
+});
+test('exact constructor low-bit clear tracks constants and refuses stale or object-base clobbers', () => {
+  const f = fixture(); changeWord(f, 0x104, 0x5568003C); changeWord(f, 0x108, 0x39480800);
+  assert.equal(run(f).validated, true);
+  const unknown = fixture(); changeWord(unknown, 0x100, 0x3D00A200);
+  changeWord(unknown, 0x104, 0x5568003C); changeWord(unknown, 0x108, 0x39480800);
+  assert.throws(() => run(unknown), /declared table address/);
+  const clobber = fixture(); changeWord(clobber, 0x104, 0x5568003C);
+  clobber.inventory.tables[0].constructors[0].object_register = 8;
+  changeWord(clobber, 0x110, 0x91480000);
+  assert.throws(() => run(clobber), /clobbers its object base/);
+});
+test('constructor low-bit clear does not admit changed rotation, mask or registers', () => {
+  for (const instruction of [0x5568003E, 0x5468003C, 0x5569003C, 0x5568083C]) {
+    const f = fixture(); changeWord(f, 0x104, instruction);
+    assert.throws(() => run(f), /Unsupported or branching instruction/);
+  }
 });
 test('constructor flag extraction and comparison preserve table dataflow without hiding clobbers', () => {
   const f = fixture(); changeWord(f, 0x104, 0x548A07FE); changeWord(f, 0x10C, 0x2B0A0000);

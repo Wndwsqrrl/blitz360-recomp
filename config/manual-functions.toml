@@ -1,0 +1,428 @@
+# NFL Blitz source XEX SHA-256:
+# B4178FD47670DB5213FBFF0768E2D4DA862FF4C0CCB2692AF34B18C90C62AE5F
+# Manual original-code review of 54 explicit unresolved table entries, four
+# direct-tail destinations and the launch 14 argument-forwarding callback.
+# Source table constructors/references are in table-evidence.json. These are
+# exact original extents, not new classifier patterns or replacement bodies.
+# Preserve GPR/FPR effects, mapped constants, original stores and checked tails.
+# No PDATA or actual registered interiors. All preceding boundaries are terminal.
+#
+# 82748728: full 43-word record/count loop and conditional returns, excluding
+# original zero padding 827487D4. Retain record stride 20 and halfword fields.
+# 82D647D8: full 63-word state/count body, four virtual tails and conditional
+# return; do not absorb the independent return-only word at 82D648D4.
+# 82437C50: both conditional virtual+20/+24 tails, complete 56-byte body.
+# 82BFE2B0/82BFED58/82C084D8: 24-byte null/default-pointer prefixes whose
+# nonnull branch tails to independently registered 82BFE2C8/82BFED70/82C084F0.
+# 82C08500: complete member+52 / virtual+68 dynamic tail, excluding zero padding.
+# Original 1-return bodies, member/global/argument forwarders, readonly strings,
+# indexed store and floating-point store remain original game operations.
+#
+# Launch 14: 823E0318, LR 830C33D4. Read-only pointer 8201C208 between actual
+# 823E02F8/82330980. Exact mr r3,r4 / unlinked tail to actual 82AA5FF8.
+# Preceding bctr and exact following registered PDATA 823E0320.
+
+[functions]
+# Gameplay continuation: 145 additional source-proven original extents.
+# 113 SDK-emitted bodies retain entry/fingerprint proofs in focused-reviewed.json;
+# 32 small originals retain independent constructor/table proofs in table-evidence.json.
+# No replacements, padding, unreachable trailers or unresolved external branches.
+"0x823744D8" = { size = 0x8 }
+"0x823744E0" = { size = 0x8 }
+"0x823744E8" = { size = 0x8 }
+"0x823744F0" = { size = 0x8 }
+"0x823744F8" = { size = 0x8 }
+"0x82374500" = { size = 0x8 }
+"0x82374508" = { size = 0x8 }
+"0x82374520" = { size = 0x8 }
+"0x82374538" = { size = 0x8 }
+"0x82374540" = { size = 0x8 }
+"0x823DAA90" = { size = 0x20 }
+"0x823DAAB0" = { size = 0x1C }
+"0x82417458" = { size = 0x8 }
+"0x82417460" = { size = 0x8 }
+"0x82417468" = { size = 0x8 }
+"0x82417480" = { size = 0x8 }
+"0x82417488" = { size = 0x8 }
+"0x82417490" = { size = 0x8 }
+"0x82417498" = { size = 0x8 }
+"0x824174A0" = { size = 0x8 }
+"0x824174B0" = { size = 0x8 }
+"0x824174B8" = { size = 0x8 }
+"0x824174C0" = { size = 0x8 }
+"0x824174C8" = { size = 0x8 }
+"0x824174D0" = { size = 0x8 }
+"0x824174D8" = { size = 0x8 }
+"0x824174E0" = { size = 0x8 }
+"0x8249D1A8" = { size = 0x8 }
+"0x8249D1B0" = { size = 0x8 }
+"0x8249D1B8" = { size = 0x8 }
+"0x824B70F8" = { size = 0x8 }
+"0x827EA960" = { size = 0x8 }
+"0x8281A8E0" = { size = 0x18 }
+"0x8281A8F8" = { size = 0x18 }
+"0x828F66D0" = { size = 0x18 }
+"0x828F66E8" = { size = 0x18 }
+"0x828F73F8" = { size = 0x18 }
+"0x828F7410" = { size = 0x18 }
+"0x82981908" = { size = 0x10 }
+"0x8298C178" = { size = 0x8 }
+"0x8298C1E8" = { size = 0x8 }
+"0x8298C2D0" = { size = 0x8 }
+"0x8298C590" = { size = 0x8 }
+"0x8298CDF0" = { size = 0x8 }
+"0x829A4758" = { size = 0x8 }
+"0x829D7030" = { size = 0x8 }
+"0x829D7180" = { size = 0x8 }
+"0x829D7358" = { size = 0x8 }
+"0x829D74C0" = { size = 0x8 }
+"0x829D7510" = { size = 0x8 }
+"0x82A230F0" = { size = 0x8 }
+"0x82A230F8" = { size = 0x8 }
+"0x82A23100" = { size = 0x8 }
+"0x82A23108" = { size = 0x8 }
+"0x82A24798" = { size = 0x8 }
+"0x82A247A0" = { size = 0x8 }
+"0x82A247A8" = { size = 0x8 }
+"0x82A247B0" = { size = 0x8 }
+"0x82A247B8" = { size = 0x8 }
+"0x82A247C0" = { size = 0x8 }
+"0x82A247C8" = { size = 0x8 }
+"0x82A247D0" = { size = 0x8 }
+"0x82BAB8A0" = { size = 0x18 }
+"0x82BAF148" = { size = 0x20 }
+"0x82BAF2F8" = { size = 0x20 }
+"0x82BAF4E0" = { size = 0x20 }
+"0x82BAF658" = { size = 0x20 }
+"0x82BAF678" = { size = 0x20 }
+"0x82BAFA80" = { size = 0x20 }
+"0x82BAFBA8" = { size = 0x20 }
+"0x82BAFBC8" = { size = 0x8 }
+"0x82BB1B10" = { size = 0x10 }
+"0x82BB1B20" = { size = 0x10 }
+"0x82BB1B30" = { size = 0x10 }
+"0x82BB1B40" = { size = 0x10 }
+"0x82BB1B50" = { size = 0x10 }
+"0x82BB1B60" = { size = 0x10 }
+"0x82BB1B70" = { size = 0x10 }
+"0x82BB6D00" = { size = 0x20 }
+"0x82BB6D20" = { size = 0x20 }
+"0x82BB6D40" = { size = 0x24 }
+"0x82BB9318" = { size = 0x8 }
+"0x82C1D6B8" = { size = 0x18 }
+"0x82C71A90" = { size = 0x20 }
+"0x82D3A190" = { size = 0x10 }
+"0x82D3A1A0" = { size = 0x10 }
+"0x82D3A1B0" = { size = 0x10 }
+"0x82EF53F8" = { size = 0x1C }
+"0x82F58878" = { size = 0x20 }
+"0x82FFDBC8" = { size = 0x18 }
+"0x82FFDBE0" = { size = 0x18 }
+"0x82FFDBF8" = { size = 0x18 }
+"0x82FFDC10" = { size = 0x18 }
+"0x830116C0" = { size = 0x18 }
+"0x830116D8" = { size = 0x18 }
+"0x830116F0" = { size = 0x18 }
+"0x83011708" = { size = 0x18 }
+"0x83015460" = { size = 0x18 }
+"0x83015478" = { size = 0x18 }
+"0x83015490" = { size = 0x18 }
+"0x830154A8" = { size = 0x18 }
+"0x83025050" = { size = 0x18 }
+"0x83025068" = { size = 0x18 }
+"0x83025080" = { size = 0x18 }
+"0x83025098" = { size = 0x18 }
+"0x831C8748" = { size = 0x40 }
+"0x831C8788" = { size = 0x40 }
+"0x831C87C8" = { size = 0x40 }
+"0x831CD890" = { size = 0x40 }
+"0x832220F0" = { size = 0x48 }
+"0x83222138" = { size = 0x48 }
+"0x83222180" = { size = 0x18 }
+"0x83222198" = { size = 0x18 }
+"0x832221B0" = { size = 0x18 }
+"0x834A88A0" = { size = 0x18 }
+"0x834A88B8" = { size = 0x14 }
+"0x835401E0" = { size = 0x28 }
+"0x835EBB90" = { size = 0x10 }
+"0x835EBBA0" = { size = 0x10 }
+"0x835EBBB0" = { size = 0x10 }
+"0x835EBBC0" = { size = 0x10 }
+"0x835EBBD0" = { size = 0x10 }
+"0x835EBBE0" = { size = 0x10 }
+"0x835EBC48" = { size = 0x10 }
+"0x835EBC58" = { size = 0x10 }
+"0x835EBC68" = { size = 0x10 }
+"0x835EBC78" = { size = 0x10 }
+"0x835EBC88" = { size = 0x10 }
+"0x835EBC98" = { size = 0x10 }
+"0x835EBCA8" = { size = 0x10 }
+"0x835EBCB8" = { size = 0x10 }
+"0x835EBCC8" = { size = 0x10 }
+"0x835EBCD8" = { size = 0x10 }
+"0x835EBCE8" = { size = 0x10 }
+"0x835EBCF8" = { size = 0x10 }
+"0x835EBD08" = { size = 0x10 }
+"0x835EBD18" = { size = 0x10 }
+"0x835EBE20" = { size = 0x10 }
+"0x835EBE30" = { size = 0x10 }
+"0x835EBF08" = { size = 0x20 }
+"0x835EBF28" = { size = 0x10 }
+"0x837AA420" = { size = 0x50 }
+"0x837AA470" = { size = 0x18 }
+"0x83826600" = { size = 0x8 }
+"0x83826608" = { size = 0x8 }
+# Consolidated focused review: 156 distinct original bodies. Exact source-body
+# SHA-256, separate read-only reference slots or recorded runtime entry evidence
+# are retained in focused-reviewed.json and docs/bringup.md. All full original
+# extents pass combined reachability/overlap checks; external destinations and
+# reference neighbors are actual normal registrations, never other proposals.
+# Includes 144 full-extent proposals (three already selected), six runtime-test
+# repairs and nine independently referenced adjacent -16 forwarding companions.
+"0x8236D940" = { size = 0x28 }
+"0x82374510" = { size = 0x8 }
+"0x82374528" = { size = 0x8 }
+"0x823AF848" = { size = 0x10 }
+"0x823B9700" = { size = 0xC }
+"0x823D9920" = { size = 0x1C }
+"0x823DAAE0" = { size = 0x14 }
+"0x82420EE0" = { size = 0x74 }
+"0x8245F838" = { size = 0x3C }
+"0x82470CF8" = { size = 0x18 }
+"0x8249D1C8" = { size = 0x8 }
+"0x8249D1D8" = { size = 0x8 }
+"0x824B68D8" = { size = 0x8 }
+"0x824B74B8" = { size = 0x8 }
+"0x824B7778" = { size = 0x8 }
+"0x824B7D60" = { size = 0x14 }
+"0x82577C70" = { size = 0x30 }
+"0x8258B0F0" = { size = 0xC }
+"0x825E4D28" = { size = 0xC }
+"0x825E8A98" = { size = 0xC }
+"0x82634C60" = { size = 0x10 }
+"0x826399E8" = { size = 0x18 }
+"0x826A35C0" = { size = 0x10 }
+"0x826BD240" = { size = 0x20 }
+"0x826BF410" = { size = 0x14 }
+"0x826E82E8" = { size = 0xC }
+"0x82700268" = { size = 0x18 }
+"0x827E5490" = { size = 0x34 }
+"0x827E5940" = { size = 0x10 }
+"0x82803A58" = { size = 0x10 }
+"0x82858B38" = { size = 0x24 }
+"0x828E8EC8" = { size = 0x10 }
+"0x828E9AE8" = { size = 0x18 }
+"0x828EEC60" = { size = 0xC }
+"0x828F6700" = { size = 0x88 }
+"0x82984218" = { size = 0x8 }
+"0x8298C070" = { size = 0x8 }
+"0x8298C1A8" = { size = 0x8 }
+"0x829D7518" = { size = 0x8 }
+"0x829D76B0" = { size = 0x8 }
+"0x82A23110" = { size = 0x8 }
+"0x82A24788" = { size = 0x8 }
+"0x82A247D8" = { size = 0x8 }
+"0x82A247E8" = { size = 0x8 }
+"0x82A2C3B8" = { size = 0x8 }
+"0x82A2C6D8" = { size = 0x8 }
+"0x82B7B6E8" = { size = 0x24 }
+"0x82B85318" = { size = 0x8 }
+"0x82B855E0" = { size = 0x8 }
+"0x82BAF168" = { size = 0x8 }
+"0x82BAF500" = { size = 0x20 }
+"0x82BAFAA0" = { size = 0x20 }
+"0x82BAFCF0" = { size = 0x20 }
+"0x82BB09B0" = { size = 0x1C }
+"0x82BB0A50" = { size = 0x48 }
+"0x82BB1B80" = { size = 0x8 }
+"0x82BB6D88" = { size = 0x24 }
+"0x82BC2738" = { size = 0x10 }
+"0x82BC48A8" = { size = 0xC }
+"0x82BC5E20" = { size = 0x1C }
+"0x82BD3BA0" = { size = 0x28 }
+"0x82BD3BD0" = { size = 0x28 }
+"0x82BD3C00" = { size = 0x28 }
+"0x82BD3C60" = { size = 0x24 }
+"0x82BD4250" = { size = 0x18 }
+"0x82BEBB30" = { size = 0x8 }
+"0x82C1D6D0" = { size = 0x8 }
+"0x82C2D898" = { size = 0x8 }
+"0x82C2E488" = { size = 0x18 }
+"0x82C71AD0" = { size = 0x8 }
+"0x82C89C30" = { size = 0x28 }
+"0x82C8D888" = { size = 0xC }
+"0x82D6A178" = { size = 0x2C }
+"0x82E133D8" = { size = 0x20 }
+"0x82F4A3E8" = { size = 0x14 }
+"0x82FFDC88" = { size = 0x18 }
+"0x83011720" = { size = 0x20 }
+"0x830154C0" = { size = 0x20 }
+"0x830250B0" = { size = 0x20 }
+"0x830C6FA8" = { size = 0xC }
+"0x830CBCB0" = { size = 0x8 }
+"0x830CBCC0" = { size = 0x8 }
+"0x830CBF30" = { size = 0x8 }
+"0x830CC190" = { size = 0x8 }
+"0x830CC1A0" = { size = 0x8 }
+"0x830CC348" = { size = 0x8 }
+"0x830CC350" = { size = 0x8 }
+"0x830CC400" = { size = 0x8 }
+"0x830CC410" = { size = 0x8 }
+"0x830CC5C0" = { size = 0x8 }
+"0x830CC5C8" = { size = 0x8 }
+"0x830CC828" = { size = 0x8 }
+"0x830CC830" = { size = 0x8 }
+"0x830CC8E0" = { size = 0x8 }
+"0x830CC8E8" = { size = 0x8 }
+"0x830CCAA8" = { size = 0x8 }
+"0x830CCB50" = { size = 0x8 }
+"0x830CCB60" = { size = 0x8 }
+"0x830CCD10" = { size = 0x8 }
+"0x830CCD18" = { size = 0x8 }
+"0x830CCDC0" = { size = 0x8 }
+"0x830CCDD0" = { size = 0x8 }
+"0x830CD030" = { size = 0x8 }
+"0x830CD040" = { size = 0x8 }
+"0x830CD1F0" = { size = 0x8 }
+"0x830CD1F8" = { size = 0x8 }
+"0x830CD2A0" = { size = 0x8 }
+"0x830CD2B0" = { size = 0x8 }
+"0x830CD460" = { size = 0x8 }
+"0x830CD468" = { size = 0x8 }
+"0x830CD9F0" = { size = 0x8 }
+"0x830CDA00" = { size = 0x8 }
+"0x830CDBB0" = { size = 0x8 }
+"0x830CDBB8" = { size = 0x8 }
+"0x830CDC60" = { size = 0x8 }
+"0x830CDC70" = { size = 0x8 }
+"0x830CDE20" = { size = 0x8 }
+"0x830CDE28" = { size = 0x8 }
+"0x830CDED0" = { size = 0x8 }
+"0x830CDEE0" = { size = 0x8 }
+"0x830CE090" = { size = 0x8 }
+"0x830CE098" = { size = 0x8 }
+"0x830F1F80" = { size = 0x40 }
+"0x830F20B8" = { size = 0x40 }
+"0x830FB530" = { size = 0x20 }
+"0x831C8808" = { size = 0x40 }
+"0x831CA170" = { size = 0x5C }
+"0x831CD8D0" = { size = 0x40 }
+"0x83222688" = { size = 0x48 }
+"0x833598C0" = { size = 0x34 }
+"0x833DAF40" = { size = 0x24 }
+"0x834697F8" = { size = 0x28 }
+"0x8346A648" = { size = 0x28 }
+"0x8346B008" = { size = 0x1C }
+"0x83477E08" = { size = 0x20 }
+"0x8347A798" = { size = 0x94 }
+"0x834D26B8" = { size = 0x8 }
+"0x83527B08" = { size = 0x8 }
+"0x8353E9A8" = { size = 0x14 }
+"0x8353FF10" = { size = 0x28 }
+"0x83540208" = { size = 0x18 }
+"0x83548410" = { size = 0x2C }
+"0x83553100" = { size = 0x1C }
+"0x8355E6D0" = { size = 0xC }
+"0x8359AF68" = { size = 0xC }
+"0x835B6E60" = { size = 0x30 }
+"0x835D8F20" = { size = 0x30 }
+"0x835EBD28" = { size = 0x10 }
+"0x835EBE40" = { size = 0x10 }
+"0x835EBF38" = { size = 0x20 }
+"0x835ED0E0" = { size = 0x1C }
+"0x8361EFF0" = { size = 0x30 }
+"0x836226E8" = { size = 0x30 }
+"0x837AA5F0" = { size = 0x50 }
+"0x837F6520" = { size = 0x2C }
+"0x838265B8" = { size = 0xC }
+
+# Launch 16: actual byte-indexed indirect dispatch at 83652988, LR 8365298C,
+# CTR 836541A8. Registered PDATA owner 83652938 reads the byte opcode, indexes
+# the callback array from member+140 of member+40, then bctrl. This is runtime
+# entry evidence, not an invented static pointer/table proof. Complete 67-word
+# / 268-byte body through blr 836542B0, excluding zero 836542B4 before actual
+# PDATA 836542B8. Previous bctr 836541A4; no PDATA/registered interior overlap.
+# Preserve stack/count updates, halfword stores, byte decode and backward loop.
+"0x836541A8" = { size = 0x10C }
+
+# Launch 15: 830B7CA8, LR 830B7640. Read-only 821F8920 between actual
+# 830B1A70/830B7B60. Complete 55-word / 220-byte loop through blr 830B7D80;
+# preserve conditional initial return, byte count, r5+4, packed shifts and
+# indexed stores. All branch destinations stay inside; exclude zero padding
+# 830B7D84 before independent registered PDATA 830B7D88. No interior overlap.
+"0x830B7CA8" = { size = 0xDC }
+
+# Additional original integer-return methods. Each exact li r3,signed16 / blr
+# is read-only referenced between two actual registered neighbors and has an
+# independent actual following entry. Original return values are not stubs.
+# 8237DBB0: slot 82010D20, neighbors 8237DBA0/82384C48, next 8237DBB8, value 1.
+# 823AF858: slot 82016EE4, neighbors 823AF860/8353FB40, next 823AF860, value 3.
+# 82494B30: slot 82034E8C, neighbors 82494B18/824927F0, next 82494B38, value 1.
+# 82495C98: slot 82034F8C, neighbors 82495C88/824975F0, next 82495CA0, value 1.
+# 826688F8: slot 8206AFDC, neighbors 826688E0/82668900, next 82668900, value -1.
+# 8353F260: slot 822260DC, neighbors 835411B0/8353F248, next 8353F268, value 2.
+"0x8237DBB0" = { size = 0x8 }
+"0x823AF858" = { size = 0x8 }
+"0x82494B30" = { size = 0x8 }
+"0x82495C98" = { size = 0x8 }
+"0x826688F8" = { size = 0x8 }
+"0x8353F260" = { size = 0x8 }
+"0x8239A4A0" = { size = 0x10 }
+"0x823D7840" = { size = 0x18 }
+"0x823D7858" = { size = 0x18 }
+"0x823D7870" = { size = 0x1C }
+"0x823D78E8" = { size = 0x18 }
+"0x823D7900" = { size = 0x14 }
+"0x823D79E0" = { size = 0x18 }
+"0x823E0318" = { size = 0x8 }
+"0x82437C50" = { size = 0x38 }
+"0x82439890" = { size = 0x20 }
+"0x82439938" = { size = 0x18 }
+"0x8245F818" = { size = 0x10 }
+"0x824C62D0" = { size = 0x10 }
+"0x824DD310" = { size = 0x10 }
+"0x82748728" = { size = 0xAC }
+"0x827E5568" = { size = 0x8 }
+"0x827E5570" = { size = 0x8 }
+"0x827EA928" = { size = 0x8 }
+"0x827EA930" = { size = 0x18 }
+"0x82A1C078" = { size = 0x8 }
+"0x82BB04D8" = { size = 0x20 }
+"0x82BB0538" = { size = 0x20 }
+"0x82BB0558" = { size = 0x8 }
+"0x82BB62A0" = { size = 0x20 }
+"0x82BFAF68" = { size = 0x20 }
+"0x82BFE2B0" = { size = 0x18 }
+"0x82BFED58" = { size = 0x18 }
+"0x82C084D8" = { size = 0x18 }
+"0x82C08500" = { size = 0x14 }
+"0x82C08718" = { size = 0x8 }
+"0x82C08728" = { size = 0x8 }
+"0x82C16750" = { size = 0x8 }
+"0x82C16758" = { size = 0x8 }
+"0x82C2A080" = { size = 0x20 }
+"0x82C2A0A0" = { size = 0x20 }
+"0x82C2A0C0" = { size = 0x20 }
+"0x82C2A0E0" = { size = 0x20 }
+"0x82C2A100" = { size = 0x20 }
+"0x82C2A120" = { size = 0x20 }
+"0x82C2A140" = { size = 0x20 }
+"0x82C2A160" = { size = 0x20 }
+"0x82C2A180" = { size = 0x8 }
+"0x82D39CB8" = { size = 0x10 }
+"0x82D39CC8" = { size = 0x10 }
+"0x82D647D8" = { size = 0xFC }
+"0x82E12B18" = { size = 0x10 }
+"0x82E12B28" = { size = 0x10 }
+"0x82E12B38" = { size = 0x10 }
+"0x82E12F40" = { size = 0x28 }
+"0x82E12F68" = { size = 0x28 }
+"0x82E12F90" = { size = 0x28 }
+"0x82E12FB8" = { size = 0x28 }
+"0x82E13420" = { size = 0x20 }
+"0x830AC210" = { size = 0x8 }
+"0x830AC310" = { size = 0x14 }
+"0x830AC358" = { size = 0x8 }
+"0x830AC360" = { size = 0x14 }
+"0x8317EB38" = { size = 0x18 }
+"0x835EBE50" = { size = 0x14 }

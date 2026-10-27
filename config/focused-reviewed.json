@@ -1,0 +1,5328 @@
+{
+  "schema_version": 1,
+  "callbacks": [
+    {
+      "address": "0x82BAB8A0",
+      "size": 24,
+      "body_sha256": "A62B740216ADA237F958BF74A849CF3AE85542CA351E61A02B5F62CB70C3BF3E",
+      "runtime": {
+        "log": "blitz360_034.log",
+        "log_sha256": "31970F337195DE4A77C0E437A896049B06C3F1FA69872610D15D5F7DFC8D2FBA",
+        "caller": "0x83648AF0",
+        "lr": "0x83648B54"
+      }
+    },
+    {
+      "address": "0x823744E0",
+      "size": 8,
+      "body_sha256": "8A50FD8F27C1F3173EEF0560C9072A9C277512048DFEA0B03BDE38541B5F95ED",
+      "table": {
+        "slot": "0x8200EE08",
+        "definition": {
+          "id": "blitz-constructed-focused-8200edec",
+          "start": "0x8200EDEC",
+          "end": "0x8200EE28",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x82375350",
+              "window_start": "0x8237536C",
+              "store": "0x82375380",
+              "object_register": 31,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8200EE28",
+            "constructors": [
+              {
+                "function": "0x82375350",
+                "window_start": "0x82375368",
+                "store": "0x82375378",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x823744F8",
+            "0x823744E0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x823744F8",
+      "size": 8,
+      "body_sha256": "60C711FDB54EC021FB1D353B6DAE69C45AE53B69AEDE8E2B8E09FE3F0D7EE92E",
+      "table": {
+        "slot": "0x8200EE04",
+        "definition": {
+          "id": "blitz-constructed-focused-8200edec",
+          "start": "0x8200EDEC",
+          "end": "0x8200EE28",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x82375350",
+              "window_start": "0x8237536C",
+              "store": "0x82375380",
+              "object_register": 31,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8200EE28",
+            "constructors": [
+              {
+                "function": "0x82375350",
+                "window_start": "0x82375368",
+                "store": "0x82375378",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x823744F8",
+            "0x823744E0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x823744E8",
+      "size": 8,
+      "body_sha256": "B66835A142F28E35060D5C6F80112E96C3436C930A9A30AF3135337F3042A330",
+      "table": {
+        "slot": "0x8200EC18",
+        "definition": {
+          "id": "blitz-constructed-focused-8200ebfc",
+          "start": "0x8200EBFC",
+          "end": "0x8200EC38",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x82374B00",
+              "window_start": "0x82374B18",
+              "store": "0x82374B2C",
+              "object_register": 3,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8200EC38",
+            "constructors": [
+              {
+                "function": "0x82374B00",
+                "window_start": "0x82374B14",
+                "store": "0x82374B24",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82374540",
+            "0x823744F0",
+            "0x823744E8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x823744F0",
+      "size": 8,
+      "body_sha256": "500A8F0FF9C9A8C55C6E36B9EDF97EF2C91D7C349B54C6785D86B8ED35F66491",
+      "table": {
+        "slot": "0x8200EC14",
+        "definition": {
+          "id": "blitz-constructed-focused-8200ebfc",
+          "start": "0x8200EBFC",
+          "end": "0x8200EC38",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x82374B00",
+              "window_start": "0x82374B18",
+              "store": "0x82374B2C",
+              "object_register": 3,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8200EC38",
+            "constructors": [
+              {
+                "function": "0x82374B00",
+                "window_start": "0x82374B14",
+                "store": "0x82374B24",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82374540",
+            "0x823744F0",
+            "0x823744E8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82374540",
+      "size": 8,
+      "body_sha256": "4E2868B9347B1094B15FE9B11A58312A383833664F08551717F5F9AADB1A08F4",
+      "table": {
+        "slot": "0x8200EBFC",
+        "definition": {
+          "id": "blitz-constructed-focused-8200ebfc",
+          "start": "0x8200EBFC",
+          "end": "0x8200EC38",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x82374B00",
+              "window_start": "0x82374B18",
+              "store": "0x82374B2C",
+              "object_register": 3,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8200EC38",
+            "constructors": [
+              {
+                "function": "0x82374B00",
+                "window_start": "0x82374B14",
+                "store": "0x82374B24",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82374540",
+            "0x823744F0",
+            "0x823744E8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82374500",
+      "size": 8,
+      "body_sha256": "E7EDFF2D2EB79CBB11863894BDF1BD6E0C299D604C2458962E3512E40CCFB0AC",
+      "table": {
+        "slot": "0x8200F23C",
+        "definition": {
+          "id": "blitz-constructed-focused-8200f220",
+          "start": "0x8200F220",
+          "end": "0x8200F25C",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x82376680",
+              "window_start": "0x82376698",
+              "store": "0x823766AC",
+              "object_register": 3,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8200F25C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82374538",
+            "0x82374508",
+            "0x82374500"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82374508",
+      "size": 8,
+      "body_sha256": "6EB3D97A4BA904B1B50C0B86E0EFE58EC2CB0160FCD67F7CB77FA5D6C7EC9D01",
+      "table": {
+        "slot": "0x8200F238",
+        "definition": {
+          "id": "blitz-constructed-focused-8200f220",
+          "start": "0x8200F220",
+          "end": "0x8200F25C",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x82376680",
+              "window_start": "0x82376698",
+              "store": "0x823766AC",
+              "object_register": 3,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8200F25C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82374538",
+            "0x82374508",
+            "0x82374500"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82374538",
+      "size": 8,
+      "body_sha256": "97AECE1653D3C46A60ADE0937BBE8A86D6D5EC36B2B5902618706F1668AC90B8",
+      "table": {
+        "slot": "0x8200F228",
+        "definition": {
+          "id": "blitz-constructed-focused-8200f220",
+          "start": "0x8200F220",
+          "end": "0x8200F25C",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x82376680",
+              "window_start": "0x82376698",
+              "store": "0x823766AC",
+              "object_register": 3,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8200F25C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82374538",
+            "0x82374508",
+            "0x82374500"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x823744D8",
+      "size": 8,
+      "body_sha256": "65D9D0DF4FCC050F54CB6D4DF64DD49377C873F2745D592AB691A29FCB5ADA34",
+      "table": {
+        "slot": "0x8200F534",
+        "definition": {
+          "id": "blitz-constructed-focused-8200f51c",
+          "start": "0x8200F51C",
+          "end": "0x8200F558",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x8238C628",
+              "window_start": "0x8238C644",
+              "store": "0x8238C658",
+              "object_register": 31,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8200F558",
+            "constructors": [
+              {
+                "function": "0x8238C628",
+                "window_start": "0x8238C640",
+                "store": "0x8238C650",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82374520",
+            "0x823744D8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82374520",
+      "size": 8,
+      "body_sha256": "FBC6D3CE6218BEB02847EAB5CA4C4989D95D5F6BA120E2616FD5ABD41541AF8E",
+      "table": {
+        "slot": "0x8200F524",
+        "definition": {
+          "id": "blitz-constructed-focused-8200f51c",
+          "start": "0x8200F51C",
+          "end": "0x8200F558",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x8238C628",
+              "window_start": "0x8238C644",
+              "store": "0x8238C658",
+              "object_register": 31,
+              "object_offset": 224
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8200F558",
+            "constructors": [
+              {
+                "function": "0x8238C628",
+                "window_start": "0x8238C640",
+                "store": "0x8238C650",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82374520",
+            "0x823744D8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x823DAA90",
+      "size": 32,
+      "body_sha256": "E53609DFF33F1C2BD01E925D038F46A41A20AC2861136E455EA58AA93A0CFD81",
+      "table": {
+        "slot": "0x8201AD08",
+        "definition": {
+          "id": "blitz-constructed-focused-8201ace4",
+          "start": "0x8201ACE4",
+          "end": "0x8201AD18",
+          "slot_count": 13,
+          "constructors": [
+            {
+              "function": "0x823DAF38",
+              "window_start": "0x823DB07C",
+              "store": "0x823DB084",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8201AD18",
+            "constructors": [
+              {
+                "function": "0x823D7148",
+                "window_start": "0x823D7158",
+                "store": "0x823D716C",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x823DAA90",
+            "0x823DAAB0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x823DAAB0",
+      "size": 28,
+      "body_sha256": "3E1C9F15EEAE8DFBA7DD39340DA3B9027DEC7AA09747421647266E268965A9ED",
+      "table": {
+        "slot": "0x8201AD0C",
+        "definition": {
+          "id": "blitz-constructed-focused-8201ace4",
+          "start": "0x8201ACE4",
+          "end": "0x8201AD18",
+          "slot_count": 13,
+          "constructors": [
+            {
+              "function": "0x823DAF38",
+              "window_start": "0x823DB07C",
+              "store": "0x823DB084",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8201AD18",
+            "constructors": [
+              {
+                "function": "0x823D7148",
+                "window_start": "0x823D7158",
+                "store": "0x823D716C",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x823DAA90",
+            "0x823DAAB0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x8249D1A8",
+      "size": 8,
+      "body_sha256": "86203A45E5573450731D622203CEA010A6789E9BE9C9611EB1477A5E04CB1898",
+      "table": {
+        "slot": "0x8203560C",
+        "definition": {
+          "id": "blitz-constructed-focused-82035540",
+          "start": "0x82035540",
+          "end": "0x8203566C",
+          "slot_count": 75,
+          "constructors": [
+            {
+              "function": "0x8249DDC8",
+              "window_start": "0x8249DDE0",
+              "store": "0x8249DDF0",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8203566C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x8249D1A8",
+            "0x8249D1B0",
+            "0x8249D1B8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x8249D1B0",
+      "size": 8,
+      "body_sha256": "8D9F6D44AF4F957BA980726929B959DDB1D2BC82AA195574FD19A5C4B16AF3B6",
+      "table": {
+        "slot": "0x82035610",
+        "definition": {
+          "id": "blitz-constructed-focused-82035540",
+          "start": "0x82035540",
+          "end": "0x8203566C",
+          "slot_count": 75,
+          "constructors": [
+            {
+              "function": "0x8249DDC8",
+              "window_start": "0x8249DDE0",
+              "store": "0x8249DDF0",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8203566C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x8249D1A8",
+            "0x8249D1B0",
+            "0x8249D1B8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x8249D1B8",
+      "size": 8,
+      "body_sha256": "62AF6C6F667FAA37C43A315AA0AE4F414600DFA4BC4E9274D6C5C301E7FD2E80",
+      "table": {
+        "slot": "0x82035614",
+        "definition": {
+          "id": "blitz-constructed-focused-82035540",
+          "start": "0x82035540",
+          "end": "0x8203566C",
+          "slot_count": 75,
+          "constructors": [
+            {
+              "function": "0x8249DDC8",
+              "window_start": "0x8249DDE0",
+              "store": "0x8249DDF0",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8203566C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x8249D1A8",
+            "0x8249D1B0",
+            "0x8249D1B8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x824B70F8",
+      "size": 8,
+      "body_sha256": "8286A529F25A748DB551E16C92CCF02567E092085EB2F9C47FED829693DA3B13",
+      "table": {
+        "slot": "0x8203747C",
+        "definition": {
+          "id": "blitz-constructed-focused-82037410",
+          "start": "0x82037410",
+          "end": "0x82037480",
+          "slot_count": 28,
+          "constructors": [
+            {
+              "function": "0x824B9958",
+              "window_start": "0x824B996C",
+              "store": "0x824B997C",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82037480"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x824B70F8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x827EA960",
+      "size": 8,
+      "body_sha256": "63DC5FED33F3BADE469DD4858878783CA685D71608C43889C3F8565AAFA77264",
+      "table": {
+        "slot": "0x820949D4",
+        "definition": {
+          "id": "blitz-constructed-focused-820949d4",
+          "start": "0x820949D4",
+          "end": "0x82094A10",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x827EA880",
+              "window_start": "0x827EA8B4",
+              "store": "0x827EA8E0",
+              "object_register": 31,
+              "object_offset": 240
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x82094A10",
+            "constructors": [
+              {
+                "function": "0x827EA880",
+                "window_start": "0x827EA8B0",
+                "store": "0x827EA8D8",
+                "object_register": 31,
+                "object_offset": 16
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x827EA960",
+            "0x82374538",
+            "0x82374508",
+            "0x82374500"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x8281A8E0",
+      "size": 24,
+      "body_sha256": "78F0C09122AAF6BA3BB68A026D5072CE6CB0584E59D59421A193017A978594C3",
+      "table": {
+        "slot": "0x82096F2C",
+        "definition": {
+          "id": "blitz-constructed-focused-82096f20",
+          "start": "0x82096F20",
+          "end": "0x82096F44",
+          "slot_count": 9,
+          "constructors": [
+            {
+              "function": "0x8281BA00",
+              "window_start": "0x8281BA14",
+              "store": "0x8281BA24",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82096F44"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x8281A8E0",
+            "0x8281A8F8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x8281A8F8",
+      "size": 24,
+      "body_sha256": "02544D0D3E8EEF88C0BCFD2C4B877B0F875CB9A48C178788F23E959CD2AEF21B",
+      "table": {
+        "slot": "0x82096F30",
+        "definition": {
+          "id": "blitz-constructed-focused-82096f20",
+          "start": "0x82096F20",
+          "end": "0x82096F44",
+          "slot_count": 9,
+          "constructors": [
+            {
+              "function": "0x8281BA00",
+              "window_start": "0x8281BA14",
+              "store": "0x8281BA24",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82096F44"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x8281A8E0",
+            "0x8281A8F8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x828F73F8",
+      "size": 24,
+      "body_sha256": "4E8AB2711EC04A861C191D86AC8A84EC73277CBA7E16E0F83B89512648007BD1",
+      "table": {
+        "slot": "0x820A9534",
+        "definition": {
+          "id": "blitz-constructed-focused-820a9520",
+          "start": "0x820A9520",
+          "end": "0x820A954C",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x82912700",
+              "window_start": "0x82912724",
+              "store": "0x82912744",
+              "object_register": 31,
+              "object_offset": 12
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x820A954C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x828F73F8",
+            "0x828F7410"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x828F7410",
+      "size": 24,
+      "body_sha256": "48E08AC9B2F29062D7DA1E63DBCE59C8B80A4811322358DE6F250248B3B37663",
+      "table": {
+        "slot": "0x820A9538",
+        "definition": {
+          "id": "blitz-constructed-focused-820a9520",
+          "start": "0x820A9520",
+          "end": "0x820A954C",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x82912700",
+              "window_start": "0x82912724",
+              "store": "0x82912744",
+              "object_register": 31,
+              "object_offset": 12
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x820A954C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x828F73F8",
+            "0x828F7410"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x828F66D0",
+      "size": 24,
+      "body_sha256": "4E8AB2711EC04A861C191D86AC8A84EC73277CBA7E16E0F83B89512648007BD1",
+      "table": {
+        "slot": "0x820AA8E4",
+        "definition": {
+          "id": "blitz-constructed-focused-820aa8d0",
+          "start": "0x820AA8D0",
+          "end": "0x820AA8FC",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x829121B0",
+              "window_start": "0x829121D4",
+              "store": "0x829121F4",
+              "object_register": 31,
+              "object_offset": 12
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x820AA8FC"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x828F66D0",
+            "0x828F66E8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x828F66E8",
+      "size": 24,
+      "body_sha256": "48E08AC9B2F29062D7DA1E63DBCE59C8B80A4811322358DE6F250248B3B37663",
+      "table": {
+        "slot": "0x820AA8E8",
+        "definition": {
+          "id": "blitz-constructed-focused-820aa8d0",
+          "start": "0x820AA8D0",
+          "end": "0x820AA8FC",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x829121B0",
+              "window_start": "0x829121D4",
+              "store": "0x829121F4",
+              "object_register": 31,
+              "object_offset": 12
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x820AA8FC"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x828F66D0",
+            "0x828F66E8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x829A4758",
+      "size": 8,
+      "body_sha256": "8EBCDBF3BDD5F6EE3857F799A4F5982E5E257E602C84FF017621639D0A89391C",
+      "table": {
+        "slot": "0x820EF840",
+        "definition": {
+          "id": "blitz-constructed-focused-820ef830",
+          "start": "0x820EF830",
+          "end": "0x820EF85C",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x829A48C8",
+              "window_start": "0x829A48E8",
+              "store": "0x829A4904",
+              "object_register": 31,
+              "object_offset": 60
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x820EF85C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x829A4758",
+            "0x829D7030"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x829D7030",
+      "size": 8,
+      "body_sha256": "22EFFAB3254EEF49B9465A65B4A020663DEE2BF1EC010403C389B4D78E73E738",
+      "table": {
+        "slot": "0x820EF844",
+        "definition": {
+          "id": "blitz-constructed-focused-820ef830",
+          "start": "0x820EF830",
+          "end": "0x820EF85C",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x829A48C8",
+              "window_start": "0x829A48E8",
+              "store": "0x829A4904",
+              "object_register": 31,
+              "object_offset": 60
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x820EF85C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x829A4758",
+            "0x829D7030"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82A230F0",
+      "size": 8,
+      "body_sha256": "AC2A0B890124BD6F941A398F7F69B14D674D9F0E8FC455821B9158D29C10B675",
+      "table": {
+        "slot": "0x820F5848",
+        "definition": {
+          "id": "blitz-constructed-focused-820f5844",
+          "start": "0x820F5844",
+          "end": "0x820F5870",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x82A24478",
+              "window_start": "0x82A244B0",
+              "store": "0x82A244E4",
+              "object_register": 31,
+              "object_offset": 112
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x820F5870",
+            "constructors": [
+              {
+                "function": "0x82A24478",
+                "window_start": "0x82A244AC",
+                "store": "0x82A244E0",
+                "object_register": 31,
+                "object_offset": 8
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82A23100",
+            "0x82A230F0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82A23100",
+      "size": 8,
+      "body_sha256": "1A42B3575C4BD9925B464F997A4BD8F57E979A4E645EEB5D16235834B9F7AFD7",
+      "table": {
+        "slot": "0x820F5844",
+        "definition": {
+          "id": "blitz-constructed-focused-820f5844",
+          "start": "0x820F5844",
+          "end": "0x820F5870",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x82A24478",
+              "window_start": "0x82A244B0",
+              "store": "0x82A244E4",
+              "object_register": 31,
+              "object_offset": 112
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x820F5870",
+            "constructors": [
+              {
+                "function": "0x82A24478",
+                "window_start": "0x82A244AC",
+                "store": "0x82A244E0",
+                "object_register": 31,
+                "object_offset": 8
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82A23100",
+            "0x82A230F0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82A230F8",
+      "size": 8,
+      "body_sha256": "C1785DCC1A9B44A860C382F4BF5B8296EC3203585D9D190707F4B4077950C42F",
+      "table": {
+        "slot": "0x820F5828",
+        "definition": {
+          "id": "blitz-constructed-focused-820f5824",
+          "start": "0x820F5824",
+          "end": "0x820F5844",
+          "slot_count": 8,
+          "constructors": [
+            {
+              "function": "0x82A24478",
+              "window_start": "0x82A244B4",
+              "store": "0x82A244EC",
+              "object_register": 31,
+              "object_offset": 116
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x820F5844",
+            "constructors": [
+              {
+                "function": "0x82A24478",
+                "window_start": "0x82A244B0",
+                "store": "0x82A244E4",
+                "object_register": 31,
+                "object_offset": 112
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82A23108",
+            "0x82A230F8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82A23108",
+      "size": 8,
+      "body_sha256": "A0EC780E33F465BD3E5565F978875E4264A449E53221F028089E3A3243E6BB42",
+      "table": {
+        "slot": "0x820F5824",
+        "definition": {
+          "id": "blitz-constructed-focused-820f5824",
+          "start": "0x820F5824",
+          "end": "0x820F5844",
+          "slot_count": 8,
+          "constructors": [
+            {
+              "function": "0x82A24478",
+              "window_start": "0x82A244B4",
+              "store": "0x82A244EC",
+              "object_register": 31,
+              "object_offset": 116
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x820F5844",
+            "constructors": [
+              {
+                "function": "0x82A24478",
+                "window_start": "0x82A244B0",
+                "store": "0x82A244E4",
+                "object_register": 31,
+                "object_offset": 112
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82A23108",
+            "0x82A230F8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BAF148",
+      "size": 32,
+      "body_sha256": "6AC04EDD9BD32D123C550F93C1C2EC9D42566E3518BF96A4F16BBB091F06FB77",
+      "table": {
+        "slot": "0x8215697C",
+        "definition": {
+          "id": "blitz-constructed-focused-82156970",
+          "start": "0x82156970",
+          "end": "0x82156990",
+          "slot_count": 8,
+          "constructors": [
+            {
+              "function": "0x82BCE930",
+              "window_start": "0x82BCE944",
+              "store": "0x82BCE954",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82156990"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BAF148"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BAF2F8",
+      "size": 32,
+      "body_sha256": "9DA27C51EF79967754AA151A17EE03A8D5DC6A513799BD4EB4EB92F25462E098",
+      "table": {
+        "slot": "0x82156F74",
+        "definition": {
+          "id": "blitz-constructed-focused-82156f74",
+          "start": "0x82156F74",
+          "end": "0x82156F88",
+          "slot_count": 5,
+          "constructors": [
+            {
+              "function": "0x82BCF288",
+              "window_start": "0x82BCF2A4",
+              "store": "0x82BCF2C0",
+              "object_register": 3,
+              "object_offset": 52
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x82156F88",
+            "constructors": [
+              {
+                "function": "0x82BCF288",
+                "window_start": "0x82BCF2A0",
+                "store": "0x82BCF2B8",
+                "object_register": 3,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BAF2F8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BAF4E0",
+      "size": 32,
+      "body_sha256": "9E8C6F0B21230748F9C0E466C88E7391C49874E4F73732A8EE66681918296C1C",
+      "table": {
+        "slot": "0x821573F8",
+        "definition": {
+          "id": "blitz-constructed-focused-821573e4",
+          "start": "0x821573E4",
+          "end": "0x82157404",
+          "slot_count": 8,
+          "constructors": [
+            {
+              "function": "0x82BCFCF0",
+              "window_start": "0x82BCFD04",
+              "store": "0x82BCFD14",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82157404"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BAF4E0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BAF658",
+      "size": 32,
+      "body_sha256": "37DF52F00E7F0938E6043901A372AD222442EBFDFB554C1B520B0D1E7AD9531D",
+      "table": {
+        "slot": "0x82157714",
+        "definition": {
+          "id": "blitz-constructed-focused-821576f4",
+          "start": "0x821576F4",
+          "end": "0x8215771C",
+          "slot_count": 10,
+          "constructors": [
+            {
+              "function": "0x82BF8B38",
+              "window_start": "0x82BF8BDC",
+              "store": "0x82BF8C14",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8215771C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BAF658",
+            "0x82BAF678"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BAF678",
+      "size": 32,
+      "body_sha256": "C8BBE6170E605BA1E1A916415EC372E33C6822AC3E5EF57D6E50903CDC19A2A2",
+      "table": {
+        "slot": "0x82157718",
+        "definition": {
+          "id": "blitz-constructed-focused-821576f4",
+          "start": "0x821576F4",
+          "end": "0x8215771C",
+          "slot_count": 10,
+          "constructors": [
+            {
+              "function": "0x82BF8B38",
+              "window_start": "0x82BF8BDC",
+              "store": "0x82BF8C14",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8215771C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BAF658",
+            "0x82BAF678"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BAFA80",
+      "size": 32,
+      "body_sha256": "11E8430A3277372C58B3D532E9C3A6871473DBB53BD31F346C9DB313F9CF649E",
+      "table": {
+        "slot": "0x82157798",
+        "definition": {
+          "id": "blitz-constructed-focused-8215778c",
+          "start": "0x8215778C",
+          "end": "0x821577AC",
+          "slot_count": 8,
+          "constructors": [
+            {
+              "function": "0x82BD0A50",
+              "window_start": "0x82BD0A64",
+              "store": "0x82BD0A74",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x821577AC"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BAFA80"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BAFBC8",
+      "size": 8,
+      "body_sha256": "8F2D4D81C30F59F9321BBD9C7FBEDD6895AE81FCC806351A7DCE8BA897A8F0F1",
+      "table": {
+        "slot": "0x82157A04",
+        "definition": {
+          "id": "blitz-constructed-focused-82157a04",
+          "start": "0x82157A04",
+          "end": "0x82157A10",
+          "slot_count": 3,
+          "constructors": [
+            {
+              "function": "0x82BD0ED0",
+              "window_start": "0x82BD0EEC",
+              "store": "0x82BD0F08",
+              "object_register": 3,
+              "object_offset": 52
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x82157A10",
+            "constructors": [
+              {
+                "function": "0x82BD0ED0",
+                "window_start": "0x82BD0EE8",
+                "store": "0x82BD0F00",
+                "object_register": 3,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BAFBC8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB1B10",
+      "size": 16,
+      "body_sha256": "4665A6322910DCB6909268F30224151ABF30FE11FE89F93078E5E765F02F16E2",
+      "table": {
+        "slot": "0x8215881C",
+        "definition": {
+          "id": "blitz-constructed-focused-821587e8",
+          "start": "0x821587E8",
+          "end": "0x82158858",
+          "slot_count": 28,
+          "constructors": [
+            {
+              "function": "0x82C010D0",
+              "window_start": "0x82C010FC",
+              "store": "0x82C01110",
+              "object_register": 30,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82158858"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB1B20",
+            "0x82BB1B10",
+            "0x82BB1B30",
+            "0x82BB1B40",
+            "0x82BB1B50",
+            "0x82BB1B60",
+            "0x82BB1B70"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB1B20",
+      "size": 16,
+      "body_sha256": "4665A6322910DCB6909268F30224151ABF30FE11FE89F93078E5E765F02F16E2",
+      "table": {
+        "slot": "0x82158818",
+        "definition": {
+          "id": "blitz-constructed-focused-821587e8",
+          "start": "0x821587E8",
+          "end": "0x82158858",
+          "slot_count": 28,
+          "constructors": [
+            {
+              "function": "0x82C010D0",
+              "window_start": "0x82C010FC",
+              "store": "0x82C01110",
+              "object_register": 30,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82158858"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB1B20",
+            "0x82BB1B10",
+            "0x82BB1B30",
+            "0x82BB1B40",
+            "0x82BB1B50",
+            "0x82BB1B60",
+            "0x82BB1B70"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB1B30",
+      "size": 16,
+      "body_sha256": "4665A6322910DCB6909268F30224151ABF30FE11FE89F93078E5E765F02F16E2",
+      "table": {
+        "slot": "0x82158820",
+        "definition": {
+          "id": "blitz-constructed-focused-821587e8",
+          "start": "0x821587E8",
+          "end": "0x82158858",
+          "slot_count": 28,
+          "constructors": [
+            {
+              "function": "0x82C010D0",
+              "window_start": "0x82C010FC",
+              "store": "0x82C01110",
+              "object_register": 30,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82158858"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB1B20",
+            "0x82BB1B10",
+            "0x82BB1B30",
+            "0x82BB1B40",
+            "0x82BB1B50",
+            "0x82BB1B60",
+            "0x82BB1B70"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB1B40",
+      "size": 16,
+      "body_sha256": "4665A6322910DCB6909268F30224151ABF30FE11FE89F93078E5E765F02F16E2",
+      "table": {
+        "slot": "0x82158824",
+        "definition": {
+          "id": "blitz-constructed-focused-821587e8",
+          "start": "0x821587E8",
+          "end": "0x82158858",
+          "slot_count": 28,
+          "constructors": [
+            {
+              "function": "0x82C010D0",
+              "window_start": "0x82C010FC",
+              "store": "0x82C01110",
+              "object_register": 30,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82158858"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB1B20",
+            "0x82BB1B10",
+            "0x82BB1B30",
+            "0x82BB1B40",
+            "0x82BB1B50",
+            "0x82BB1B60",
+            "0x82BB1B70"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB1B50",
+      "size": 16,
+      "body_sha256": "4665A6322910DCB6909268F30224151ABF30FE11FE89F93078E5E765F02F16E2",
+      "table": {
+        "slot": "0x82158828",
+        "definition": {
+          "id": "blitz-constructed-focused-821587e8",
+          "start": "0x821587E8",
+          "end": "0x82158858",
+          "slot_count": 28,
+          "constructors": [
+            {
+              "function": "0x82C010D0",
+              "window_start": "0x82C010FC",
+              "store": "0x82C01110",
+              "object_register": 30,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82158858"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB1B20",
+            "0x82BB1B10",
+            "0x82BB1B30",
+            "0x82BB1B40",
+            "0x82BB1B50",
+            "0x82BB1B60",
+            "0x82BB1B70"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB1B60",
+      "size": 16,
+      "body_sha256": "4665A6322910DCB6909268F30224151ABF30FE11FE89F93078E5E765F02F16E2",
+      "table": {
+        "slot": "0x8215882C",
+        "definition": {
+          "id": "blitz-constructed-focused-821587e8",
+          "start": "0x821587E8",
+          "end": "0x82158858",
+          "slot_count": 28,
+          "constructors": [
+            {
+              "function": "0x82C010D0",
+              "window_start": "0x82C010FC",
+              "store": "0x82C01110",
+              "object_register": 30,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82158858"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB1B20",
+            "0x82BB1B10",
+            "0x82BB1B30",
+            "0x82BB1B40",
+            "0x82BB1B50",
+            "0x82BB1B60",
+            "0x82BB1B70"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB1B70",
+      "size": 16,
+      "body_sha256": "4665A6322910DCB6909268F30224151ABF30FE11FE89F93078E5E765F02F16E2",
+      "table": {
+        "slot": "0x82158830",
+        "definition": {
+          "id": "blitz-constructed-focused-821587e8",
+          "start": "0x821587E8",
+          "end": "0x82158858",
+          "slot_count": 28,
+          "constructors": [
+            {
+              "function": "0x82C010D0",
+              "window_start": "0x82C010FC",
+              "store": "0x82C01110",
+              "object_register": 30,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82158858"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB1B20",
+            "0x82BB1B10",
+            "0x82BB1B30",
+            "0x82BB1B40",
+            "0x82BB1B50",
+            "0x82BB1B60",
+            "0x82BB1B70"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB9318",
+      "size": 8,
+      "body_sha256": "4970DD0BB3CCAF9B4D28B8D27D75963FAA433449392AB74B6735D3531A29EC7D",
+      "table": {
+        "slot": "0x8215F478",
+        "definition": {
+          "id": "blitz-constructed-focused-8215f430",
+          "start": "0x8215F430",
+          "end": "0x8215F47C",
+          "slot_count": 19,
+          "constructors": [
+            {
+              "function": "0x82C07C78",
+              "window_start": "0x82C07C8C",
+              "store": "0x82C07C9C",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8215F47C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB9318"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82C1D6B8",
+      "size": 24,
+      "body_sha256": "D58778469F6C2899286238C5BDE7B3A880EDEBF1AE27EBD343FFF769654FD262",
+      "table": {
+        "slot": "0x82161F00",
+        "definition": {
+          "id": "blitz-constructed-focused-82161ef8",
+          "start": "0x82161EF8",
+          "end": "0x82161F58",
+          "slot_count": 24,
+          "constructors": [
+            {
+              "function": "0x82C30D58",
+              "window_start": "0x82C30D6C",
+              "store": "0x82C30D7C",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82161F58"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82C1D6B8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB6D20",
+      "size": 32,
+      "body_sha256": "4B0A19DD277CC335CFD933BD5AA07CEB84FF8901F205087DE31CAF710FD85427",
+      "table": {
+        "slot": "0x82164D14",
+        "definition": {
+          "id": "blitz-constructed-focused-82164d14",
+          "start": "0x82164D14",
+          "end": "0x82164D2C",
+          "slot_count": 6,
+          "constructors": [
+            {
+              "function": "0x82C552A8",
+              "window_start": "0x82C55348",
+              "store": "0x82C55370",
+              "object_register": 31,
+              "object_offset": 36
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x82164D2C",
+            "constructors": [
+              {
+                "function": "0x82C552A8",
+                "window_start": "0x82C55340",
+                "store": "0x82C55380",
+                "object_register": 31,
+                "object_offset": 28
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB6D20",
+            "0x82BB6D40"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB6D40",
+      "size": 36,
+      "body_sha256": "ABBBD8BEA8828417D6EBE9050C4446D7577582D22C50AB288F75FFF479B18BC8",
+      "table": {
+        "slot": "0x82164D18",
+        "definition": {
+          "id": "blitz-constructed-focused-82164d14",
+          "start": "0x82164D14",
+          "end": "0x82164D2C",
+          "slot_count": 6,
+          "constructors": [
+            {
+              "function": "0x82C552A8",
+              "window_start": "0x82C55348",
+              "store": "0x82C55370",
+              "object_register": 31,
+              "object_offset": 36
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x82164D2C",
+            "constructors": [
+              {
+                "function": "0x82C552A8",
+                "window_start": "0x82C55340",
+                "store": "0x82C55380",
+                "object_register": 31,
+                "object_offset": 28
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB6D20",
+            "0x82BB6D40"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82BB6D00",
+      "size": 32,
+      "body_sha256": "CD079C1CFD722D367F8A252B58D66CB106A5E713D3FDA241A457B72E242C20F1",
+      "table": {
+        "slot": "0x82164D30",
+        "definition": {
+          "id": "blitz-constructed-focused-82164d2c",
+          "start": "0x82164D2C",
+          "end": "0x82164D38",
+          "slot_count": 3,
+          "constructors": [
+            {
+              "function": "0x82C552A8",
+              "window_start": "0x82C55340",
+              "store": "0x82C55380",
+              "object_register": 31,
+              "object_offset": 28
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x82164D38",
+            "constructors": [
+              {
+                "function": "0x82C552A8",
+                "window_start": "0x82C5533C",
+                "store": "0x82C55378",
+                "object_register": 31,
+                "object_offset": 24
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82BB6D00"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82C71A90",
+      "size": 32,
+      "body_sha256": "89CCCEF7F44D5A43B2E6FFD2A305753774755AC696C1047DCEC4FB524F6A2FFF",
+      "table": {
+        "slot": "0x8216F7F4",
+        "definition": {
+          "id": "blitz-constructed-focused-8216f7cc",
+          "start": "0x8216F7CC",
+          "end": "0x8216F7F8",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x82C72690",
+              "window_start": "0x82C726A4",
+              "store": "0x82C726C0",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8216F7F8"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82C71A90"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82D3A190",
+      "size": 16,
+      "body_sha256": "0A315417A24FEFD102C136C2B181F682CFA3B65422C9CBDAA146FD6CAF719265",
+      "table": {
+        "slot": "0x8217EC14",
+        "definition": {
+          "id": "blitz-constructed-focused-8217ebf0",
+          "start": "0x8217EBF0",
+          "end": "0x8217EC1C",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x82F92728",
+              "window_start": "0x82F92768",
+              "store": "0x82F9279C",
+              "object_register": 31,
+              "object_offset": 56
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8217EC1C",
+            "constructors": [
+              {
+                "function": "0x82F85228",
+                "window_start": "0x82F85278",
+                "store": "0x82F852A8",
+                "object_register": 31,
+                "object_offset": 64
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82D3A1B0",
+            "0x82D3A1A0",
+            "0x82D3A190"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82D3A1A0",
+      "size": 16,
+      "body_sha256": "4940290BDC580A4CCB6B20ACA40A3C762A5C67CFD4FA9F30B1761D0C2565A7C6",
+      "table": {
+        "slot": "0x8217EC10",
+        "definition": {
+          "id": "blitz-constructed-focused-8217ebf0",
+          "start": "0x8217EBF0",
+          "end": "0x8217EC1C",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x82F92728",
+              "window_start": "0x82F92768",
+              "store": "0x82F9279C",
+              "object_register": 31,
+              "object_offset": 56
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8217EC1C",
+            "constructors": [
+              {
+                "function": "0x82F85228",
+                "window_start": "0x82F85278",
+                "store": "0x82F852A8",
+                "object_register": 31,
+                "object_offset": 64
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82D3A1B0",
+            "0x82D3A1A0",
+            "0x82D3A190"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82D3A1B0",
+      "size": 16,
+      "body_sha256": "044B07BDAE3DBCDA35066D3DF81E7CEDA1783DDDD56DBFC4FC82F8C4436EAFE3",
+      "table": {
+        "slot": "0x8217EC0C",
+        "definition": {
+          "id": "blitz-constructed-focused-8217ebf0",
+          "start": "0x8217EBF0",
+          "end": "0x8217EC1C",
+          "slot_count": 11,
+          "constructors": [
+            {
+              "function": "0x82F92728",
+              "window_start": "0x82F92768",
+              "store": "0x82F9279C",
+              "object_register": 31,
+              "object_offset": 56
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8217EC1C",
+            "constructors": [
+              {
+                "function": "0x82F85228",
+                "window_start": "0x82F85278",
+                "store": "0x82F852A8",
+                "object_register": 31,
+                "object_offset": 64
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82D3A1B0",
+            "0x82D3A1A0",
+            "0x82D3A190"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x830116D8",
+      "size": 24,
+      "body_sha256": "175A11EDDA4CD1F8484B31FA20446866AA5B4938C71BD91FC8FD783FBBB27813",
+      "table": {
+        "slot": "0x821EFA40",
+        "definition": {
+          "id": "blitz-constructed-focused-821efa3c",
+          "start": "0x821EFA3C",
+          "end": "0x821EFA4C",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x83035F08",
+              "window_start": "0x83035F40",
+              "store": "0x83035F70",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821EFA4C",
+            "constructors": [
+              {
+                "function": "0x83035F08",
+                "window_start": "0x83035F3C",
+                "store": "0x83035F6C",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x830116D8",
+            "0x830116F0",
+            "0x83011708"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x830116F0",
+      "size": 24,
+      "body_sha256": "E423546B1CC1D6F7E57B98E39108336D804F3ED5F14F39DCB58FEBD0FD2FEC5F",
+      "table": {
+        "slot": "0x821EFA44",
+        "definition": {
+          "id": "blitz-constructed-focused-821efa3c",
+          "start": "0x821EFA3C",
+          "end": "0x821EFA4C",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x83035F08",
+              "window_start": "0x83035F40",
+              "store": "0x83035F70",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821EFA4C",
+            "constructors": [
+              {
+                "function": "0x83035F08",
+                "window_start": "0x83035F3C",
+                "store": "0x83035F6C",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x830116D8",
+            "0x830116F0",
+            "0x83011708"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83011708",
+      "size": 24,
+      "body_sha256": "45F916FF1B3612CBBF7CAA80B6B51AD705CF8E38B6EBCCC9CFD7F2154C4768C8",
+      "table": {
+        "slot": "0x821EFA48",
+        "definition": {
+          "id": "blitz-constructed-focused-821efa3c",
+          "start": "0x821EFA3C",
+          "end": "0x821EFA4C",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x83035F08",
+              "window_start": "0x83035F40",
+              "store": "0x83035F70",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821EFA4C",
+            "constructors": [
+              {
+                "function": "0x83035F08",
+                "window_start": "0x83035F3C",
+                "store": "0x83035F6C",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x830116D8",
+            "0x830116F0",
+            "0x83011708"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x830116C0",
+      "size": 24,
+      "body_sha256": "032F9D5A3F7299E151FCAC8DEAF8A4155816812C7C1F1AC57C7DF4F0E94817D9",
+      "table": {
+        "slot": "0x821EFA38",
+        "definition": {
+          "id": "blitz-constructed-focused-821efa30",
+          "start": "0x821EFA30",
+          "end": "0x821EFA3C",
+          "slot_count": 3,
+          "constructors": [
+            {
+              "function": "0x83035F08",
+              "window_start": "0x83035F44",
+              "store": "0x83035F64",
+              "object_register": 31,
+              "object_offset": 48
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821EFA3C",
+            "constructors": [
+              {
+                "function": "0x83035F08",
+                "window_start": "0x83035F40",
+                "store": "0x83035F70",
+                "object_register": 31,
+                "object_offset": 44
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x830116C0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83015478",
+      "size": 24,
+      "body_sha256": "175A11EDDA4CD1F8484B31FA20446866AA5B4938C71BD91FC8FD783FBBB27813",
+      "table": {
+        "slot": "0x821EFC58",
+        "definition": {
+          "id": "blitz-constructed-focused-821efc54",
+          "start": "0x821EFC54",
+          "end": "0x821EFC64",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x83026B90",
+              "window_start": "0x83026BC4",
+              "store": "0x83026BEC",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821EFC64",
+            "constructors": [
+              {
+                "function": "0x83026B90",
+                "window_start": "0x83026BC0",
+                "store": "0x83026BE4",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83015478",
+            "0x83015490",
+            "0x830154A8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83015490",
+      "size": 24,
+      "body_sha256": "E423546B1CC1D6F7E57B98E39108336D804F3ED5F14F39DCB58FEBD0FD2FEC5F",
+      "table": {
+        "slot": "0x821EFC5C",
+        "definition": {
+          "id": "blitz-constructed-focused-821efc54",
+          "start": "0x821EFC54",
+          "end": "0x821EFC64",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x83026B90",
+              "window_start": "0x83026BC4",
+              "store": "0x83026BEC",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821EFC64",
+            "constructors": [
+              {
+                "function": "0x83026B90",
+                "window_start": "0x83026BC0",
+                "store": "0x83026BE4",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83015478",
+            "0x83015490",
+            "0x830154A8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x830154A8",
+      "size": 24,
+      "body_sha256": "45F916FF1B3612CBBF7CAA80B6B51AD705CF8E38B6EBCCC9CFD7F2154C4768C8",
+      "table": {
+        "slot": "0x821EFC60",
+        "definition": {
+          "id": "blitz-constructed-focused-821efc54",
+          "start": "0x821EFC54",
+          "end": "0x821EFC64",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x83026B90",
+              "window_start": "0x83026BC4",
+              "store": "0x83026BEC",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821EFC64",
+            "constructors": [
+              {
+                "function": "0x83026B90",
+                "window_start": "0x83026BC0",
+                "store": "0x83026BE4",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83015478",
+            "0x83015490",
+            "0x830154A8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83015460",
+      "size": 24,
+      "body_sha256": "032F9D5A3F7299E151FCAC8DEAF8A4155816812C7C1F1AC57C7DF4F0E94817D9",
+      "table": {
+        "slot": "0x821EFC50",
+        "definition": {
+          "id": "blitz-constructed-focused-821efc48",
+          "start": "0x821EFC48",
+          "end": "0x821EFC54",
+          "slot_count": 3,
+          "constructors": [
+            {
+              "function": "0x83026B90",
+              "window_start": "0x83026BC8",
+              "store": "0x83026BF0",
+              "object_register": 31,
+              "object_offset": 48
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821EFC54",
+            "constructors": [
+              {
+                "function": "0x83026B90",
+                "window_start": "0x83026BC4",
+                "store": "0x83026BEC",
+                "object_register": 31,
+                "object_offset": 44
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83015460"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83025068",
+      "size": 24,
+      "body_sha256": "175A11EDDA4CD1F8484B31FA20446866AA5B4938C71BD91FC8FD783FBBB27813",
+      "table": {
+        "slot": "0x821F1398",
+        "definition": {
+          "id": "blitz-constructed-focused-821f1394",
+          "start": "0x821F1394",
+          "end": "0x821F13A4",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x830326E8",
+              "window_start": "0x8303272C",
+              "store": "0x8303275C",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x821F13A4"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83025068",
+            "0x83025080",
+            "0x83025098"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83025080",
+      "size": 24,
+      "body_sha256": "E423546B1CC1D6F7E57B98E39108336D804F3ED5F14F39DCB58FEBD0FD2FEC5F",
+      "table": {
+        "slot": "0x821F139C",
+        "definition": {
+          "id": "blitz-constructed-focused-821f1394",
+          "start": "0x821F1394",
+          "end": "0x821F13A4",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x830326E8",
+              "window_start": "0x8303272C",
+              "store": "0x8303275C",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x821F13A4"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83025068",
+            "0x83025080",
+            "0x83025098"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83025098",
+      "size": 24,
+      "body_sha256": "45F916FF1B3612CBBF7CAA80B6B51AD705CF8E38B6EBCCC9CFD7F2154C4768C8",
+      "table": {
+        "slot": "0x821F13A0",
+        "definition": {
+          "id": "blitz-constructed-focused-821f1394",
+          "start": "0x821F1394",
+          "end": "0x821F13A4",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x830326E8",
+              "window_start": "0x8303272C",
+              "store": "0x8303275C",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x821F13A4"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83025068",
+            "0x83025080",
+            "0x83025098"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82FFDBE0",
+      "size": 24,
+      "body_sha256": "236D6E88148E0D98102EBC9FC9C7AEE587BF7A0478DF8FD7A6F66CE67184EA3B",
+      "table": {
+        "slot": "0x821F1400",
+        "definition": {
+          "id": "blitz-constructed-focused-821f13fc",
+          "start": "0x821F13FC",
+          "end": "0x821F140C",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x83033508",
+              "window_start": "0x8303352C",
+              "store": "0x83033554",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821F140C",
+            "constructors": [
+              {
+                "function": "0x83033508",
+                "window_start": "0x83033528",
+                "store": "0x83033548",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82FFDBE0",
+            "0x82FFDBF8",
+            "0x82FFDC10"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82FFDBF8",
+      "size": 24,
+      "body_sha256": "CF1C402E224F548A2BABC0CC9ED458ADDB37E372B6F9351684D93AE23B79393B",
+      "table": {
+        "slot": "0x821F1404",
+        "definition": {
+          "id": "blitz-constructed-focused-821f13fc",
+          "start": "0x821F13FC",
+          "end": "0x821F140C",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x83033508",
+              "window_start": "0x8303352C",
+              "store": "0x83033554",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821F140C",
+            "constructors": [
+              {
+                "function": "0x83033508",
+                "window_start": "0x83033528",
+                "store": "0x83033548",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82FFDBE0",
+            "0x82FFDBF8",
+            "0x82FFDC10"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82FFDC10",
+      "size": 24,
+      "body_sha256": "78D0A6D1BC60641C60C034A75672E0666A7EC6EB3FEF89354C66350B62EEF8E8",
+      "table": {
+        "slot": "0x821F1408",
+        "definition": {
+          "id": "blitz-constructed-focused-821f13fc",
+          "start": "0x821F13FC",
+          "end": "0x821F140C",
+          "slot_count": 4,
+          "constructors": [
+            {
+              "function": "0x83033508",
+              "window_start": "0x8303352C",
+              "store": "0x83033554",
+              "object_register": 31,
+              "object_offset": 44
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821F140C",
+            "constructors": [
+              {
+                "function": "0x83033508",
+                "window_start": "0x83033528",
+                "store": "0x83033548",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82FFDBE0",
+            "0x82FFDBF8",
+            "0x82FFDC10"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83025050",
+      "size": 24,
+      "body_sha256": "032F9D5A3F7299E151FCAC8DEAF8A4155816812C7C1F1AC57C7DF4F0E94817D9",
+      "table": {
+        "slot": "0x821F1364",
+        "definition": {
+          "id": "blitz-constructed-focused-821f135c",
+          "start": "0x821F135C",
+          "end": "0x821F1368",
+          "slot_count": 3,
+          "constructors": [
+            {
+              "function": "0x830326E8",
+              "window_start": "0x83032730",
+              "store": "0x83032764",
+              "object_register": 31,
+              "object_offset": 48
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821F1368",
+            "constructors": [
+              {
+                "function": "0x830326E8",
+                "window_start": "0x83032728",
+                "store": "0x83032754",
+                "object_register": 31,
+                "object_offset": 12
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83025050"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x82FFDBC8",
+      "size": 24,
+      "body_sha256": "1454F5F9FAA98D6D47A20652525D92B3A449297B343A9E193B638B26B94CA42C",
+      "table": {
+        "slot": "0x821F13F8",
+        "definition": {
+          "id": "blitz-constructed-focused-821f13f0",
+          "start": "0x821F13F0",
+          "end": "0x821F13FC",
+          "slot_count": 3,
+          "constructors": [
+            {
+              "function": "0x83033508",
+              "window_start": "0x83033530",
+              "store": "0x8303354C",
+              "object_register": 31,
+              "object_offset": 48
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x821F13FC",
+            "constructors": [
+              {
+                "function": "0x83033508",
+                "window_start": "0x8303352C",
+                "store": "0x83033554",
+                "object_register": 31,
+                "object_offset": 44
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x82FFDBC8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x832220F0",
+      "size": 72,
+      "body_sha256": "AEF16861E5EDE50159A4A966AC2B305F0F92080FAA83010BE8241AF1AA8653F9",
+      "table": {
+        "slot": "0x8220BB94",
+        "definition": {
+          "id": "blitz-constructed-focused-8220bb84",
+          "start": "0x8220BB84",
+          "end": "0x8220BBC0",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x8327DA38",
+              "window_start": "0x8327DA4C",
+              "store": "0x8327DA5C",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8220BBC0"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83222138",
+            "0x832220F0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83222138",
+      "size": 72,
+      "body_sha256": "C2C3C8CCF12CC503A0594737BBCC293389B6DF17F676496179119100918084BF",
+      "table": {
+        "slot": "0x8220BB90",
+        "definition": {
+          "id": "blitz-constructed-focused-8220bb84",
+          "start": "0x8220BB84",
+          "end": "0x8220BBC0",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x8327DA38",
+              "window_start": "0x8327DA4C",
+              "store": "0x8327DA5C",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8220BBC0"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83222138",
+            "0x832220F0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x831C8748",
+      "size": 64,
+      "body_sha256": "42D579042BDC86D61B908B37816223EFFD3AB239BA53EE0C5E0DAC7B2608D624",
+      "table": {
+        "slot": "0x822083F0",
+        "definition": {
+          "id": "blitz-constructed-focused-822083e8",
+          "start": "0x822083E8",
+          "end": "0x82208424",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x833119D0",
+              "window_start": "0x83313A24",
+              "store": "0x83313A40",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82208424"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x831C8748",
+            "0x831C87C8",
+            "0x831C8788"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x831C8788",
+      "size": 64,
+      "body_sha256": "3AE930DE553EE193F60441AE95C567FE818CC0357AF702DCE61B90FD9729831C",
+      "table": {
+        "slot": "0x822083F8",
+        "definition": {
+          "id": "blitz-constructed-focused-822083e8",
+          "start": "0x822083E8",
+          "end": "0x82208424",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x833119D0",
+              "window_start": "0x83313A24",
+              "store": "0x83313A40",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82208424"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x831C8748",
+            "0x831C87C8",
+            "0x831C8788"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x831C87C8",
+      "size": 64,
+      "body_sha256": "7B983DB8A242B69246C0EEB7A9932854CA21225A4426EB11C58EAC9A02EDED0F",
+      "table": {
+        "slot": "0x822083F4",
+        "definition": {
+          "id": "blitz-constructed-focused-822083e8",
+          "start": "0x822083E8",
+          "end": "0x82208424",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x833119D0",
+              "window_start": "0x83313A24",
+              "store": "0x83313A40",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82208424"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x831C8748",
+            "0x831C87C8",
+            "0x831C8788"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x831CD890",
+      "size": 64,
+      "body_sha256": "2CC11C70DFE279A89D0D15542048703595052BCE83DB8DCD6C55E03AA4796105",
+      "table": {
+        "slot": "0x822091B8",
+        "definition": {
+          "id": "blitz-constructed-focused-822091a4",
+          "start": "0x822091A4",
+          "end": "0x822091E0",
+          "slot_count": 15,
+          "constructors": [
+            {
+              "function": "0x833119D0",
+              "window_start": "0x8331433C",
+              "store": "0x83314358",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x822091E0"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x831CD890"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x834A88A0",
+      "size": 24,
+      "body_sha256": "4D7805AC0A02106218A1E05F7FF9F5A9C1C574290FC4E366659414055F96D085",
+      "table": {
+        "slot": "0x8221EA18",
+        "definition": {
+          "id": "blitz-constructed-focused-8221ea00",
+          "start": "0x8221EA00",
+          "end": "0x8221EA28",
+          "slot_count": 10,
+          "constructors": [
+            {
+              "function": "0x834A8A18",
+              "window_start": "0x834A8A2C",
+              "store": "0x834A8A40",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8221EA28"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x834A88A0",
+            "0x834A88B8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x834A88B8",
+      "size": 20,
+      "body_sha256": "68E493306C72F5D95224B6D0C64033F5CF469CC33C454B94D9EBE961564BA2FE",
+      "table": {
+        "slot": "0x8221EA24",
+        "definition": {
+          "id": "blitz-constructed-focused-8221ea00",
+          "start": "0x8221EA00",
+          "end": "0x8221EA28",
+          "slot_count": 10,
+          "constructors": [
+            {
+              "function": "0x834A8A18",
+              "window_start": "0x834A8A2C",
+              "store": "0x834A8A40",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8221EA28"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x834A88A0",
+            "0x834A88B8"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835401E0",
+      "size": 40,
+      "body_sha256": "3B32262C2FAB7003C4BAFE7D782F55C69766C2179DB639F5840EE617A5F5F8D9",
+      "table": {
+        "slot": "0x82226264",
+        "definition": {
+          "id": "blitz-constructed-focused-82226210",
+          "start": "0x82226210",
+          "end": "0x82226274",
+          "slot_count": 25,
+          "constructors": [
+            {
+              "function": "0x835427D0",
+              "window_start": "0x835427E4",
+              "store": "0x83542804",
+              "object_register": 1,
+              "object_offset": 80
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x82226274",
+            "constructors": [
+              {
+                "function": "0x83542DD0",
+                "window_start": "0x83542DE4",
+                "store": "0x83542DFC",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835401E0"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBB90",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D26C",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBBA0",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D270",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBBB0",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D274",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBBC0",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D27C",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBBD0",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D280",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBBE0",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D284",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBC48",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D298",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBC58",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2A0",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBC68",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2AC",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBC78",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2B0",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBC88",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2B4",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBC98",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2B8",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBCA8",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2BC",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBCB8",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2C0",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBCC8",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2C4",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBCD8",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2C8",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBCE8",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2CC",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBCF8",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2D0",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBD08",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D278",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBD18",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2D4",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBE20",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2E0",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBE30",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "table": {
+        "slot": "0x8223D2E4",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d258",
+          "start": "0x8223D258",
+          "end": "0x8223D334",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3280",
+              "window_start": "0x835F32B0",
+              "store": "0x835F32DC",
+              "object_register": 31,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8223D334"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC48",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBF28",
+      "size": 16,
+      "body_sha256": "1125E5C0DAE318EFB693E84BB699AFEF921E0A92442D055F1049B34A8089650B",
+      "table": {
+        "slot": "0x8223D48C",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d488",
+          "start": "0x8223D488",
+          "end": "0x8223D564",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3B98",
+              "window_start": "0x835F3C4C",
+              "store": "0x835F3C64",
+              "object_register": 31,
+              "object_offset": 116
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8223D564",
+            "constructors": [
+              {
+                "function": "0x835F3B98",
+                "window_start": "0x835F3C98",
+                "store": "0x835F3CB4",
+                "object_register": 31,
+                "object_offset": 204
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBF28",
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCE8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x835EBF08",
+      "size": 32,
+      "body_sha256": "3BD02CD5BB44AA683A1A219610DEBC24A8172EBD3A0E7A9A120D5583EB7F3F95",
+      "table": {
+        "slot": "0x8223D3D4",
+        "definition": {
+          "id": "blitz-constructed-focused-8223d390",
+          "start": "0x8223D390",
+          "end": "0x8223D46C",
+          "slot_count": 55,
+          "constructors": [
+            {
+              "function": "0x835F3B98",
+              "window_start": "0x835F3D10",
+              "store": "0x835F3D20",
+              "object_register": 31,
+              "object_offset": 312
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x8223D46C",
+            "constructors": [
+              {
+                "function": "0x835F3B98",
+                "window_start": "0x835F3C54",
+                "store": "0x835F3C68",
+                "object_register": 31,
+                "object_offset": 140
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x835EBB90",
+            "0x835EBBA0",
+            "0x835EBBB0",
+            "0x835EBD08",
+            "0x835EBBC0",
+            "0x835EBBD0",
+            "0x835EBBE0",
+            "0x835EBF08",
+            "0x835EBC58",
+            "0x835EBC68",
+            "0x835EBC78",
+            "0x835EBC88",
+            "0x835EBC98",
+            "0x835EBCA8",
+            "0x835EBCB8",
+            "0x835EBCC8",
+            "0x835EBCD8",
+            "0x835EBCF8",
+            "0x835EBD18",
+            "0x835EBE20",
+            "0x835EBE30"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x837AA420",
+      "size": 80,
+      "body_sha256": "245491DEA0B4FCEAE6E7A001221B82DD90816502B2692C99DADB2A5450B488E6",
+      "table": {
+        "slot": "0x82256B68",
+        "definition": {
+          "id": "blitz-constructed-focused-82256b54",
+          "start": "0x82256B54",
+          "end": "0x82256B74",
+          "slot_count": 8,
+          "constructors": [
+            {
+              "function": "0x837AAE48",
+              "window_start": "0x837AAE7C",
+              "store": "0x837AAE94",
+              "object_register": 11,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82256B74"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x837AA420",
+            "0x837AA470"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x837AA470",
+      "size": 24,
+      "body_sha256": "9A3866BC3BD426E04B71C0E3B7D37DA978AAABC33FED450441191110C5C013A1",
+      "table": {
+        "slot": "0x82256B70",
+        "definition": {
+          "id": "blitz-constructed-focused-82256b54",
+          "start": "0x82256B54",
+          "end": "0x82256B74",
+          "slot_count": 8,
+          "constructors": [
+            {
+              "function": "0x837AAE48",
+              "window_start": "0x837AAE7C",
+              "store": "0x837AAE94",
+              "object_register": 11,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x82256B74"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x837AA420",
+            "0x837AA470"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83826600",
+      "size": 8,
+      "body_sha256": "E27F109BF53C503534FB1C1D8B502F0A0D15DADFF15EBEFB63A859179FA05713",
+      "table": {
+        "slot": "0x82266F0C",
+        "definition": {
+          "id": "blitz-constructed-focused-82266e20",
+          "start": "0x82266E20",
+          "end": "0x82267028",
+          "slot_count": 130,
+          "constructors": [
+            {
+              "function": "0x83826698",
+              "window_start": "0x838266B4",
+              "store": "0x838266CC",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x82267028",
+            "constructors": [
+              {
+                "function": "0x83826A78",
+                "window_start": "0x83826A8C",
+                "store": "0x83826A9C",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83826600",
+            "0x83826608"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83826608",
+      "size": 8,
+      "body_sha256": "18465827BCC25B75835F99F9B9B4F2204266780279ECE859449885A47C033A50",
+      "table": {
+        "slot": "0x82266F18",
+        "definition": {
+          "id": "blitz-constructed-focused-82266e20",
+          "start": "0x82266E20",
+          "end": "0x82267028",
+          "slot_count": 130,
+          "constructors": [
+            {
+              "function": "0x83826698",
+              "window_start": "0x838266B4",
+              "store": "0x838266CC",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "adjacent-constructed-table",
+            "address": "0x82267028",
+            "constructors": [
+              {
+                "function": "0x83826A78",
+                "window_start": "0x83826A8C",
+                "store": "0x83826A9C",
+                "object_register": 3,
+                "object_offset": 0
+              }
+            ]
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83826600",
+            "0x83826608"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83222198",
+      "size": 24,
+      "body_sha256": "7407D64325CC3D90E585077B384CA6B964B73B2D278348AFDE66412D198937F7",
+      "table": {
+        "slot": "0x8208F0E0",
+        "definition": {
+          "id": "blitz-member-forwarders-8208f0d0",
+          "start": "0x8208F0D0",
+          "end": "0x8208F11C",
+          "slot_count": 19,
+          "constructors": [
+            {
+              "function": "0x833119D0",
+              "window_start": "0x83313F24",
+              "store": "0x83313F40",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8208F11C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83222180",
+            "0x832221B0",
+            "0x83222198"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x832221B0",
+      "size": 24,
+      "body_sha256": "37417CB56101E8BDC7BE0EA3A200F632F4AFB4EF6E19EE289E675A44A50608E8",
+      "table": {
+        "slot": "0x8208F0DC",
+        "definition": {
+          "id": "blitz-member-forwarders-8208f0d0",
+          "start": "0x8208F0D0",
+          "end": "0x8208F11C",
+          "slot_count": 19,
+          "constructors": [
+            {
+              "function": "0x833119D0",
+              "window_start": "0x83313F24",
+              "store": "0x83313F40",
+              "object_register": 3,
+              "object_offset": 0
+            }
+          ],
+          "end_boundary": {
+            "kind": "non-code",
+            "address": "0x8208F11C"
+          },
+          "reviewed_leaves": [],
+          "unreviewed_leaves": [
+            "0x83222180",
+            "0x832221B0",
+            "0x83222198"
+          ]
+        }
+      }
+    },
+    {
+      "address": "0x83222180",
+      "size": 24,
+      "body_sha256": "36994C51CB03F4DF5C63902E55B2A1FF72044139503EA57DB59C782EE2C79ABA",
+      "runtime": {
+        "log": "blitz360_032.log",
+        "log_sha256": "DAB385431E6C90A0589E5921AA35B421737B8E648A19A4A66E040B164EB81DB1",
+        "caller": "0x82FB13F0",
+        "lr": "0x82FB14F4"
+      }
+    },
+    {
+      "address": "0x82EF53F8",
+      "size": 28,
+      "body_sha256": "0C2310AF309D8DD30E00537531FA36CF5EF7EF22A1FC1C198ACDC2FE00C1516F",
+      "runtime": {
+        "log": "blitz360_031.log",
+        "log_sha256": "EDCEB85907967E3861E97C0BA3BF0CBBEB78A111BCA6F3443ED27CCE55F5508E",
+        "caller": "0x82A66E08",
+        "lr": "0x82A66E4C"
+      }
+    },
+    {
+      "address": "0x82F58878",
+      "size": 32,
+      "body_sha256": "ABA895E360C15B4522753991306003453098D7D05EC8414C72D28D64DF49A8C1",
+      "runtime": {
+        "log": "blitz360_027.log",
+        "log_sha256": "EB21CE864838A92A017800956240D9BECE0E39255572A1405134DAE44562467C",
+        "caller": "0x82F6BE80",
+        "lr": "0x82F6BEF0"
+      }
+    },
+    {
+      "address": "0x82BAFBA8",
+      "size": 32,
+      "body_sha256": "BE80D276BC95237309CFDB1DF518C810209C68C310B3A658D30F77A8C37773F4",
+      "runtime": {
+        "log": "blitz360_026.log",
+        "log_sha256": "FF5356B67176E8D48D4A9A8CBBB5DEEB8B6B61DEC65647536580A2EDF1DABE22",
+        "caller": "0x82C3E7C8",
+        "lr": "0x82C3EAAC"
+      }
+    },
+    {
+      "address": "0x82981908",
+      "size": 16,
+      "body_sha256": "4822B1380D768C1BF4E67FBED79434F4B94244A4C20FAD47E9F390A497F0CCDF",
+      "runtime": {
+        "log": "blitz360_024.log",
+        "log_sha256": "29CE3C164C4B2D82A68BFEAD0FE0207AAE788764F793DADB6375E42434BDDD70",
+        "caller": "0x833BB128",
+        "lr": "0x833BB1E4"
+      }
+    },
+    {
+      "address": "0x8236D940",
+      "size": 40,
+      "body_sha256": "40806E3585D206520B4F393C387DA7232B3A093550F3D3517BBE4DE837BA3411",
+      "slot": "0x82011254"
+    },
+    {
+      "address": "0x82374510",
+      "size": 8,
+      "body_sha256": "508D18307C7D204F0D5AD99372FA4F5318E2E69980EE16608F5D1E78D334765D",
+      "slot": "0x8200F220"
+    },
+    {
+      "address": "0x82374528",
+      "size": 8,
+      "body_sha256": "1598DB9AB0EE65DF0D23B13303AD745725A652D6EE3EAE8C98AC63EABB440C95",
+      "slot": "0x8200EFDC"
+    },
+    {
+      "address": "0x823AF848",
+      "size": 16,
+      "body_sha256": "E9DF3494B423FC11CC3D8C60778F032A9F4AF78637D06F82C923F0EBCEA6CEAB",
+      "slot": "0x82016EDC"
+    },
+    {
+      "address": "0x823B9700",
+      "size": 12,
+      "body_sha256": "73B23AAF7591214312E21416E563A2A501B717025071BECFE123B393EEDD6A0E",
+      "slot": "0x8201790C"
+    },
+    {
+      "address": "0x823D9920",
+      "size": 28,
+      "body_sha256": "9A844B91DDD783A96ABD0AD96882D4CC9D19390416924B716149328FACB25AE3",
+      "slot": "0x8201B1B4"
+    },
+    {
+      "address": "0x823DAAE0",
+      "size": 20,
+      "body_sha256": "53349E00477E1316CB924B27AC1E26ACB0DD34E0BBD0474A48C28ED5AB903ED5",
+      "slot": "0x8201ACFC"
+    },
+    {
+      "address": "0x82420EE0",
+      "size": 116,
+      "body_sha256": "6EA7CEC4363D6EA6BE07DDCB128F0DD5A450295070206243A7F1CF02C879F394",
+      "slot": "0x8202B22C"
+    },
+    {
+      "address": "0x8245F838",
+      "size": 60,
+      "body_sha256": "55D5B24004A98D2B1DD5445BA029DC1A6068F6090304F43481EAD241D4CF7775",
+      "slot": "0x82205878"
+    },
+    {
+      "address": "0x82470CF8",
+      "size": 24,
+      "body_sha256": "8401BA0B50082B9B4061A7A4DF858C79FFEF896BB259BC1548BCB5267E6188FD",
+      "slot": "0x82031040"
+    },
+    {
+      "address": "0x8249D1C8",
+      "size": 8,
+      "body_sha256": "CAD2FCF706763AFC36C86C71F558BC344BC2D3B6F446D1A779DB737AB260D38B",
+      "slot": "0x8203561C"
+    },
+    {
+      "address": "0x8249D1D8",
+      "size": 8,
+      "body_sha256": "B335A6101C8449576AC7B992BE30C2CF68C2E07B00CF5AC71450D603D7795651",
+      "slot": "0x82035660"
+    },
+    {
+      "address": "0x824B68D8",
+      "size": 8,
+      "body_sha256": "6375ECBBC9428EB4609DC70853FBEBBFB6B7D788C95ECD9631B5038E9C20BB3A",
+      "slot": "0x82037260"
+    },
+    {
+      "address": "0x824B74B8",
+      "size": 8,
+      "body_sha256": "2CB99B6D77AA7F7E553763ECBD51E059A1BB4DB68144E7AF17CA00F2B4C59045",
+      "slot": "0x820374E8"
+    },
+    {
+      "address": "0x824B7778",
+      "size": 8,
+      "body_sha256": "2CB99B6D77AA7F7E553763ECBD51E059A1BB4DB68144E7AF17CA00F2B4C59045",
+      "slot": "0x820375C8"
+    },
+    {
+      "address": "0x824B7D60",
+      "size": 20,
+      "body_sha256": "8DF8A57808509E0B9819EBEE211936C89E7E62FFC3DC7246591DD01BD2989167",
+      "slot": "0x82037608"
+    },
+    {
+      "address": "0x82577C70",
+      "size": 48,
+      "body_sha256": "C0257593A33652935ABC3C507F005366618D0585900A51B95246BFC694043E0B",
+      "slot": "0x820489E4"
+    },
+    {
+      "address": "0x8258B0F0",
+      "size": 12,
+      "body_sha256": "B030C71C927D3F1125948BB3F6756AC9C793B2122B1191B5C97EE07DAE8D496C",
+      "slot": "0x8204BB18"
+    },
+    {
+      "address": "0x825E4D28",
+      "size": 12,
+      "body_sha256": "87B4E320C6B413412F6A6DC59C2C33E48CE23BA38C949874A1D1E55EBE6B94EA",
+      "slot": "0x8205B1BC"
+    },
+    {
+      "address": "0x825E8A98",
+      "size": 12,
+      "body_sha256": "31444DE71C5E8D32C9B4FA1AF3C0DFFCB005AA06AECF2F3DED0D3987CBE17FF1",
+      "slot": "0x8205B818"
+    },
+    {
+      "address": "0x82634C60",
+      "size": 16,
+      "body_sha256": "3A67FE952D403A811707022AC42D73AE2A708D71CC3B228974DCC5294FDF2015",
+      "slot": "0x82067A74"
+    },
+    {
+      "address": "0x826399E8",
+      "size": 24,
+      "body_sha256": "159274FFCC19E7F32430A5D1EF0CDA86A9C68E5001649574A1A3EF3C1C85D317",
+      "slot": "0x82069580"
+    },
+    {
+      "address": "0x826A35C0",
+      "size": 16,
+      "body_sha256": "01A8F423ACCF6550C39410F154C9D6097E66BD9E1C28B93B9AAD5FEE5A5D567E",
+      "slot": "0x820702C0"
+    },
+    {
+      "address": "0x826BD240",
+      "size": 32,
+      "body_sha256": "CC3994EB59101A3A95170410C2D8B00FFC0EC0E179D300B6FEF88823DDB78E81",
+      "slot": "0x82071E1C"
+    },
+    {
+      "address": "0x826BF410",
+      "size": 20,
+      "body_sha256": "E4421D972CFC158E9DCB1F7359F0C1DEF62FE3C83D2D242BC4B9A39D87CA2BA0",
+      "slot": "0x82071FF8"
+    },
+    {
+      "address": "0x826E82E8",
+      "size": 12,
+      "body_sha256": "90E7AD4058FB9A0892BEF64C389F41BC4B0527BB713956BB9FFC3418D5F2FD76",
+      "slot": "0x82077E98"
+    },
+    {
+      "address": "0x82700268",
+      "size": 24,
+      "body_sha256": "CCED33FAB4535292733894FD84CF986A92E6ED48815736C271112F873C987A08",
+      "slot": "0x8207C960"
+    },
+    {
+      "address": "0x827E5490",
+      "size": 52,
+      "body_sha256": "5E931F808A4B2D30B9008C5C89CAA7EAB46FBA8A7A4D9ADE2185DDEE7EFE0219",
+      "slot": "0x8209416C"
+    },
+    {
+      "address": "0x827E5940",
+      "size": 16,
+      "body_sha256": "D7EEEDE9353FB61C03E2B0842A07C15CCD72F99781216C0B13A42D065AE59551",
+      "slot": "0x8209439C"
+    },
+    {
+      "address": "0x82803A58",
+      "size": 16,
+      "body_sha256": "A205394075712F0CD1B9C4BA326C28109C4B21F2B4D1FBD927FCC5E8644EA481",
+      "slot": "0x82095C84"
+    },
+    {
+      "address": "0x82858B38",
+      "size": 36,
+      "body_sha256": "D78142B5B6D47C047D03CD23A563F9E0B7DD56B00002943C030324777BE4B3FC",
+      "slot": "0x8209A444"
+    },
+    {
+      "address": "0x828E8EC8",
+      "size": 16,
+      "body_sha256": "A450898D87EE6B550D84573322EC806FBCD524F84C5D3CACFE4FFC0A32C87143",
+      "slot": "0x820A6CF8"
+    },
+    {
+      "address": "0x828E9AE8",
+      "size": 24,
+      "body_sha256": "522292C7FB4A6BC258EEFA414EF166476975E26C8F2F547AD803B4AA62A4D09A",
+      "slot": "0x820A74CC"
+    },
+    {
+      "address": "0x828EEC60",
+      "size": 12,
+      "body_sha256": "2F0FDABDEA1E4FD42345AB84A94C1E3AD4907DA948780B133FA5EEAA7E476B3D",
+      "slot": "0x820A9B28"
+    },
+    {
+      "address": "0x828F6700",
+      "size": 136,
+      "body_sha256": "B70D8B81F1FFBAA66E6A224149066B802FFF6F27154D35CC13FF3E6E513EF791",
+      "slot": "0x820AA934"
+    },
+    {
+      "address": "0x82984218",
+      "size": 8,
+      "body_sha256": "9D9FBECEAB6FBA7F969F04293942B575D0FC38AB3A4C3FD3F4F19D682631DAF4",
+      "slot": "0x820F5C1C"
+    },
+    {
+      "address": "0x8298C070",
+      "size": 8,
+      "body_sha256": "5895C65FC3496FCA86F6678F1080D6D14F5292BA5F44D5B964199FB4407F7F6C",
+      "slot": "0x820EBF90"
+    },
+    {
+      "address": "0x8298C1A8",
+      "size": 8,
+      "body_sha256": "1548936EF4AC4EDCE65358B8DEFFB3D8CFFED9F174DB76AF38EDB9472EB6EE56",
+      "slot": "0x820EBF84"
+    },
+    {
+      "address": "0x829D7518",
+      "size": 8,
+      "body_sha256": "FAE0716D3467C9B53C58953DB00F2E52030F2138CD555AC23E09897AFC598332",
+      "slot": "0x820EC000"
+    },
+    {
+      "address": "0x829D76B0",
+      "size": 8,
+      "body_sha256": "EA8EE5854D42140FD1653284B4ECC722B600C61F248E2D8411556CEBB3A5D931",
+      "slot": "0x820EBFF0"
+    },
+    {
+      "address": "0x82A23110",
+      "size": 8,
+      "body_sha256": "68D6CDAF385D859E4F63D93C0A3561A7BB20BB7530B69F73ED5843EF2176B6CC",
+      "slot": "0x820F5884"
+    },
+    {
+      "address": "0x82A24788",
+      "size": 8,
+      "body_sha256": "4599CF6825364E02C779BA9093BDDEB18E52CC6D37AD91F453F2D02EDF4627FF",
+      "slot": "0x820F5CAC"
+    },
+    {
+      "address": "0x82A247D8",
+      "size": 8,
+      "body_sha256": "30950DF2CE71D21F5BF27E9DEEBF0B05E673FC637AA1FC3675F73619EC2E9981",
+      "slot": "0x820F5D5C"
+    },
+    {
+      "address": "0x82A247E8",
+      "size": 8,
+      "body_sha256": "EA8E0BE6855E298D91A75E5040C35B05577D22238835558C0C7B0D0F5365398F",
+      "slot": "0x820F5D4C"
+    },
+    {
+      "address": "0x82A2C3B8",
+      "size": 8,
+      "body_sha256": "37F7267C8B65C5E567246D0617A5F6350BEB3FC022D03457E1FD1BAFA20E4D1C",
+      "slot": "0x820F6ED0"
+    },
+    {
+      "address": "0x82A2C6D8",
+      "size": 8,
+      "body_sha256": "A1B6F1F8A50064808302F1756A043AC04116CF8D8EF403D6CBA4A31D3C89775A",
+      "slot": "0x820F6F64"
+    },
+    {
+      "address": "0x82B7B6E8",
+      "size": 36,
+      "body_sha256": "C8907C10C8E318BC19E1F9413AE12F6C97841BF64650063CFE5D54E34872A37F",
+      "slot": "0x8213FA1C"
+    },
+    {
+      "address": "0x82B85318",
+      "size": 8,
+      "body_sha256": "8FB406BAAC92EDA25A671A24F79A24C8C8846DE5EB4B43D303CFC3F17AD9DEEC",
+      "slot": "0x8213FF9C"
+    },
+    {
+      "address": "0x82B855E0",
+      "size": 8,
+      "body_sha256": "9DC358243C408A24D37D9C8F0E15E56E9396A370C591A2BB311455C7E9ADE539",
+      "slot": "0x82140044"
+    },
+    {
+      "address": "0x82BAF168",
+      "size": 8,
+      "body_sha256": "4BCA8B75AA38DD18832D49554C86A60633C9A92A3A9950968E6A45AF45E5D468",
+      "slot": "0x82156EDC"
+    },
+    {
+      "address": "0x82BAF500",
+      "size": 32,
+      "body_sha256": "19EBC6EE653B5C0304343D21E86F8C711BAC9509838AAEBB604553D3D41D03A0",
+      "slot": "0x821576D8"
+    },
+    {
+      "address": "0x82BAFAA0",
+      "size": 32,
+      "body_sha256": "EE1C045233726C9C0EFB388A925E7A922D2978145687F50BF838D5CBC96D2426",
+      "slot": "0x82157960"
+    },
+    {
+      "address": "0x82BAFCF0",
+      "size": 32,
+      "body_sha256": "AF63981CCFE1A3224DC89ED4E63C6B156FCC36B45A377202E1DFC13F8F2219A8",
+      "slot": "0x821637B0"
+    },
+    {
+      "address": "0x82BB09B0",
+      "size": 28,
+      "body_sha256": "52A54250B337A397D83D9304481DB31D6BBAB94E9A5EF53D37B5B53ED70EE856",
+      "slot": "0x8215DFB8"
+    },
+    {
+      "address": "0x82BB0A50",
+      "size": 72,
+      "body_sha256": "6FCB4EA19818A3FDBA1751D637C4684B0CAE352BEFC145E5E0A45D21E177B78D",
+      "slot": "0x8215DFCC"
+    },
+    {
+      "address": "0x82BB1B80",
+      "size": 8,
+      "body_sha256": "CB9FD4A7756FCA624DECE667689253A9A516E84DD069A4443C9021F0014D4BF8",
+      "slot": "0x8215884C"
+    },
+    {
+      "address": "0x82BB6D88",
+      "size": 36,
+      "body_sha256": "DE6BF92540A65001CB24F7E9A9B9E7F7A439A18C25BF69EEB53F5CE9A1AC2040",
+      "slot": "0x82164D0C"
+    },
+    {
+      "address": "0x82BC2738",
+      "size": 16,
+      "body_sha256": "1EC65DF42929812A48CBCE431AD1C7DED68999411C6453CBEEDB4A325E0FE011",
+      "slot": "0x82154FB4"
+    },
+    {
+      "address": "0x82BC48A8",
+      "size": 12,
+      "body_sha256": "A7D871D7DFC05D0F18F081A2BAE9EB7E210D2ED11351E6770CF2A55C7B2A1D26",
+      "slot": "0x8215C4F0"
+    },
+    {
+      "address": "0x82BC5E20",
+      "size": 28,
+      "body_sha256": "1D47569668EEE15769A6A4CC8D8032CE3B7AA0BF13F6E79336FF30E37EFB6C3E",
+      "slot": "0x82165D68"
+    },
+    {
+      "address": "0x82BD3BA0",
+      "size": 40,
+      "body_sha256": "17C3A2CF7A3E4846B117E7E1F30DF739282D92F3D29A8E452627FC6AAB77DE96",
+      "slot": "0x82166E7C"
+    },
+    {
+      "address": "0x82BD3BD0",
+      "size": 40,
+      "body_sha256": "32E6017FCD81849D98227375E70B04E5B1798E93C2F04E3201604956F6733FD9",
+      "slot": "0x82166E84"
+    },
+    {
+      "address": "0x82BD3C00",
+      "size": 40,
+      "body_sha256": "754BBE4ECCBD0012130F07F0E3FF54E22A542CB0FA1A08102783E15704C1F4E7",
+      "slot": "0x82166E8C"
+    },
+    {
+      "address": "0x82BD3C60",
+      "size": 36,
+      "body_sha256": "D3E89F22A8107623FB3F823B0DA2D8770483D73D70803A368AABF153FC1850BE",
+      "slot": "0x82166EA0"
+    },
+    {
+      "address": "0x82BD4250",
+      "size": 24,
+      "body_sha256": "613C3E5F404F00492AE4DBFA9201A228B0904D4395A1780E8E0F1F659DE57214",
+      "slot": "0x8215DEEC"
+    },
+    {
+      "address": "0x82BEBB30",
+      "size": 8,
+      "body_sha256": "2584F65E306E792FCFE7CCA719D69D794ED1844ED1D8AAD67D4616B9D7963BD8",
+      "slot": "0x8215C500"
+    },
+    {
+      "address": "0x82C1D6D0",
+      "size": 8,
+      "body_sha256": "F1309F6B2CFB12DD91EC2F07EA4B087EBB9126181127FE34007D43FFCBFBCAE7",
+      "slot": "0x82161F08"
+    },
+    {
+      "address": "0x82C2D898",
+      "size": 8,
+      "body_sha256": "3D435248511CE1A9844886FDC23B43A38DC2DF5EC69CBECE6D23D99DA203C793",
+      "slot": "0x82164A18"
+    },
+    {
+      "address": "0x82C2E488",
+      "size": 24,
+      "body_sha256": "363CAFC11AA891974FD04E5AD5F3F137C84FBA96497229251EF0F8B798020688",
+      "slot": "0x82164DA0"
+    },
+    {
+      "address": "0x82C71AD0",
+      "size": 8,
+      "body_sha256": "D7224EA2D6769EC3771437F9648FF6EC0B90AACEFA91E7BDD5BB06F7EEF00F76",
+      "slot": "0x8216F7DC"
+    },
+    {
+      "address": "0x82C89C30",
+      "size": 40,
+      "body_sha256": "14C289923C533E670311DA23645EF3DEE4374AFF9E2D14C35B7C7168A5B86602",
+      "slot": "0x821748C8"
+    },
+    {
+      "address": "0x82C8D888",
+      "size": 12,
+      "body_sha256": "DE7A5055CD6AD62183180EBFA460B828745ED3EB0AE03D424EA4F20B24AA4F54",
+      "slot": "0x821761D8"
+    },
+    {
+      "address": "0x82D6A178",
+      "size": 44,
+      "body_sha256": "86353D225EAD30B9991D8B66BF08B252DF02FBE38430AF0DFDB5E40F398BA224",
+      "slot": "0x82181004"
+    },
+    {
+      "address": "0x82E133D8",
+      "size": 32,
+      "body_sha256": "7386E8F90C124B5CADA8F9240F16193A76667712A4033AD82FA49D72156FE6B5",
+      "slot": "0x821A7E44"
+    },
+    {
+      "address": "0x82F4A3E8",
+      "size": 20,
+      "body_sha256": "4D4E30312260BDF6884FFC66A50E3D5DBDB829ECBC99EA7A356865F6D5DED307",
+      "slot": "0x821E8EC0"
+    },
+    {
+      "address": "0x82FFDC88",
+      "size": 24,
+      "body_sha256": "D8F21B272842E093D3C08903FB08240A9123BE3A92A735EC18D2FA984454DB06",
+      "slot": "0x821EEE6C"
+    },
+    {
+      "address": "0x83011720",
+      "size": 32,
+      "body_sha256": "D7F41BF00C96EC0A614E362FD157E628996E4B4757B1C3C48F665068C6AF44FF",
+      "slot": "0x821EFAB0"
+    },
+    {
+      "address": "0x830154C0",
+      "size": 32,
+      "body_sha256": "D7F41BF00C96EC0A614E362FD157E628996E4B4757B1C3C48F665068C6AF44FF",
+      "slot": "0x821EFCC8"
+    },
+    {
+      "address": "0x830250B0",
+      "size": 32,
+      "body_sha256": "D7F41BF00C96EC0A614E362FD157E628996E4B4757B1C3C48F665068C6AF44FF",
+      "slot": "0x821F13E0"
+    },
+    {
+      "address": "0x830C6FA8",
+      "size": 12,
+      "body_sha256": "6BD2263837DB8DF6E19255C13E8E27E81FD163EBAD52551CE6582643B6CC73CD",
+      "slot": "0x821F9B54"
+    },
+    {
+      "address": "0x830CBCB0",
+      "size": 8,
+      "body_sha256": "0D46C263B80CB5992687013492CBC484E79AF3546D40740EA19F6635073B0614",
+      "slot": "0x821F9B80"
+    },
+    {
+      "address": "0x830CBCC0",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821F9B98"
+    },
+    {
+      "address": "0x830CBF30",
+      "size": 8,
+      "body_sha256": "A3D86559DE3B9AE5733FBE15ABEF4CC4B26E9254042CFDB2532281262B2226B6",
+      "slot": "0x821F9BDC"
+    },
+    {
+      "address": "0x830CC190",
+      "size": 8,
+      "body_sha256": "F9233B2A3322F83CEC3FCDEA28CBD30B618C23C328666D3FAC9951359155BFC3",
+      "slot": "0x821F9C38"
+    },
+    {
+      "address": "0x830CC1A0",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821F9C50"
+    },
+    {
+      "address": "0x830CC348",
+      "size": 8,
+      "body_sha256": "EB61B7BA20EA700F7710F954DDA93D41E013D26508BBA55A803BCFCA11BA3110",
+      "slot": "0x821F9C28"
+    },
+    {
+      "address": "0x830CC350",
+      "size": 8,
+      "body_sha256": "477B1807CD668A0051EBB897E9046B2DE29190E422BA2BBAD6659D1F1D2642A0",
+      "slot": "0x821F9C40"
+    },
+    {
+      "address": "0x830CC400",
+      "size": 8,
+      "body_sha256": "E03E3454A0E7547D30288149F788571F39ED1DD0FAF10E9483B21FCDCA1A8A3A",
+      "slot": "0x821F9C94"
+    },
+    {
+      "address": "0x830CC410",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821F9CAC"
+    },
+    {
+      "address": "0x830CC5C0",
+      "size": 8,
+      "body_sha256": "F07F7E4B7F76BF93D77A6D805F8837220E018871820A0320A76B1116095CC2BA",
+      "slot": "0x821F9C84"
+    },
+    {
+      "address": "0x830CC5C8",
+      "size": 8,
+      "body_sha256": "A6D5046A33FED6288121A9C2D933437F4B1C579495066510F214CF88B8ED8538",
+      "slot": "0x821F9C9C"
+    },
+    {
+      "address": "0x830CC828",
+      "size": 8,
+      "body_sha256": "EB61B7BA20EA700F7710F954DDA93D41E013D26508BBA55A803BCFCA11BA3110",
+      "slot": "0x821F9CE0"
+    },
+    {
+      "address": "0x830CC830",
+      "size": 8,
+      "body_sha256": "477B1807CD668A0051EBB897E9046B2DE29190E422BA2BBAD6659D1F1D2642A0",
+      "slot": "0x821F9CF8"
+    },
+    {
+      "address": "0x830CC8E0",
+      "size": 8,
+      "body_sha256": "DAE7966CCEE54C9D4DC213756CC1FBE545858101EC529BBDADA32395EC7D99C1",
+      "slot": "0x821F9D60"
+    },
+    {
+      "address": "0x830CC8E8",
+      "size": 8,
+      "body_sha256": "C6C0418DDCEF15E29F98A09D84FEF0891CC619F5EA2C6CF7E6052467F24DE61A",
+      "slot": "0x821F9D4C"
+    },
+    {
+      "address": "0x830CCAA8",
+      "size": 8,
+      "body_sha256": "016DB27E9704620A4B8E967A6363710988B37B87187978785E8C7A7CB3130285",
+      "slot": "0x821F9D3C"
+    },
+    {
+      "address": "0x830CCB50",
+      "size": 8,
+      "body_sha256": "B9A1135873B09A1CEB04EA4C519FF7572CC1167336777860E0CE228E83734A04",
+      "slot": "0x821F9DA8"
+    },
+    {
+      "address": "0x830CCB60",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821F9DC0"
+    },
+    {
+      "address": "0x830CCD10",
+      "size": 8,
+      "body_sha256": "F07F7E4B7F76BF93D77A6D805F8837220E018871820A0320A76B1116095CC2BA",
+      "slot": "0x821F9D98"
+    },
+    {
+      "address": "0x830CCD18",
+      "size": 8,
+      "body_sha256": "A6D5046A33FED6288121A9C2D933437F4B1C579495066510F214CF88B8ED8538",
+      "slot": "0x821F9DB0"
+    },
+    {
+      "address": "0x830CCDC0",
+      "size": 8,
+      "body_sha256": "E868F062FFC325D4924CD15AB5025C7672D1B3C19B4B33B5C727EE9B3B45FD24",
+      "slot": "0x821F9E04"
+    },
+    {
+      "address": "0x830CCDD0",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821F9E1C"
+    },
+    {
+      "address": "0x830CD030",
+      "size": 8,
+      "body_sha256": "8857AC50713EBD8C6570ABC635CDED479ADAB08383B3271F86B538FBA2CF7A9D",
+      "slot": "0x821F9E60"
+    },
+    {
+      "address": "0x830CD040",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821F9E78"
+    },
+    {
+      "address": "0x830CD1F0",
+      "size": 8,
+      "body_sha256": "F07F7E4B7F76BF93D77A6D805F8837220E018871820A0320A76B1116095CC2BA",
+      "slot": "0x821F9E50"
+    },
+    {
+      "address": "0x830CD1F8",
+      "size": 8,
+      "body_sha256": "A6D5046A33FED6288121A9C2D933437F4B1C579495066510F214CF88B8ED8538",
+      "slot": "0x821F9E68"
+    },
+    {
+      "address": "0x830CD2A0",
+      "size": 8,
+      "body_sha256": "FD6F08EC083ABDFF48DB66F8EA7D739593FEFEF243B8D0EDD5C42086AAEA7E94",
+      "slot": "0x821F9EBC"
+    },
+    {
+      "address": "0x830CD2B0",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821F9ED4"
+    },
+    {
+      "address": "0x830CD460",
+      "size": 8,
+      "body_sha256": "F07F7E4B7F76BF93D77A6D805F8837220E018871820A0320A76B1116095CC2BA",
+      "slot": "0x821F9EAC"
+    },
+    {
+      "address": "0x830CD468",
+      "size": 8,
+      "body_sha256": "A6D5046A33FED6288121A9C2D933437F4B1C579495066510F214CF88B8ED8538",
+      "slot": "0x821F9EC4"
+    },
+    {
+      "address": "0x830CD9F0",
+      "size": 8,
+      "body_sha256": "3500C52E74A2B2C4F9CFC05A04D1193A9EF933FFD4786BA7ACBB0065B434D564",
+      "slot": "0x821F9FD0"
+    },
+    {
+      "address": "0x830CDA00",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821F9FE8"
+    },
+    {
+      "address": "0x830CDBB0",
+      "size": 8,
+      "body_sha256": "F07F7E4B7F76BF93D77A6D805F8837220E018871820A0320A76B1116095CC2BA",
+      "slot": "0x821F9FC0"
+    },
+    {
+      "address": "0x830CDBB8",
+      "size": 8,
+      "body_sha256": "A6D5046A33FED6288121A9C2D933437F4B1C579495066510F214CF88B8ED8538",
+      "slot": "0x821F9FD8"
+    },
+    {
+      "address": "0x830CDC60",
+      "size": 8,
+      "body_sha256": "70FF425BF19532AD352735717EA610DD7A12E2DF2BBA7D1FD47C3E98014BE1C6",
+      "slot": "0x821FA02C"
+    },
+    {
+      "address": "0x830CDC70",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821FA044"
+    },
+    {
+      "address": "0x830CDE20",
+      "size": 8,
+      "body_sha256": "F07F7E4B7F76BF93D77A6D805F8837220E018871820A0320A76B1116095CC2BA",
+      "slot": "0x821FA01C"
+    },
+    {
+      "address": "0x830CDE28",
+      "size": 8,
+      "body_sha256": "A6D5046A33FED6288121A9C2D933437F4B1C579495066510F214CF88B8ED8538",
+      "slot": "0x821FA034"
+    },
+    {
+      "address": "0x830CDED0",
+      "size": 8,
+      "body_sha256": "A3A90B343010CA16B4CB46976AC75F66FC529B4037CE10E7ECF2172D549811A3",
+      "slot": "0x821FA088"
+    },
+    {
+      "address": "0x830CDEE0",
+      "size": 8,
+      "body_sha256": "A8F01E2963682CA0A3FDDE2677BFCC2D541443C13519DB59FE11E1ADD8C39885",
+      "slot": "0x821FA0A0"
+    },
+    {
+      "address": "0x830CE090",
+      "size": 8,
+      "body_sha256": "F07F7E4B7F76BF93D77A6D805F8837220E018871820A0320A76B1116095CC2BA",
+      "slot": "0x821FA078"
+    },
+    {
+      "address": "0x830CE098",
+      "size": 8,
+      "body_sha256": "A6D5046A33FED6288121A9C2D933437F4B1C579495066510F214CF88B8ED8538",
+      "slot": "0x821FA090"
+    },
+    {
+      "address": "0x830F1F80",
+      "size": 64,
+      "body_sha256": "CFE4BBAABED0C81CE27FF35D68D309B4C1F40FC0BCD93949CE48774FE08C1A7E",
+      "slot": "0x821FDC98"
+    },
+    {
+      "address": "0x830F20B8",
+      "size": 64,
+      "body_sha256": "6078C5B5A56B765AF90BC729FC1C93C70F238859661184D9335F6363CB48B58D",
+      "slot": "0x821FDCF8"
+    },
+    {
+      "address": "0x830FB530",
+      "size": 32,
+      "body_sha256": "EA79DCBB6BA94F80CAA82122B484474ACEE1C714203AEB0805AA8FB7CC8D0415",
+      "slot": "0x8206E5E8"
+    },
+    {
+      "address": "0x831C8808",
+      "size": 64,
+      "body_sha256": "8306D9C48A35FBB22C8B3324ACAC7ED33BD3328D1DAE6465FD9094A585041142",
+      "slot": "0x8220840C"
+    },
+    {
+      "address": "0x831CA170",
+      "size": 92,
+      "body_sha256": "35A8192E6ABA338B5F376ADCEBBC147CA2C7E85C66C129B1A0D70C1673C3492D",
+      "slot": "0x82208D68"
+    },
+    {
+      "address": "0x831CD8D0",
+      "size": 64,
+      "body_sha256": "24936BD32AA2C19F40D3B37A3E135BC81EB12243B93DED02D446B7B151DA5EAF",
+      "slot": "0x822091C8"
+    },
+    {
+      "address": "0x83222688",
+      "size": 72,
+      "body_sha256": "C2C3C8CCF12CC503A0594737BBCC293389B6DF17F676496179119100918084BF",
+      "slot": "0x82208EFC"
+    },
+    {
+      "address": "0x833598C0",
+      "size": 52,
+      "body_sha256": "602B2ADFE85743B7DD5110710A34D18CA7BFF6E9DB1F7F0C8171FC1BCD354CD9",
+      "runtime": {
+        "log": "blitz360_018.log",
+        "log_sha256": "1ED9D89340B32E61B95A63475DC095043C12CA2EFA0ACFB1B4D0BD73881E69EA",
+        "caller": "0x83358990",
+        "lr": "0x83358AE8"
+      }
+    },
+    {
+      "address": "0x833DAF40",
+      "size": 36,
+      "body_sha256": "1C83855AC68DA64D780D38FF208B44C9427E9DE8611F6432AD795D60C1F13BA8",
+      "slot": "0x82212D14"
+    },
+    {
+      "address": "0x834697F8",
+      "size": 40,
+      "body_sha256": "39B039B80DA7521361788EE3C39AD709791E05E81BE1E6868731476FDCF95065",
+      "slot": "0x8221CFC0"
+    },
+    {
+      "address": "0x8346A648",
+      "size": 40,
+      "body_sha256": "2283832F248652B9788340A2CF52156546D2425818B1D19D661A5949D206021A",
+      "slot": "0x8221CE98"
+    },
+    {
+      "address": "0x8346B008",
+      "size": 28,
+      "body_sha256": "282132DEA836C3B7F2B858E243654E842A9CAF998475FB43199D47CFEF6BAD3F",
+      "runtime": {
+        "log": "blitz360_020.log",
+        "log_sha256": "D53F23347E43DECC9B7AB524F5CD1D785B3F0205AED295C5744D485A45F5A700",
+        "caller": "0x836296D8",
+        "lr": "0x83629760"
+      }
+    },
+    {
+      "address": "0x83477E08",
+      "size": 32,
+      "body_sha256": "683F69EE0FBE3DE4BFF3952C0F83602DC061CFF75C3CE8AFB3A04042C51B77EE",
+      "slot": "0x8221DA2C"
+    },
+    {
+      "address": "0x8347A798",
+      "size": 148,
+      "body_sha256": "9E061B436A5D5513DD54E2D182F1193F9ECEB8DDD32525519832963E8F4EA293",
+      "slot": "0x8221E08C"
+    },
+    {
+      "address": "0x834D26B8",
+      "size": 8,
+      "body_sha256": "B216D1A763A2EC56B44225E8C24FBE675D27872179CD6507479E100CABD99744",
+      "slot": "0x82221060"
+    },
+    {
+      "address": "0x83527B08",
+      "size": 8,
+      "body_sha256": "540A7A94E62D3EE1F58E9B4D6ABEAEB106650D92AF94C96A9AF67DD24441EFF7",
+      "slot": "0x82225308"
+    },
+    {
+      "address": "0x8353E9A8",
+      "size": 20,
+      "body_sha256": "D8FB6F7D8052D3D277EFE7EA555A538D970CC1F04B81AAA214A2F7CFF12E8003",
+      "slot": "0x82225F84"
+    },
+    {
+      "address": "0x8353FF10",
+      "size": 40,
+      "body_sha256": "3B32262C2FAB7003C4BAFE7D782F55C69766C2179DB639F5840EE617A5F5F8D9",
+      "slot": "0x822261FC"
+    },
+    {
+      "address": "0x83540208",
+      "size": 24,
+      "body_sha256": "94330F4D3F740498D2B010FBBAF37ACECB64F3D829CA205F082D1C18BB033EF1",
+      "slot": "0x82226234"
+    },
+    {
+      "address": "0x83548410",
+      "size": 44,
+      "body_sha256": "C09CA6C96328E4AA2151A2F219FB36D287C0A59047D2188DCAB1C7DF151BBA09",
+      "slot": "0x82229048"
+    },
+    {
+      "address": "0x83553100",
+      "size": 28,
+      "body_sha256": "D615C057E52424508B23C0652F35906DF2FB253A73E8A211A342F7C62D74BCDD",
+      "slot": "0x82229484"
+    },
+    {
+      "address": "0x8355E6D0",
+      "size": 12,
+      "body_sha256": "B3F44A8D56113B685E01CF1400BDB11FA8648E701EBE660691F8B2390057DAB8",
+      "slot": "0x82229EB0"
+    },
+    {
+      "address": "0x8359AF68",
+      "size": 12,
+      "body_sha256": "EDB91309588E70D4F67D094744E3C4C23FED0AA741B68FB601548566713EC998",
+      "slot": "0x822328D8"
+    },
+    {
+      "address": "0x835B6E60",
+      "size": 48,
+      "body_sha256": "1F9DBB7B596F2EEB3F34C98AF888248AD3BE84087B49FA366BBD716FC439B5BA",
+      "slot": "0x82238140"
+    },
+    {
+      "address": "0x835D8F20",
+      "size": 48,
+      "body_sha256": "006C4B6EDC1210D9A4B1DA6B639E8CF97096D29A9FC1DC173165C51675173E88",
+      "slot": "0x82239B04"
+    },
+    {
+      "address": "0x835EBD28",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "slot": "0x8223D708"
+    },
+    {
+      "address": "0x835EBE40",
+      "size": 16,
+      "body_sha256": "033E7F07943C8BCE7D296102055D72ED09BEBEF617D4E99C16B75F45B6DFF88B",
+      "slot": "0x8223D32C"
+    },
+    {
+      "address": "0x835EBF38",
+      "size": 32,
+      "body_sha256": "4A297311B0C82448C41828AF888299A669DB40706582BD13FF91BDF3275D5C27",
+      "slot": "0x8223D4CC"
+    },
+    {
+      "address": "0x835ED0E0",
+      "size": 28,
+      "body_sha256": "391D2D2B94CEEF40C693E7421B4699FFBFD6CB31AB9527B4CD81B2A0665182DA",
+      "slot": "0x8223D120"
+    },
+    {
+      "address": "0x8361EFF0",
+      "size": 48,
+      "body_sha256": "5895544457A2C9978E3DD92729F6C94EB348B035965F0FC30E4812D65522AB5F",
+      "slot": "0x82240FD4"
+    },
+    {
+      "address": "0x836226E8",
+      "size": 48,
+      "body_sha256": "E95204C4CA2FAC86C5B7BE9A446DE060B76F838E94B7EC42D3850C2BC08DA356",
+      "slot": "0x82241668"
+    },
+    {
+      "address": "0x837AA5F0",
+      "size": 80,
+      "body_sha256": "245491DEA0B4FCEAE6E7A001221B82DD90816502B2692C99DADB2A5450B488E6",
+      "slot": "0x82256BF8"
+    },
+    {
+      "address": "0x837F6520",
+      "size": 44,
+      "body_sha256": "094EEF5E33C563562F95095BD4E3452161D61FB93632E9B84D3FE0B05412834E",
+      "slot": "0x8225F5E4"
+    },
+    {
+      "address": "0x838265B8",
+      "size": 12,
+      "body_sha256": "745FB14B56BFFFBF5D17CD1457800A73BE675ED44BD46E42E69A971B6AF7DDFA",
+      "slot": "0x82266F78"
+    }
+  ]
+}
