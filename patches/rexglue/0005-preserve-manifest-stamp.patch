@@ -1,0 +1,16 @@
+diff --git a/src/codegen/manifest.cpp b/src/codegen/manifest.cpp
+index 4065fdb..732ac24 100644
+--- a/src/codegen/manifest.cpp
++++ b/src/codegen/manifest.cpp
+@@ -223,6 +223,11 @@ bool ManifestConfig::WriteSdkVersionStamp(const std::filesystem::path& path,
+   }
+ 
+   if (stamp_idx) {
++    // Preserve the manifest timestamp when the SDK version is already current.
++    // Ninja treats this file as a codegen input, so rewriting it dirties the
++    // generation rule again immediately after a successful build.
++    if (lines[*stamp_idx] == stamp_line)
++      return true;
+     lines[*stamp_idx] = stamp_line;
+   } else if (project_header_idx) {
+     lines.insert(lines.begin() + *project_header_idx + 1, stamp_line);
