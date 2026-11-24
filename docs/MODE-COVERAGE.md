@@ -2,7 +2,7 @@
 
 An opened page is not proof that every action on it works. Visible but unentered
 items remain untested. Complete-game results and binary evidence are in
-[TESTING.md](TESTING.md) and [bringup.md](bringup.md).
+[TESTING.md](TESTING.md) and the [bring-up record](development/bringup.md).
 
 ## Observed and exercised
 

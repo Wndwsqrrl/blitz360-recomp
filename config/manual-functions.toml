@@ -174,7 +174,7 @@
 "0x83826608" = { size = 0x8 }
 # Consolidated focused review: 156 distinct original bodies. Exact source-body
 # SHA-256, separate read-only reference slots or recorded runtime entry evidence
-# are retained in focused-reviewed.json and docs/bringup.md. All full original
+# are retained in focused-reviewed.json and docs/development/bringup.md. All full original
 # extents pass combined reachability/overlap checks; external destinations and
 # reference neighbors are actual normal registrations, never other proposals.
 # Includes 144 full-extent proposals (three already selected), six runtime-test

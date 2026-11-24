@@ -1,7 +1,8 @@
 # Building NFL Blitz
 
-Windows x64 development workflow. A clean rebuild and playable session remain
-unverified until recorded in the testing matrix.
+The Windows x64 private candidate has been rebuilt successfully. See the
+[testing record](docs/TESTING.md) for the latest startup and gameplay evidence
+and the [baseline release notes](docs/BASELINE.md) for remaining validation.
 
 ## Requirements
 
