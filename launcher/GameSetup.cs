@@ -86,6 +86,14 @@ static class GameSetup
         }
     }
 
+    /// <summary>True when "game" is set up and was made from this same copy.</summary>
+    internal static bool IsSetUpFrom(string input)
+    {
+        string stamp = GameDir + ".source";
+        try { return GameReady && File.Exists(stamp) && File.ReadAllText(stamp) == SourceId(input); }
+        catch (Exception) { return false; }
+    }
+
     /// <summary>Checks every file of the supported revision by size and SHA-256.</summary>
     static void Verify(string dir, Action<double, string> report, CancellationToken cancel)
     {

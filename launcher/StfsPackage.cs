@@ -172,11 +172,13 @@ public sealed class StfsPackage : IDisposable
             foreach (int index in Chain(entry.StartBlock, entry.Blocks, entry.Contiguous))
             {
                 if (remaining <= 0) break;
+                if ((done & 0xFFFFF) == 0) cancel.ThrowIfCancellationRequested();  // about every MB
                 ReadBlock(index, block);
                 int n = (int)Math.Min(remaining, BlockSize);
                 output.Write(block, 0, n);
                 remaining -= n;
                 done += n;
+                if ((done & 0x3FFFFF) == 0) progress?.Report((done, total));  // about every 4 MB
             }
             progress?.Report((done, total));
         }

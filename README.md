@@ -1,116 +1,221 @@
-# NFL Blitz – PC Port
+# NFL Blitz Recomp
 
-[![Latest release](https://img.shields.io/github/v/release/Wndwsqrrl/blitz360-recomp?label=release&include_prereleases)](https://github.com/Wndwsqrrl/blitz360-recomp/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Wndwsqrrl/blitz360-recomp/total)](https://github.com/Wndwsqrrl/blitz360-recomp/releases)
-[![License: MIT](https://img.shields.io/github/license/Wndwsqrrl/blitz360-recomp)](LICENSE)
-![Platform: Windows x64](https://img.shields.io/badge/platform-Windows%20x64-blue)
+<p align="center">
+  <img src="launcher/assets/blitz-logo.png" alt="NFL Blitz" width="520"><br>
+  <sub>NFL Blitz logo © 2012 Electronic Arts. NFL and EA SPORTS marks are the property of their owners.</sub>
+</p>
 
-<a href="https://recomplauncher.com/game/blitz360-recomp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+<p align="center">
+  <a href="https://github.com/Wndwsqrrl/blitz360-recomp/releases/latest"><img src="https://img.shields.io/github/v/release/Wndwsqrrl/blitz360-recomp?include_prereleases&style=for-the-badge&label=Download&logo=windows&logoColor=white&color=c8202c" alt="Download"></a>
+  <a href="https://github.com/Wndwsqrrl/blitz360-recomp/releases"><img src="https://img.shields.io/github/downloads/Wndwsqrrl/blitz360-recomp/total?style=for-the-badge&label=downloads&color=c8202c" alt="Downloads"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-c8202c?style=for-the-badge" alt="License: MIT"></a>
+</p>
 
-A native PC port of **NFL Blitz** (Xbox 360, Xbox Live Arcade, 2012), made by statically
-recompiling the original PowerPC executable to C++ with
-[ReXGlue](https://github.com/rexglue/rexglue-sdk). No emulator at runtime.
+<p align="center">
+  <a href="https://recomplauncher.com/game/blitz360-recomp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+</p>
 
-> **Early release.** Offline Play Now matches are the tested path. See
-> [what works](#features) and [known issues](#known-issues).
+A native Windows PC port of the Xbox 360 arcade football game **NFL Blitz** (Xbox Live Arcade,
+2012), made by **static recompilation** with [ReXGlue](#acknowledgements): the original PowerPC
+game code is translated ahead of time into C++ and compiled into a native x64 program that runs
+on a Xenia-derived runtime. No emulator is involved. You supply the game data from your own copy.
+
+| Game | Title ID | Status |
+|------|----------|--------|
+| **NFL Blitz** | `58411235` | ▶️ Playable: menus to full Play Now matches, achievements, keyboard or controller |
+
+> ⚠️ **v0.1.0 is the first release.** Full exhibition matches play from kickoff to the final
+> stats, but expect rough edges; see [Known issues](#known-issues).
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/images/launcher.png" alt="The launcher" width="640"><br>
+  <sub>The launcher sets the game up from your copy and keeps your display settings.</sub>
+</p>
+
+## Contents
+
+- [Quick start](#quick-start) · [What's in the download](#whats-in-the-download) · [Requirements](#requirements)
+- [Getting your game files](#getting-your-game-files) · [Controls](#controls) · [Launcher](#launcher)
+- [Achievements](#achievements) · [Reporting issues](#reporting-issues) · [Known issues](#known-issues)
+- [Building from source](#building-from-source) · [Repository layout](#repository-layout)
+- [Acknowledgements](#acknowledgements) · [Legal](#legal)
+
+---
 
 ## Quick start
 
-You need your own copy of the game's Xbox Live Arcade package (title ID `58411235`).
-This repository and its releases contain **no game data**.
+1. **Download** `blitz360-recomp-v0.1.0-win64.zip` from
+   [Releases](https://github.com/Wndwsqrrl/blitz360-recomp/releases) and unzip it anywhere.
+2. **Get your game file.** Put your NFL Blitz Xbox Live Arcade package next to the
+   `blitz360` folder (see [Getting your game files](#getting-your-game-files)).
+3. **Run `NFL Blitz Launcher.exe`** and select **▶ PLAY**. The first time, it unpacks your
+   package and checks every file against the version this port was made from.
+4. Play.
 
-1. Download the [latest release](https://github.com/Wndwsqrrl/blitz360-recomp/releases/latest)
-   and unzip it.
-2. Put your XBLA package next to it: the file inside `58411235\000D0000\`, or the whole
-   `58411235` folder.
-3. Run `NFL Blitz Launcher.exe`, click **Set up game**, then **Play**.
+Prefer a launcher that handles everything?
+[RecompLauncher](https://recomplauncher.com/game/blitz360-recomp) installs and sets it up for you.
 
-Setup unpacks the package and checks every file against the one supported version of the
-game, so a damaged copy or a different version is caught before you play.
-[RecompLauncher](https://recomplauncher.com/game/blitz360-recomp) can do all of this for you.
+## What's in the download
 
-## System requirements
+- **Included:** the launcher, the recompiled game (`blitz360.exe`) with the ReXGlue runtime
+  (`rexruntime.dll`, `rexgpu-xenos.dll`), its settings file (`blitz360.toml`), the Visual C++
+  runtime it needs, and license notices.
+- **Not included:** any game data. Players, stadiums, textures, audio, commentary and everything
+  else the game loads come from your own copy. The executable does nothing without it.
 
-| | |
-|---|---|
-| OS | Windows 10 or 11, 64-bit |
-| CPU | x86-64 with SSE4.2 (Intel Core 1st gen / 2008 or newer, AMD FX / 2011 or newer, any Ryzen); AVX not needed |
-| GPU | Direct3D 12 support |
-| Memory | 4 GB RAM |
-| Disk | About 2.1 GB (release plus unpacked game) |
-| Game | Your own NFL Blitz XBLA package |
+## Requirements
 
-Tested on an NVIDIA GeForce RTX 4050 Laptop GPU.
+- Windows 10 or 11, 64-bit
+- A CPU with SSE4.2 (Intel Core 1st gen or newer, AMD FX or newer, any Ryzen)
+- A Direct3D 12 graphics card
+  - **Laptops with two GPUs:** the game asks for the high-performance (discrete) GPU. If it
+    still runs on the built-in one, pick your graphics card in the launcher.
+- About 2.1 GB of disk space (release plus your unpacked game)
+- Your own copy of NFL Blitz for Xbox 360 (below)
 
-## Features
+## Getting your game files
 
-| | Status |
-|---|---|
-| Title, menus, team select and stadium intros | ✅ |
-| Full Play Now matches: kickoffs, scoring, halftime, final stats | ✅ |
-| Pause menu: controls, How To Play, audio settings, credits, instant replay | ✅ |
-| Achievements (pause menu item and **F7** overlay, saved between sessions) | ✅ |
-| Readable jersey names and numbers | ✅ |
-| Launcher that sets the game up and checks your copy | ✅ |
-| Keyboard controls | ✅ |
-| Xbox controllers | 🚧 less tested |
-| Blitz Gauntlet and other modes | 🚧 not fully tested |
-| Higher internal resolution | 🚧 stutters, turbo-meter flashing |
-| Online play, leaderboards, store | ❌ not available |
+NFL Blitz is an Xbox Live Arcade package (STFS). Copy it from your Xbox 360's storage: it is the
+file with a long hex name inside a `58411235\000D0000\` folder, under `Content\`:
+
+```
+Content\<profile or 0000000000000000>\58411235\000D0000\<long hex name>
+```
+
+Give the launcher that file, the folder it is in, or a folder you have already extracted with
+`default.xex` in it. The port was recompiled from the **World** XBLA release; the launcher
+checks all eight game files and tells you which one differs if your copy is another version or
+damaged.
 
 ## Controls
 
-Xbox controllers work as on the console. On the keyboard:
+An Xbox controller works as on the console (it has had less testing than the keyboard). On the
+keyboard:
 
-| Key | Button | | Key | Button |
-|---|---|---|---|---|
-| Enter | Start / pause | | W A S D | Left stick |
-| Space | A (hike, confirm) | | L | X |
-| Backspace | B (pass, back) | | P | Y |
-| E / Q | Right / left trigger | | F7 | Achievements |
+| Xbox pad | Keyboard | | Xbox pad | Keyboard |
+|----------|----------|-|----------|----------|
+| Start | Enter | | Left stick | W A S D |
+| A (hike, confirm) | Space | | X | L |
+| B (pass, back) | Backspace | | Y | P |
+| RT / LT | E / Q | | Achievements | F7 |
 
-In a match, **Pause > Help and Options > Controls** shows the full play controls.
+In a match, **Pause → Help and Options → Controls** shows the full play controls.
+
+## Launcher
+
+`NFL Blitz Launcher.exe` gets you playing:
+
+- **Setup:** unpacks your package (or copies an extracted folder) into a `game` folder and
+  checks every file. A failed or cancelled setup never touches a working one.
+- **Options:** fullscreen or windowed, V-Sync, graphics card (listed by name) and rendering
+  scale. They are passed to the game when it starts and remembered next to the launcher.
+- **Open logs** and **Open saves** for bug reports and backups.
+
+Details are in [launcher/README.md](launcher/README.md).
+
+## Achievements
+
+Achievements are tracked locally. Open the list with **Achievements** in the
+pause menu or **F7** at any time; close it with **A**, **B** or **F7**. Unlocks are saved to
+`Documents\blitz360\achievements\`.
+
+## Reporting issues
+
+Found a crash, a freeze, a graphics problem or anything else that seems wrong? Please report it
+on the [Issues page](https://github.com/Wndwsqrrl/blitz360-recomp/issues). Check the
+[Known issues](#known-issues) first.
+
+1. **Reproduce it if you can**, then close the game.
+2. In the launcher, click **Open logs**.
+3. **Open a new issue** and include:
+   - what you were doing when it happened (menu, teams, quarter...),
+   - what you expected and what happened instead (a screenshot or short clip helps),
+   - whether it happens every time,
+   - your Windows version, CPU, graphics card and driver,
+   - the newest log file, attached.
+
+Logs can contain your Windows user name in file paths; edit it out if you like. Please don't
+attach game files to an issue.
 
 ## Known issues
 
-- Some menu text can appear broken now and then.
-- Higher internal resolution (`draw_resolution_scale_x/y`) causes stutters and black
-  flashing around the turbo meter. Use the default 1×.
-- Online features (Blitz Battles, leaderboards, the store) need Xbox Live and EA servers
-  that are gone.
+### Graphics
 
-## Troubleshooting
+- **Some menu text can appear broken** now and then.
+- **Higher rendering scale (2×) is experimental:** it can stutter and flash black around the
+  turbo meter. Native is recommended.
 
-**"Windows protected your PC" when starting the launcher or game.** The executables aren't
-code-signed, so Windows SmartScreen warns about them. Click **More info**, then **Run anyway**.
+### Modes, online and saves
 
-**The game runs slowly on a laptop.** It may be on the built-in graphics chip. The log's
-first lines name the graphics card in use. Add `d3d12_adapter = 1` to `blitz360.toml`
-(or pick **Second** under Graphics card in RecompLauncher).
+- **Play Now is the tested mode.** Blitz Gauntlet and the other offline modes have not been
+  tested yet.
+- **No online play.** Blitz Battles, leaderboards and the store need Xbox Live and EA servers
+  that no longer exist.
+- **Saves** are written to `Documents\blitz360\` and have had little testing beyond normal play.
 
-**Setup says the copy is not the supported version.** The port is built for one revision
-of the game; an update, another region or a damaged file will not work. The message names
-the file that differs.
+### Windows
 
-**Where things are kept.** Settings: `blitz360.toml` next to the game (command-line flags
-override it). Achievements, saves and shader cache: `Documents\blitz360\`. Logs: the `logs`
-folder next to the game.
+- **"Windows protected your PC":** the launcher and game aren't code-signed, so SmartScreen
+  warns about them. Click **More info**, then **Run anyway**.
 
-## Building
+## Building from source
 
-See [BUILDING.md](BUILDING.md). The build needs the ReXGlue SDK with the fixes in
-[patches/rexglue](patches/rexglue/README.md), and your own copy of the game. Test results
-and development history are in [docs](docs/README.md).
+You need:
 
-## Credits
+- The [ReXGlue SDK](#acknowledgements) v0.10.0 (commit `c94f5eb`) with the five patches in
+  [`patches/rexglue/`](patches/rexglue/README.md) applied. Build and install it.
+- Visual Studio 2022 or newer with Clang/LLVM, CMake and Ninja; Node.js; the .NET 8 SDK for the
+  launcher
+- Your own copy of the game, extracted to `game\extracted\` (git-ignored)
 
-Built on [ReXGlue](https://github.com/rexglue/rexglue-sdk), which includes code derived from
-the [Xenia](https://xenia.jp) Xbox 360 emulator. The launcher and project structure come from
-the [3 on 3 NHL Arcade](https://github.com/Wndwsqrrl/3on3NHL-recomp) and Madden ports.
-Third-party software is listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+From a Visual Studio developer shell:
 
-## License
+```powershell
+cmake --preset win-amd64-release "-DCMAKE_PREFIX_PATH=<sdk-install>"
+cmake --build --preset win-amd64-release
+```
 
-MIT for the code in this repository; see [LICENSE](LICENSE). NFL Blitz and all of its assets
-are the property of Electronic Arts. This project is not affiliated with or endorsed by EA or
-the NFL.
+The first build recompiles the game code (PowerPC to C++) into `generated\`, which is never
+committed, then compiles it. Full instructions, the launcher build and release packaging are in
+[BUILDING.md](BUILDING.md); test results and development history are in [docs](docs/README.md).
+
+## Repository layout
+
+```
+src/              The app: achievements overlay, timer, GPU preference, missing kernel exports
+config/           Game revision, function lists with evidence, importer, packager and checks
+launcher/         NFL Blitz Launcher (C#, .NET 8)
+patches/rexglue/  Patches to the ReXGlue SDK this project needs
+dist/             Player README, RecompLauncher manifest and license texts for releases
+docs/             Test record, mode coverage, release notes and development history
+```
+
+## Acknowledgements
+
+- **ReXGlue**: the static PowerPC-to-C++ recompiler and runtime this project is built on.
+- **[Xenia](https://xenia.jp/)** (Ben Vanik and contributors): the kernel, GPU (Xenos) and XMA
+  audio implementations the runtime derives from, under the BSD license.
+- The [3 on 3 NHL Arcade](https://github.com/Wndwsqrrl/3on3NHL-recomp) and Madden ports, which
+  this project's structure, setup and tools come from.
+- **EA Sports** and **Midway**: the original *NFL Blitz*.
+
+## Legal
+
+This is an unofficial fan project for preservation and research. It is **not affiliated with,
+endorsed by or sponsored by** Electronic Arts, the National Football League, the NFL Players
+Association or Microsoft.
+
+The release executable contains program code automatically recompiled from the game's original
+`default.xex`. It contains **no game data**: graphics, models, audio, commentary and text are
+loaded from the copy you supply, and the executable does nothing without it. To use this
+project you need your own legally obtained copy of the game. The source repository contains no
+game code or data. If you are a rights holder with a concern, please open an issue.
+
+NFL Blitz, the NFL shield, team names and logos, and EA SPORTS are the property of their
+respective owners.
+
+This project's own code (the recompilation configuration, launcher, tools and SDK patches) is
+released under the [MIT License](LICENSE). It builds on BSD-licensed code from Xenia and the
+ReXGlue runtime, which remain under their own licenses.

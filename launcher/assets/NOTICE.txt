@@ -1,0 +1,4 @@
+blitz-logo.png is the NFL Blitz (2012) title logo, including the NFL shield and EA SPORTS marks.
+The artwork and trademarks belong to Electronic Arts, the NFL and their respective rights holders.
+The launcher shows it as the game's title; this project is not affiliated with or endorsed by them.
+Only the fiery background was removed (made transparent) and the image upscaled 2x.

@@ -10,10 +10,11 @@ Setup
 2. Put your XBLA package next to it. That is the file inside
    58411235\000D0000\ (its name is a long string of letters and digits).
    You can copy the whole "58411235" folder in, or pick the file with Browse.
-3. Run "NFL Blitz Launcher.exe" and click "Set up game". It checks the package is
-   NFL Blitz, unpacks it into a "game" folder and checks every file against the
-   supported version of the game.
-4. Click Play. Afterwards you can also start blitz360.exe directly.
+3. Run "NFL Blitz Launcher.exe" and click PLAY. The first time, it checks the
+   package is NFL Blitz, unpacks it into a "game" folder and checks every file
+   against the supported version of the game. You can cancel at any time.
+4. Afterwards PLAY starts the game straight away. You can also start blitz360.exe
+   directly.
 
 You can also add this folder to RecompLauncher, which does the same setup for you.
 
@@ -31,10 +32,11 @@ A or B (Space or Backspace) or F7. Unlocks are saved automatically.
 
 Settings
 --------
-blitz360.toml next to the game holds the settings; command-line flags override it,
-for example --fullscreen=false for a window. On a laptop with two graphics chips, if
-the game runs slowly on the built-in one, add the line  d3d12_adapter = 1
-(close the game first).
+The launcher sets fullscreen or windowed, V-Sync, the graphics card and the
+rendering scale, and remembers them. On a laptop with two graphics chips, if the
+game runs slowly, choose your faster graphics card there.
+blitz360.toml next to the game holds the other settings; command-line flags
+override it.
 
 Where things are kept
 ---------------------
