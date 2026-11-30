@@ -1,0 +1,23 @@
+Corresponding source and build materials for build {{LABEL}} ({{DATE}})
+
+blitz360.exe, rexruntime.dll and rexgpu-xenos.dll were built from:
+
+Project:  NFL Blitz recompilation, commit {{PROJECT_COMMIT}}
+SDK:      ReXGlue (https://github.com/rexglue/rexglue-sdk), commit
+          {{SDK_COMMIT}}, with these patches applied in order
+          (included in the project at patches/rexglue/):
+{{PATCHES}}
+Compiler: {{COMPILER}}
+          Release build, -march=x86-64-v2, callback iteration options OFF.
+
+Build instructions are in the project's BUILDING.md and
+patches/rexglue/README.md. The game code in blitz360.exe is generated from the
+user's own copy of the game during the build and is not distributed as source.
+
+rexruntime.dll statically includes FFmpeg and libmspack, licensed under the
+GNU LGPL 2.1 (see licenses\). To use a modified version of those libraries,
+rebuild rexruntime.dll from the SDK source above with the modified library and
+replace the DLL in this folder; blitz360.exe loads it dynamically.
+
+msvcp140*.dll and vcruntime140*.dll are the Microsoft Visual C++ runtime,
+redistributed unmodified under Microsoft's Visual Studio redistribution terms.

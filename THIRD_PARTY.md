@@ -2,8 +2,10 @@
 
 Built with [ReXGlue](https://github.com/rexglue/rexglue-sdk), including code derived
 from Xenia. Preserved license texts are in [dist/licenses](dist/licenses).
-No player package has yet been produced; dependency versions and redistribution
-materials must be audited against the actual binaries before release.
+The private portable test package (`config/package-portable.cjs`) ships these
+notices, `SOURCE.txt` with the exact SDK commit, patches and compiler, and the
+app-local Microsoft Visual C++ runtime DLLs the binaries import. No public player
+release has been produced.
 
 The SDK includes FFmpeg and libmspack (LGPL), SDL (zlib), Dear ImGui, spdlog,
 fmt, o1heap, toml++, SIMDe (MIT), xxHash (BSD), and UTF8-CPP (Boost).

@@ -22,6 +22,77 @@ No SDK files are changed by the project setup. Do not copy game-specific callbac
 addresses, startup patches or diagnostic paths from another game. New diagnostics
 belong under this project's ignored `out/` directory.
 
+## Project-side runtime overrides
+
+`src/achievements_ui.cpp` defines `__imp__XamShowAchievementsUI` in the game
+executable. The SDK exports that function from `rexruntime.dll` only as a
+logging stub; a definition in the executable's own objects takes precedence
+over the import library, so no SDK patch or code regeneration is needed. The
+override opens the SDK achievements overlay by dispatching the
+`bind_achievements` key (F7 by default), so the game's request and F7 share
+one overlay instance. While it is open the overlay broadcasts `XN_SYS_UI`
+(0x9) on and then off, as the SDK's XAM dialogs do.
+
+The same file wraps `__imp__XamInputGetState` and
+`__imp__XamInputGetKeystrokeEx`: each forwards to the SDK export of the same
+name, found with `GetProcAddress` in rexruntime.dll, then filters the result.
+While the overlay is open the game sees no controller input, and a fresh A or
+B press closes the overlay; held buttons stay hidden until released so the
+opening or closing press does not reach the game.
+
+## November 2026 rebuild candidate
+
+The historical `7c2666d8a20bfa464480e21350c562c6ead9e335` object could not be
+fetched from upstream on 2026-11-05 (`not our ref`). A new private build uses
+the locally available upstream v0.10.0 source commit
+`c94f5ebdcb3c9d1a460ca48e04f9758448f8d518`, with patches 0001 through 0005
+applied in order. All five apply cleanly to that commit.
+This is a new candidate and needs fresh runtime verification; the historical
+test-41 results do not establish compatibility of this new build.
+
+`0004-vector-pack-alias.patch` preserves the unsigned vector-pack correction
+found in the shared development checkout. Unlike the historical SDK baseline,
+the clean c94f5eb source needs this patch: `vpkuhus` and `vpkuwus` must read all
+source elements before writing the destination when vector registers alias.
+Keep this patch with the SDK source used for regeneration.
+
+`0005-preserve-manifest-stamp.patch` avoids rewriting an already-current
+`sdk_version` line. The unpatched CLI changes the input manifest's timestamp
+after code generation, causing Ninja to schedule codegen again. With the patch,
+an unchanged consumer build runs only input and generated-code validation,
+without generation, compilation or linking. The candidate executable is
+unchanged by this build-tool correction.
+
+The candidate's private source, build and installation are under ignored
+`out/release-sdk/`. Submodules use the exact gitlink revisions from c94f5eb.
+On Windows checkouts without native symlinks, libmspack's tracked links under
+`cabextract/mspack` must be materialized from their in-repository targets before
+building; the link text itself is not compilable C source. This does not require
+changes to the shared SDK.
+
+Configure this candidate in an x64 Visual Studio developer shell with Clang and
+Ninja on PATH. From the Blitz repository root, with source and dependencies
+prepared as above:
+
+```powershell
+cmake -S out/release-sdk/source -B out/release-sdk/build -G Ninja `
+  -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ `
+  -DCMAKE_C_FLAGS=-march=x86-64-v2 -DCMAKE_CXX_FLAGS=-march=x86-64-v2 `
+  "-DCMAKE_INSTALL_PREFIX=$PWD/out/release-sdk/install" `
+  -DREXGLUE_BUILD_TESTS=OFF -DREXGLUE_USE_VULKAN=OFF
+cmake --build out/release-sdk/build --parallel 3
+cmake --install out/release-sdk/build
+```
+
+Both CPU flags are required when configuring directly instead of using the
+SDK's Windows preset. The SDK install automatically adds its prefix to CMake's
+user package registry; this rebuild removed only the newly created private
+prefix entry afterward and uses an explicit `CMAKE_PREFIX_PATH` for consumers.
+
+The private SDK compiled successfully with Clang 23.1.3. Its patched runtime
+passes all 156 synthetic texture-layout checks, and its focused emitter passes
+all twelve synthetic CLI checks. Neither result establishes gameplay behavior.
+
 ## Isolated texture-layout comparison
 
 `0003-texture-mip-layout.patch` is the ReXGlue adaptation of Xenia Canary's

@@ -1,5 +1,196 @@
 # NFL Blitz verification matrix
 
+## Private Windows rebuild, 2026-11-05
+
+The normal Release executable was regenerated and built from the pinned game
+revision using private SDK source c94f5eb and patches 0001 through 0005. The
+historical 7c2666d SDK object could not be fetched from upstream. This candidate
+has now received the startup checks recorded below, without a complete gameplay
+test; historical tests below describe their original binaries. Both callback
+iteration modes remain OFF and both supplemental selections remain empty.
+The as-built TOML initially used the tracked defaults, without the earlier
+private full-version setting. The hashes below identify that as-built configuration.
+
+Verification: all eight original file hashes match; 329 tooling tests pass;
+352 generated source parts and 111,109 registrations pass validation. All 368
+reviewed manual extents pass the control-flow guard and exactly match independent
+SDK emission in seven batches. The evidence audit validates 174 curated tables,
+33 individual pointer proofs, six dynamic proofs and one constructed proof, with
+zero missing reviewed callbacks and zero explicitly unreviewed entries in that
+inventory. This is not global callback or runtime coverage.
+
+The new runtime passes all 156 synthetic texture-layout checks; the emitter
+passes all twelve synthetic CLI checks. The executable links successfully and
+is a Windows AMD64 GUI binary. Its staged DLLs exactly match the private SDK
+installation. A subsequent unchanged build runs only input and generated-code
+validation, without generation, compilation or linking.
+
+| Candidate file | SHA-256 |
+| --- | --- |
+| blitz360.exe | 6457F00404B69AF1D85C4A4F592017F359984B6F9EDEF8FBF713DD1D2456C3F6 |
+| rexruntime.dll | 515A4B3DC811F10736A788F44A1DB3CACFE7C31BA3560AD934F0B03C8BC72875 |
+| rexgpu-xenos.dll | F82FFAE1CE9A8168B56A14A4F8B1E915E087C845BD079552B1095A524A6C3A13 |
+| blitz360.toml | C6BAF7DA60667CEEE8EF9906EBA2234B4C8C1AFD827D90171A6CCE3D37181359 |
+
+The candidate is under ignored `out/build/win-amd64-release/`; build logs,
+patch hashes and the machine-readable receipt are under `out/release-sdk/`.
+The shared SDK and original game files were preserved. The runtime imports
+Microsoft Visual C++ runtime DLLs, including MSVCP140_ATOMIC_WAIT.dll; portable
+installation testing must verify those dependencies on the tester's machine.
+
+### Local GPU and full-version configuration check
+
+DXGI enumeration on this machine reports Intel UHD Graphics at index 0 and
+NVIDIA GeForce RTX 4050 Laptop GPU at index 1. The owner requested the 4050;
+the ignored build-local TOML now sets `d3d12_adapter = 1`. Launch log
+`blitz360_001.log` identifies the selected DXGI adapter as the RTX 4050
+(vendor 0x10DE, device 0x28A1), and NVIDIA-SMI independently lists the game
+process on that GPU. The main menu was visibly observed; the game later closed
+normally. No game inputs were injected in this check.
+
+The owner reported demo mode. The local file lacked `license_mask`, leaving
+the SDK default at zero. The previous owned-copy setting `license_mask = 1`
+was restored in the ignored build-local TOML, and the game was relaunched.
+`blitz360_002.log` again confirms the RTX 4050, independently corroborated by
+NVIDIA-SMI for the new process. The title screen was observed. The game remains
+available for hands-on testing; full-game/halftime behavior has not been
+reverified on this candidate. Original game files and tracked defaults remain
+unchanged. Rebuilding can overwrite the build-local TOML; preserve and recheck
+both local overrides after a build.
+
+### First internal-resolution comparison
+
+The owner requested upscaling and higher-frame-rate experiments. With the game
+closed, the full-version/RTX-4050 local baseline was preserved as
+`out/display-tests/native-60.toml`. Only the ignored build-local config was
+changed for the first comparison: `draw_resolution_scale_x = 2`,
+`draw_resolution_scale_y = 2`, `vsync = true` and
+`video_mode_refresh_rate = 60.0`. The guest display dimensions were left at their
+defaults. This tests internal rendering scale without changing guest refresh
+timing. Adapter 1 and license mask 1 remain selected.
+
+Launch `blitz360_003.log` again identifies the RTX 4050. Startup/EA presentation
+and team selection were visibly observed, with rendered players, jersey digits
+and menu UI in the inspected selection view. No game inputs were injected;
+the owner was navigating. No resolution-clamping, unscaled-swap-source or
+device-removal warning was found in the inspected log. These observations do
+not prove every render target is scaled or establish gameplay visual accuracy.
+A single NVIDIA-SMI sample at team selection reported 99% GPU utilization and
+650 MiB device memory usage; this is not an FPS or sustained-performance result.
+The game remains open for hands-on testing. On-field HUD, jerseys, effects,
+replays, frame times and complete matches still need comparison.
+
+Owner feedback during this 2x session: a small amount of menu text appeared
+broken, but the game otherwise seemed okay at that point. This is a reported
+minor visual defect, not a clean-rendering pass or complete-game result.
+Intermittent menu/UI text corruption was also recorded at native resolution
+in the historical baseline, so its presence here does not establish that 2x
+scaling introduced or worsened it. The current 2x/60 Hz profile is retained
+while the owner continues testing.
+
+Further owner feedback: gameplay slows down occasionally but runs okay overall.
+No measured FPS, frame-time capture, identical native-resolution comparison or
+complete-match result accompanies this report. Keep the intermittent slowdown
+as an open performance issue for the 2x profile; the cause is not established.
+The observed high GPU-utilization sample makes scaling load worth comparing,
+but does not distinguish it from shader compilation or other stalls. Settings
+were left unchanged during the owner's session.
+
+No high-frame-rate setting was applied. The SDK's graphics_system.cpp derives
+guest vblank interrupts from `video_mode_refresh_rate`; `vsync = false` selects
+a different interrupt interval targeting 1000 Hz. Thus uncapping or selecting
+120 Hz is a guest-timing experiment, not proof of normal-speed 120 FPS. A later
+isolated test must compare actual presented frames, real elapsed time, game
+clock progression, animation/input behavior and audio before accepting it.
+
+### Release-gate test 42, 2026-11-10
+
+Native settings restored for the complete-match gate: the build-local TOML is
+`out/display-tests/native-60.toml` (adapter 1, `license_mask = 1`, no
+resolution scaling), SHA-256
+`2350678099D30258D9FBB272D4937095BBD5BD88CF262BF048C1007915070BDF`; the 2x
+profile remains in `out/display-tests/2x-60.toml`. Executable hash unchanged.
+Before launch, 328 runner tests, 43 generated-code checks and the full
+eight-file game verification pass. Log `blitz360_004.log` selects the RTX 4050,
+mounts the title cache and opens the headphone audio endpoint (2 ch, 48 kHz).
+The session ended by window close at 19:23:14, about 90 seconds after launch,
+with a normal shutdown sequence; it is not a gameplay or complete-match result.
+At 19:22:27 and 19:22:30 the game called `XamShowAchievementsUI`, which the
+runtime implements only as a stub, so the system achievements overlay cannot
+appear. In-game achievement unlocks (test 39) are a separate path. The SDL
+controller-mapping database `gamecontrollerdb.txt` is absent; this matters
+only for non-XInput controllers and is not yet tested. Complete-game gate on
+this candidate: 0/3.
+
+### Achievements-overlay build, 2026-11-10
+
+Test 42 showed the game calling `XamShowAchievementsUI`, an SDK stub. The
+project now defines that export itself (`src/achievements_ui.cpp`), opening
+the SDK achievements overlay through its `bind_achievements` key; see
+patches/rexglue/README.md. Built from this worktree into its own ignored
+`out/build/win-amd64-release/` against the same private c94f5eb SDK
+installation, normal generation, both iteration options OFF. Codegen
+reported 0 written and 711 unchanged files: the generated game code is
+identical to the Nov 5 candidate. Generated-code validation passes (352
+files, 111,109 registrations) and the build took 945 seconds, including a
+full compile. `dumpbin /imports` no longer lists `__imp__XamShowAchievementsUI`,
+so the project definition is linked in place of the stub.
+
+| File | SHA-256 |
+| --- | --- |
+| blitz360.exe | 622FAC8C850E26546FE4EAEA316F9630C5EA34D6E42B59CA535964C41D39D768 |
+| rexruntime.dll | 515A4B3DC811F10736A788F44A1DB3CACFE7C31BA3560AD934F0B03C8BC72875 (unchanged) |
+| rexgpu-xenos.dll | F82FFAE1CE9A8168B56A14A4F8B1E915E087C845BD079552B1095A524A6C3A13 (unchanged) |
+
+The build-local TOML uses the native-60 owner profile
+(`2350678099D30258D9FBB272D4937095BBD5BD88CF262BF048C1007915070BDF`).
+Owner test 2026-11-11 (`blitz360_001.log`): selecting Achievements opens the
+overlay, but only F7 closed it; Escape and controller B did not. The ImGui
+overlay does not receive those keys. The game kept receiving input behind the
+overlay and called `XamShowAchievementsUI` 14 more times (all ignored while
+open). The same session logged an achievement write
+(`XGIUserWriteAchievements`). No complete match was played.
+
+Follow-up build (exe SHA-256
+`BE7EB1324FAE3F5A358EB225AF4E6258723439F6D08A736E498F87FAED8A9D4B`, DLLs
+unchanged) also wraps `XamInputGetState` and `XamInputGetKeystrokeEx`,
+forwarding to the SDK's own exports in rexruntime.dll. While the overlay is
+open the game receives no controller input; a fresh A or B press (keyboard
+Space/Backspace) closes it; the buttons held at open and close stay hidden
+until released. `dumpbin /imports` confirms the three exports are the
+project's; `XamInputSetState` and the rest still come from the DLL. Launched
+as `blitz360_002.log` on the RTX 4050 with the native profile; owner check
+of A/B closing is pending. Rebuilding restores the tracked TOML, so the native
+profile was re-applied after the build.
+
+Owner test `blitz360_002.log`: Achievements opens and closes as intended
+(four open requests at 00:30:36–00:30:40). Pass.
+
+### Loading delay and timer resolution, 2026-11-30
+
+Owner report: the loading screen before the intro cutscene lasts longer than
+the intro commentary line. The info-level log records nothing during loading.
+Two candidate causes were identified, not yet measured:
+
+- The SDK's Windows `Sleep()` (src/core/threading_win.cpp) passes whole
+  milliseconds to `::Sleep`, and the SDK never raises the timer resolution, so
+  each short guest sleep rounds up to the ~15.6 ms default tick.
+- The game files are on D:, a Seagate Portable USB drive (exFAT), likely a
+  spinning disk; the C: NVMe SSD has 31 GB free.
+
+The project now calls `timeBeginPeriod(1)` at startup, controlled by the new
+`blitz360_high_resolution_timer` setting (default true), and
+`timeEndPeriod(1)` at shutdown. Exe SHA-256
+`2E677E36C310BBF841207280E7EE4235AC92D3FB8101CF768E7BB10817B317CC`; it
+imports both winmm functions. Not yet launched: the owner will compare load
+time with the setting on and off. If loading stays slow, compare game files
+on the SSD via `--game_data_root`.
+
+This executable supersedes the Nov 5 candidate for the complete-match gate,
+which starts at 0/3 on it.
+
+## Historical runtime verification
+
 Thirty-six completed runtime launches are recorded; fresh normal test 37 is underway.
 Test 35 reached halftime,
 declined the unlock offer, returned to the main menu and exited through Exit Game.

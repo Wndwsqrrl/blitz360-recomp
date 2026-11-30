@@ -16,6 +16,10 @@ include(generated/rexglue.cmake)
 # Sources
 set(BLITZ360_SOURCES
     src/main.cpp
+    # Opens the SDK achievements overlay from the game's Achievements item.
+    src/achievements_ui.cpp
+    # 1 ms Windows timer resolution for guest sleeps (blitz360_high_resolution_timer).
+    src/host_timer.cpp
 )
 
 # Both exports are imported by this revision but absent from the installed SDK.
@@ -31,6 +35,9 @@ else()
 endif()
 
 rexglue_setup_target(blitz360 GPU_PLUGINS xenos)
+if(WIN32)
+    target_link_libraries(blitz360 PRIVATE winmm)
+endif()
 
 find_program(BLITZ360_NODE_EXECUTABLE NAMES node REQUIRED)
 add_custom_target(blitz360_verify_inputs

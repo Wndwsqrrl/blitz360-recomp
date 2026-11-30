@@ -11,6 +11,13 @@ ReXGlue 0.10.0 SDK with the documented compatible patches, and your game files.
 7-Zip is needed only when your package is compressed.
 See [the SDK baseline](patches/rexglue/README.md) for patch order.
 
+The November 2026 private rebuild uses a different pinned SDK revision because
+the historical commit could not be fetched. Follow
+[the rebuild candidate notes](patches/rexglue/README.md#november-2026-rebuild-candidate)
+for that revision and its five patches, including the vector-pack fix required
+before code generation. Historical runtime results must be rechecked on the
+new candidate.
+
 ## Import
 
 Place the XBLA package under ignored `game/source/`. The importer accepts only
@@ -82,9 +89,29 @@ node --test config/test-validate-table-evidence.cjs
 node --test config/test-fast-callbacks.cjs
 node --test config/test-check-manual-functions.cjs
 node --test config/test-focused-callbacks.cjs
+node --test config/test-package-portable.cjs
 node config/test-check-generated.cjs
 node config/verify-game.cjs --full
 ```
+
+## Portable test package
+
+```powershell
+node config/package-portable.cjs --label <name>
+```
+
+Defaults: build `out/build/win-amd64-release`, receipt
+`out/release-sdk/candidate-receipt.json`, output `out/package`. The packager
+refuses binaries whose size or SHA-256 differ from the receipt, iteration or
+failed builds, and existing output. It stages the tracked `blitz360.toml` (never
+the build-local file with personal overrides), the four imported Visual C++
+runtime DLLs app-local from Visual Studio's redistributable folder, the license
+notices (without the launcher-only .NET notices), tester instructions and
+`SOURCE.txt` from `dist/package/`, a read-only game-file checker and the
+importer. Game data, generated code, logs, caches and saves are never staged.
+It writes `SHA256SUMS.txt` inside the package, a deterministic ZIP and a
+`.zip.sha256` file beside it. The binaries otherwise import only Windows
+10/11 system DLLs; D3D12 and the shader compiler DLLs load from System32.
 
 See [offline inspection](config/tools/README.md). Never publish decoded images,
 game source, original data, user saves or development binaries in this repo.

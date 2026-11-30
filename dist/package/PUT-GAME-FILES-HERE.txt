@@ -1,0 +1,3 @@
+Put the eight NFL Blitz game files from your own copy in this folder:
+default.xex, ArcadeInfo.xml and the six qkl_*.ast files.
+See README.txt in the parent folder, then run Verify-GameFiles.cmd.

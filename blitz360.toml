@@ -7,6 +7,9 @@ async_shader_compilation = false
 readback_resolve = "none"
 gpu_allow_invalid_fetch_constants = true
 blitz360_cache = true
+# Guest sleeps use Windows millisecond sleeps; without 1 ms timer resolution
+# each rounds up to ~15.6 ms. Set false only to compare loading behaviour.
+blitz360_high_resolution_timer = true
 
 # Bring-up polling configuration, not a final player controls preset.
 mnk_mode = true
