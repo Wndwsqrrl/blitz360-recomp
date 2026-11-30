@@ -1,0 +1,63 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "NFL Blitz",
+  "repo": "Wndwsqrrl/blitz360-recomp",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your NFL Blitz Xbox Live Arcade package (the file inside 58411235\\000D0000), its folder, or an already extracted folder with default.xex.",
+      "formats": [{ "type": "file" }, { "type": "folder" }],
+      "check": { "ids": ["58411235"] }
+    }
+  ],
+  "prepare": {
+    "program": ["NFL Blitz Launcher.exe"],
+    "args": ["--prepare", "--game={input:game}"],
+    "label": "Unpacking and checking your game package",
+    "done": ["{install}/game/default.xex"]
+  },
+  "start": {
+    "program": ["blitz360.exe"],
+    "args": ["--user_data_root={data}"]
+  },
+  "saves": ["{data}"],
+  "folders": {
+    "saves": [{ "path": "{data}" }],
+    "logs": [{ "path": "{install}/logs" }]
+  },
+  "settings": [
+    {
+      "id": "window", "label": "Window", "in": "args",
+      "help": "Fullscreen fills your screen. Windowed opens the game in a window.",
+      "choices": [
+        { "label": "Fullscreen", "args": [] },
+        { "label": "Windowed", "args": ["--fullscreen=false"] }
+      ]
+    },
+    {
+      "id": "vsync", "label": "V-Sync", "in": "args",
+      "help": "Waits for your screen's refresh, so the picture never tears.",
+      "choices": [
+        { "label": "On", "args": [] },
+        { "label": "Off", "args": ["--vsync=false"] }
+      ]
+    },
+    {
+      "id": "gpu", "label": "Graphics card", "in": "args",
+      "help": "Automatic uses the first graphics card Windows lists. On a laptop that picks the slow built-in one, choose Second.",
+      "choices": [
+        { "label": "Automatic", "args": [] },
+        { "label": "First", "args": ["--d3d12_adapter=0"] },
+        { "label": "Second", "args": ["--d3d12_adapter=1"] }
+      ]
+    }
+  ],
+  "actions": [
+    { "id": "saves", "label": "Saves", "help": "Your achievements, saved data and the shader cache.", "open": "saves" },
+    { "id": "logs", "label": "Logs", "help": "A log of each session, for bug reports.", "open": "logs" }
+  ],
+  "system": {
+    "windows": { "version": "10" }
+  }
+}

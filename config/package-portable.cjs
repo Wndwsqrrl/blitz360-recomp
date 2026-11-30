@@ -1,20 +1,26 @@
 'use strict';
-// Stages and zips a private portable Windows test package from a recorded
-// release candidate. Every binary must match the candidate receipt; the tracked
-// default settings are used, never the build-local file with personal overrides.
-// Original game files, generated code, logs, caches and saves are never staged.
+// Assembles a release ZIP in the layout of the other recomp projects:
+// one "blitz360/" folder with the launcher, game executable, runtime DLLs,
+// settings, RecompLauncher manifest, player README and licenses.
+//
+// Every game binary must match the candidate receipt, the tracked default
+// settings are used (never a build-local file with personal overrides), and
+// the source commit is recorded, so a release always names what it was built
+// from. Original game files, generated code, logs, caches and saves are never
+// staged.
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const zlib = require('node:zlib');
+const { execFileSync } = require('node:child_process');
 
 const REPO = path.resolve(__dirname, '..');
+const FOLDER = 'blitz360';
 const CANDIDATE_FILES = ['blitz360.exe', 'rexruntime.dll', 'rexgpu-xenos.dll'];
+const LAUNCHER = 'NFL Blitz Launcher.exe';
 // Imported by the candidate binaries (dumpbin /dependents); everything else is
 // a Windows 10/11 system DLL. Microsoft permits app-local copies of these files.
 const VC_RUNTIME = ['msvcp140.dll', 'msvcp140_atomic_wait.dll', 'vcruntime140.dll', 'vcruntime140_1.dll'];
-// The .NET notices cover a launcher that does not exist yet.
-const EXCLUDED_NOTICES = new Set(['dotnet-license.txt', 'dotnet-thirdpartynotices.txt']);
 const FORBIDDEN = /\.(xex|ast|xml|log|pdb|ilk|obj|lib|cpp|h|inc)$/i;
 
 function sha256File(file) {
@@ -24,9 +30,9 @@ function sha256File(file) {
   return hash.digest('hex').toUpperCase();
 }
 
-function checkLabel(label) {
-  if (typeof label !== 'string' || !/^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/.test(label)) throw new Error('Label must be 1-64 letters, digits, ".", "_" or "-".');
-  return label;
+function checkVersion(version) {
+  if (typeof version !== 'string' || !/^v\d+\.\d+\.\d+(-[A-Za-z0-9.]+)?$/.test(version)) throw new Error('Version must look like v0.1.0 or v0.1.0-rc.1.');
+  return version;
 }
 
 function readReceipt(file) {
@@ -40,6 +46,16 @@ function readReceipt(file) {
   if (receipt.fast_callbacks || receipt.focused_callbacks || receipt.sdk_inputs?.fast_callbacks || receipt.sdk_inputs?.focused_callbacks) throw new Error('Receipt describes a local iteration build.');
   if (receipt.build_succeeded !== true) throw new Error('Receipt does not record a successful build.');
   return { receipt, files };
+}
+
+// The commit the package is built from; refuses uncommitted tracked changes
+// so SOURCE.txt never names a commit that differs from the shipped source.
+function sourceCommit(repo, allowDirty) {
+  const git = args => execFileSync('git', ['-C', repo, ...args], { encoding: 'utf8' }).trim();
+  const commit = git(['rev-parse', 'HEAD']);
+  const dirty = git(['status', '--porcelain', '--untracked-files=no']);
+  if (dirty && !allowDirty) throw new Error('Tracked files have uncommitted changes; commit them first.');
+  return dirty ? commit + ' (with uncommitted changes)' : commit;
 }
 
 function findVcRuntime() {
@@ -125,15 +141,17 @@ function listTree(root, rel = '') {
 }
 
 function packagePortable(options) {
-  const label = checkLabel(options.label);
+  const version = checkVersion(options.version);
   const repo = options.repo || REPO;
   const { receipt, files } = readReceipt(options.receipt);
   const date = options.date || new Date();
-  const name = 'blitz360-' + label + '-win-x64';
+  const name = 'blitz360-recomp-' + version + '-win64';
   const outDir = path.resolve(options.out);
-  const stage = path.join(outDir, name), zipFile = path.join(outDir, name + '.zip');
-  for (const target of [stage, zipFile, zipFile + '.sha256']) if (fs.existsSync(target)) throw new Error('Refusing to replace existing ' + target);
+  const work = path.join(outDir, name), stage = path.join(work, FOLDER), zipFile = path.join(outDir, name + '.zip');
+  for (const target of [work, zipFile, zipFile + '.sha256']) if (fs.existsSync(target)) throw new Error('Refusing to replace existing ' + target);
+  const commit = options.projectCommit || sourceCommit(repo, options.allowDirty);
   const vcDir = options.vcruntime || findVcRuntime();
+  const launcher = options.launcher || path.join(repo, 'out', 'launcher', LAUNCHER);
 
   const plan = []; // [relative destination, source]
   for (const file of CANDIDATE_FILES) {
@@ -141,74 +159,73 @@ function packagePortable(options) {
     if (!fs.existsSync(src) || fs.statSync(src).size !== expected.bytes || sha256File(src) !== expected.sha256) throw new Error(file + ' does not match the candidate receipt.');
     plan.push([file, src]);
   }
+  if (!fs.existsSync(launcher)) throw new Error('Launcher not found: ' + launcher + ' (build it with dotnet publish; see BUILDING.md).');
+  plan.push([LAUNCHER, launcher]);
   for (const file of VC_RUNTIME) {
     const src = path.join(vcDir, file);
     if (!fs.existsSync(src)) throw new Error('Visual C++ runtime file missing: ' + file);
     plan.push([file, src]);
   }
   plan.push(['blitz360.toml', path.join(repo, 'blitz360.toml')]);
-  plan.push(['licenses/blitz360-recomp-LICENSE.txt', path.join(repo, 'LICENSE')]);
+  plan.push(['recomplauncher.json', path.join(repo, 'dist', 'recomplauncher.json')]);
+  plan.push(['licenses/blitz360.txt', path.join(repo, 'LICENSE')]);
   plan.push(['licenses/THIRD_PARTY.md', path.join(repo, 'THIRD_PARTY.md')]);
   for (const file of fs.readdirSync(path.join(repo, 'dist', 'licenses')).sort()) {
-    if (!EXCLUDED_NOTICES.has(file.toLowerCase())) plan.push(['licenses/' + file, path.join(repo, 'dist', 'licenses', file)]);
+    plan.push(['licenses/' + file, path.join(repo, 'dist', 'licenses', file)]);
   }
-  plan.push(['tools/game-revision.json', path.join(repo, 'config', 'game-revision.json')]);
-  plan.push(['tools/extract-stfs.cjs', path.join(repo, 'config', 'extract-stfs.cjs')]);
-  plan.push(['Verify-GameFiles.ps1', path.join(repo, 'dist', 'package', 'Verify-GameFiles.ps1')]);
-  plan.push(['Verify-GameFiles.cmd', path.join(repo, 'dist', 'package', 'Verify-GameFiles.cmd')]);
-  plan.push(['game/PUT-GAME-FILES-HERE.txt', path.join(repo, 'dist', 'package', 'PUT-GAME-FILES-HERE.txt')]);
   for (const [dest] of plan) if (FORBIDDEN.test(dest) && !dest.startsWith('licenses/')) throw new Error('Refusing to stage ' + dest);
+  JSON.parse(fs.readFileSync(path.join(repo, 'dist', 'recomplauncher.json'), 'utf8'));  // must be valid JSON
 
   const patches = (receipt.sdk_inputs?.patches || []).map(p => '  ' + p.name + '  SHA-256 ' + p.sha256).join('\r\n') || '  (none recorded)';
   const values = {
-    LABEL: label,
+    VERSION: version,
     DATE: date.toISOString().slice(0, 10),
-    PROJECT_COMMIT: options.projectCommit || receipt.project_base_commit || 'unknown',
+    PROJECT_COMMIT: commit,
     SDK_COMMIT: receipt.sdk_inputs?.sdk_commit || 'unknown',
     PATCHES: patches,
     COMPILER: receipt.sdk_inputs?.compiler || 'unknown',
     EXE_SHA256: files.get('blitz360.exe').sha256,
   };
 
-  fs.mkdirSync(outDir, { recursive: true });
-  fs.mkdirSync(stage);
+  fs.mkdirSync(stage, { recursive: true });
   try {
     for (const [dest, src] of plan) {
       const target = path.join(stage, ...dest.split('/'));
       fs.mkdirSync(path.dirname(target), { recursive: true });
       fs.copyFileSync(src, target, fs.constants.COPYFILE_EXCL);
     }
-    for (const [dest, template] of [['README.txt', 'README.txt'], ['SOURCE.txt', 'SOURCE.txt']]) {
-      const text = fill(fs.readFileSync(path.join(repo, 'dist', 'package', template), 'utf8'), values).replace(/\r?\n/g, '\r\n');
-      fs.writeFileSync(path.join(stage, dest), text, { flag: 'wx' });
+    for (const doc of ['README.txt', 'SOURCE.txt']) {
+      const text = fill(fs.readFileSync(path.join(repo, 'dist', doc), 'utf8'), values).replace(/\r?\n/g, '\r\n');
+      fs.writeFileSync(path.join(stage, doc), text, { flag: 'wx' });
     }
     const manifest = listTree(stage).filter(e => !e.endsWith('/')).map(e => sha256File(path.join(stage, ...e.split('/'))) + '  ' + e).join('\r\n') + '\r\n';
     fs.writeFileSync(path.join(stage, 'SHA256SUMS.txt'), manifest, { flag: 'wx' });
-    const entries = listTree(stage).map(e => name + '/' + e);
-    entries.unshift(name + '/');
-    writeZip(zipFile, outDir, entries, date);
+    const entries = [FOLDER + '/', ...listTree(stage).map(e => FOLDER + '/' + e)];
+    writeZip(zipFile, work, entries, date);
   } catch (error) {
-    fs.rmSync(stage, { recursive: true, force: true }); fs.rmSync(zipFile, { force: true });
+    fs.rmSync(work, { recursive: true, force: true }); fs.rmSync(zipFile, { force: true });
     throw error;
   }
   const zipHash = sha256File(zipFile);
   fs.writeFileSync(zipFile + '.sha256', zipHash + '  ' + path.basename(zipFile) + '\r\n', { flag: 'wx' });
-  return { stage, zipFile, zipHash, files: listTree(stage).filter(e => !e.endsWith('/')) };
+  return { stage, zipFile, zipHash, commit, files: listTree(stage).filter(e => !e.endsWith('/')) };
 }
 
-module.exports = { packagePortable, writeZip, crc32, VC_RUNTIME, CANDIDATE_FILES };
+module.exports = { packagePortable, writeZip, crc32, VC_RUNTIME, CANDIDATE_FILES, LAUNCHER, FOLDER };
 
 if (require.main === module) try {
   const args = process.argv.slice(2), opts = {};
-  const known = { '--label': 'label', '--build': 'build', '--receipt': 'receipt', '--out': 'out', '--vcruntime': 'vcruntime', '--commit': 'projectCommit' };
-  for (let i = 0; i < args.length; i += 2) {
-    if (!known[args[i]] || args[i + 1] === undefined) throw new Error('Usage: node config/package-portable.cjs --label <name> [--build <dir>] [--receipt <json>] [--out <dir>] [--vcruntime <dir>] [--commit <sha>]');
-    opts[known[args[i]]] = args[i + 1];
+  const known = { '--version': 'version', '--build': 'build', '--receipt': 'receipt', '--out': 'out', '--vcruntime': 'vcruntime', '--launcher': 'launcher' };
+  for (let i = 0; i < args.length; i++) {
+    if (args[i] === '--allow-dirty') { opts.allowDirty = true; continue; }
+    if (!known[args[i]] || args[i + 1] === undefined) throw new Error('Usage: node config/package-portable.cjs --version <v0.1.0> --receipt <json> [--build <dir>] [--launcher <exe>] [--out <dir>] [--vcruntime <dir>] [--allow-dirty]');
+    opts[known[args[i]]] = args[++i];
   }
+  if (!opts.receipt) throw new Error('Pass --receipt <candidate-receipt.json> for the build being released.');
   opts.build ||= path.join(REPO, 'out', 'build', 'win-amd64-release');
-  opts.receipt ||= path.join(REPO, 'out', 'release-sdk', 'candidate-receipt.json');
-  opts.out ||= path.join(REPO, 'out', 'package');
+  opts.out ||= path.join(REPO, 'out', 'release');
   const result = packagePortable(opts);
+  console.log('Source commit: ' + result.commit);
   console.log('Staged ' + result.files.length + ' files: ' + result.stage);
   console.log('Archive: ' + result.zipFile);
   console.log('SHA-256: ' + result.zipHash);

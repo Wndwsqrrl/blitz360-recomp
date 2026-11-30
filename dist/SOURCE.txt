@@ -1,4 +1,4 @@
-Corresponding source and build materials for build {{LABEL}} ({{DATE}})
+﻿Corresponding source and build materials for build {{VERSION}} ({{DATE}})
 
 blitz360.exe, rexruntime.dll and rexgpu-xenos.dll were built from:
 

@@ -1,16 +1,30 @@
-# Initial development settings; compatibility is not yet verified for this title.
+# Settings for blitz360, read from the folder the executable is in.
+# Command-line flags override these, e.g. --fullscreen=false
+
+# Full XBLA license instead of the trial (the trial stops at halftime).
+license_mask = 1
+
+# Graphics. Full resolve readback made gameplay very slow; "none" keeps
+# resolves on the GPU. The jersey-number fix is in the runtime (mip layout).
 render_target_path_d3d12 = "rov"
-async_shader_compilation = false
-# Full resolve readback caused severe gameplay slowdown in local testing.
-# Keep GPU resolves on the GPU. The separate mipmap patch corrects observed
-# jersey corruption; intermittent UI text still needs further testing.
 readback_resolve = "none"
+# Compile shaders before drawing.
+async_shader_compilation = false
+# The game binds an uninitialized texture; without this it is logged every frame.
 gpu_allow_invalid_fetch_constants = true
+
+# Pick the graphics card by index if the log shows the wrong one
+# (-1 = automatic; on laptops 1 is usually the discrete GPU).
+# d3d12_adapter = 1
+
+# Writable cache the game expects at cache:.
 blitz360_cache = true
-# Guest sleeps use Windows millisecond sleeps; without 1 ms timer resolution
-# each rounds up to ~15.6 ms. Set false only to compare loading behaviour.
+# 1 ms Windows timer resolution; otherwise every short guest sleep rounds up
+# to ~15.6 ms, which slows loading.
 blitz360_high_resolution_timer = true
 
-# Bring-up polling configuration, not a final player controls preset.
+# Keyboard: Enter = Start, Space = A, Backspace = B, W/A/S/D = left stick,
+# L = X, P = Y, E/Q = right/left trigger. Presses are held for at least
+# 250 ms so the game's polling sees them.
 mnk_mode = true
 mnk_min_press_ms = 250

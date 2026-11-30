@@ -1,18 +1,31 @@
 # Third-party software
 
-Built with [ReXGlue](https://github.com/rexglue/rexglue-sdk), including code derived
-from Xenia. Preserved license texts are in [dist/licenses](dist/licenses).
-The private portable test package (`config/package-portable.cjs`) ships these
-notices, `SOURCE.txt` with the exact SDK commit, patches and compiler, and the
-app-local Microsoft Visual C++ runtime DLLs the binaries import. No public player
-release has been produced.
+Built with [ReXGlue](https://github.com/rexglue/rexglue-sdk), including code derived from
+Xenia. License texts are in [dist/licenses](dist/licenses) and ship in every release's
+`licenses` folder.
 
-The SDK includes FFmpeg and libmspack (LGPL), SDL (zlib), Dear ImGui, spdlog,
-fmt, o1heap, toml++, SIMDe (MIT), xxHash (BSD), and UTF8-CPP (Boost).
-Inherited .NET notices are retained for potential launcher work; a .NET
-launcher is not implemented here.
+| Component | Where | License |
+|---|---|---|
+| ReXGlue, Xenia-derived code | `rexruntime.dll`, `rexgpu-xenos.dll`, `blitz360.exe` | BSD 3-Clause |
+| FFmpeg | statically in `rexruntime.dll` | LGPL 2.1 |
+| libmspack | statically in `rexruntime.dll` | LGPL 2.1 |
+| SDL 3 | statically in `rexruntime.dll` | zlib |
+| Dear ImGui, spdlog, fmt, o1heap, toml++, SIMDe | in the runtime | MIT |
+| xxHash | in the runtime | BSD 2-Clause |
+| UTF8-CPP | in the runtime | Boost |
+| .NET runtime | bundled in `NFL Blitz Launcher.exe` (self-contained) | MIT, with the notices in `dotnet-ThirdPartyNotices.txt` |
+| Microsoft Visual C++ runtime | `msvcp140*.dll`, `vcruntime140*.dll` | Microsoft Visual Studio redistribution terms; redistributed unmodified |
 
-FFmpeg/libmspack replacement and relinking requirements, exact dependency
-revisions, SDK patches and runtime source/build instructions must accompany
-any distributed package. Preserved notices alone do not establish completeness.
-Original game assets and executables are not distributed here.
+## LGPL components
+
+`rexruntime.dll` contains FFmpeg and libmspack. To use modified versions, rebuild
+`rexruntime.dll` from the ReXGlue source named in the release's `SOURCE.txt` (SDK commit,
+patches in [patches/rexglue](patches/rexglue/README.md) and compiler), following
+[BUILDING.md](BUILDING.md), and replace the DLL in the release folder; `blitz360.exe` loads it
+dynamically.
+
+## Game
+
+NFL Blitz, its original executable and its assets belong to Electronic Arts. Releases contain
+neither the original executable nor any game data; `blitz360.exe` is the native recompilation,
+and players supply their own copy of the game, which the launcher checks and unpacks locally.

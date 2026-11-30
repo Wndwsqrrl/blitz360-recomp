@@ -186,8 +186,31 @@ imports both winmm functions. Not yet launched: the owner will compare load
 time with the setting on and off. If loading stays slow, compare game files
 on the SSD via `--game_data_root`.
 
-This executable supersedes the Nov 5 candidate for the complete-match gate,
-which starts at 0/3 on it.
+### v0.1.0 candidate, 2026-11-30
+
+Rebased on `b02e007`. Codegen: 0 written, 711 unchanged; generated-code
+validation passes (352 files, 111,109 registrations); 333 tooling tests and 43
+generated-code checks pass. The executable adds `NvOptimusEnablement` and
+`AmdPowerXpressRequestHighPerformance` exports (confirmed with
+`dumpbin /exports`) so hybrid laptops prefer the discrete GPU. The tracked
+settings now include `license_mask = 1`, as in the other recomp releases.
+
+| File | SHA-256 |
+| --- | --- |
+| blitz360.exe | B278D65AD7F8EF42F8B288D11830517F38D282B8BF7E018BCE4CC3123C5BB146 |
+| rexruntime.dll | 515A4B3DC811F10736A788F44A1DB3CACFE7C31BA3560AD934F0B03C8BC72875 (unchanged) |
+| rexgpu-xenos.dll | F82FFAE1CE9A8168B56A14A4F8B1E915E087C845BD079552B1095A524A6C3A13 (unchanged) |
+
+Launcher `--prepare` (self-contained .NET 8 single file) on the owner's XBLA
+package: unpacked and verified all eight files in 23 seconds, exit 0. Re-run
+with the same package: "Already set up", 0.2 s. The package's folder: found and
+set up. An extracted folder: copied and verified, 16 s. A non-package file:
+exit 3. No `--game`: exit 2. A copy with one changed byte in `qkl_ram.ast`:
+exit 4 naming that file; the existing `game` folder stayed intact and no
+`game.partial` was left.
+
+Not yet run on this executable: any launch, including the automatic adapter
+choice with the new exports. The complete-match gate starts at 0/3 on it.
 
 ## Historical runtime verification
 
